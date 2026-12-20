@@ -378,6 +378,10 @@ main.inner-page:not(.wrap){padding-top:0}
 .group-page{padding-top:0;padding-bottom:0}
 .group-page .crumbs{margin:18px 0}
 .gp-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center;padding:48px;border:1px solid var(--border);border-radius:16px;background:var(--secondary)}
+.gp-hero-stamped{position:relative;padding-top:92px}
+.gp-check-stamp{position:absolute;top:24px;left:42px;transform:rotate(-9deg);color:var(--success);background:var(--success-soft);border:3px double currentColor;border-radius:4px;padding:6px 14px;font-size:18px;font-weight:700;line-height:1.2;letter-spacing:1px;text-transform:uppercase;box-shadow:0 0 0 2px var(--success-soft)}
+@media(max-width:1000px){.gp-hero.gp-hero-stamped{padding-top:88px}}
+@media(max-width:760px){.gp-hero.gp-hero-stamped{padding-top:80px}.gp-check-stamp{left:22px;top:23px;font-size:16px;padding:5px 12px}}
 .gp-hero-copy .eyebrow{margin-bottom:22px}
 .group-page .gp-hero h1{font-size:46px;line-height:1.12;max-width:560px}
 .gp-hero-copy>p{font-size:16px;line-height:1.6;margin:20px 0 28px;max-width:540px}

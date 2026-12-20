@@ -198,7 +198,8 @@ function GroupPageView() {
           <span aria-current="page">{category.name}</span>
         </Crumbs>
 
-        <header className="gp-hero">
+        <header className={`gp-hero${category.slug === 'build-supervise' ? ' gp-hero-stamped' : ''}`}>
+          {category.slug === 'build-supervise' && <span className="gp-check-stamp">270 Checks</span>}
           <div className="gp-hero-copy">
             <h1>{page.headline}</h1>
             <p>{page.intro}</p>
