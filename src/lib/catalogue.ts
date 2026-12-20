@@ -1,4 +1,7 @@
 import tankCleaning from '@/assets/home-care/water-tank-cleaning.jpg.asset.json';
+import masonryInspection from '@/assets/inspections/masonry.jpg.asset.json';
+import plumbingInspection from '@/assets/inspections/plumbing.jpg.asset.json';
+import waterproofingInspection from '@/assets/inspections/waterproofing.jpg.asset.json';
 import planDocumentation from '@/assets/approvals/architect-studio.jpg.asset.json';
 import municipalOffice from '@/assets/approvals/municipal-office.jpg.asset.json';
 import bankBranch from '@/assets/approvals/bank-branch.jpg.asset.json';
@@ -34,6 +37,9 @@ import img17 from '@/assets/catalogue/mistriq-svc-kitchen.asset.json';
 import img18 from '@/assets/catalogue/mistriq-svc-structure.asset.json';
 import img19 from '@/assets/catalogue/mistriq-svc-vastu.asset.json';
 const catalogueImages: Record<string, string> = {
+  'build-masonry': masonryInspection.url,
+  'build-plumbing': plumbingInspection.url,
+  'build-waterproofing': waterproofingInspection.url,
   'approvals-plan-documentation': planDocumentation.url,
   'approvals-sanction': municipalOffice.url,
   'approvals-bank': bankBranch.url,

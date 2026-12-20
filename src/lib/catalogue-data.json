@@ -608,7 +608,7 @@
    "how": "Inspection",
    "youGet": "Inspection report",
    "priceFrom": "₹3,499",
-   "image": "mistriq-svc-inspect",
+   "image": "build-masonry",
    "packages": [],
    "deliverables": [
     "Inspection report",
@@ -673,7 +673,7 @@
    "how": "Inspection",
    "youGet": "Scope note",
    "priceFrom": "₹1,499",
-   "image": "mistriq-svc-kitchen",
+   "image": "build-plumbing",
    "packages": [],
    "deliverables": [
     "Scope note",
@@ -764,7 +764,7 @@
    "how": "Inspection",
    "youGet": "Inspection note",
    "priceFrom": "₹1,999",
-   "image": "mistriq-cat-waterproof",
+   "image": "build-waterproofing",
    "packages": [],
    "deliverables": [
     "Inspection note",
