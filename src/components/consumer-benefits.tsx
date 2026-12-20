@@ -1,5 +1,5 @@
-import planningPhoto from '@/assets/approvals/architect-studio.jpg.asset.json';
-import inspectionPhoto from '@/assets/inspections/masonry.jpg.asset.json';
+const planningPhoto = { url: '/images/approvals/architect-studio.jpg' };
+const inspectionPhoto = { url: '/images/inspections/masonry.jpg' };
 import { images } from '@/lib/mistriq';
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from '@/components/ui/carousel';
 import type { CarouselApi } from '@/components/ui/carousel';

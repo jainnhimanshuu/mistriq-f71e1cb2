@@ -1,12 +1,12 @@
 import { useState } from "react";
 import { ArrowUpRight, ArrowRight, ChevronDown } from "lucide-react";
 import { Link } from "@tanstack/react-router";
-import design from "@/assets/stage-design.asset.json";
-import approvals from "@/assets/stage-approvals.asset.json";
-import groundwork from "@/assets/stage-groundwork.asset.json";
-import supervise from "@/assets/stage-supervise.asset.json";
-import workforce from "@/assets/stage-workforce.asset.json";
-import care from "@/assets/stage-care.asset.json";
+const design = { url: '/images/mistriq-stage-design.png' };
+const approvals = { url: '/images/mistriq-stage-approvals.png' };
+const groundwork = { url: '/images/mistriq-stage-groundwork.png' };
+const supervise = { url: '/images/mistriq-stage-supervise.png' };
+const workforce = { url: '/images/mistriq-stage-workforce.png' };
+const care = { url: '/images/mistriq-stage-care.png' };
 import { serviceCategories, servicesInCategory } from '@/lib/catalogue';
 const photos = [design.url, approvals.url, groundwork.url, supervise.url, workforce.url, care.url];
 export function BrowseByStage() {

@@ -3,10 +3,10 @@ import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import { AssuranceStrip, Crumbs, CrumbSep, PageMissing } from '@/components/catalogue-ui';
 import { catalogueImage, getMaterialCategory, materialAssurances } from '@/lib/catalogue';
 import { MISTRIQ_SITE, pageHead } from '@/lib/mistriq';
-import paint from '@/assets/paint.asset.json';
-import tiles from '@/assets/tiles.asset.json';
-import bathroom from '@/assets/bathroom.asset.json';
-import doors from '@/assets/doors.asset.json';
+const paint = { url: '/images/mistriq-paint.png' };
+const tiles = { url: '/images/mistriq-tiles.png' };
+const bathroom = { url: '/images/mistriq-bathroom.png' };
+const doors = { url: '/images/mistriq-doors.png' };
 
 const photos: Record<string, string | undefined> = {
   paint: paint.url,

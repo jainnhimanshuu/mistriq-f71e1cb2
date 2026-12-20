@@ -30,9 +30,9 @@ import { useEffect, useRef, useState, type MouseEvent } from 'react';
 import { MISTRIQ_SITE } from '@/lib/mistriq';
 import { useQuery } from '@tanstack/react-query';
 import { accountQuery } from '@/lib/account';
-import logoAsset from '@/assets/mistriq-logo.svg.asset.json';
-import menuHome from '@/assets/catalogue/lp-journey-handover.asset.json';
-import logoOnDarkAsset from '@/assets/mistriq-logo-on-dark.svg.asset.json';
+const logoAsset = { url: '/images/mistriq-logo.svg' };
+const menuHome = { url: '/images/catalogue/lp-journey-handover.jpg' };
+const logoOnDarkAsset = { url: '/images/mistriq-logo-on-dark.svg' };
 import {
   allMaterialCategories,
   getMaterialCategory,

@@ -1,6 +1,6 @@
-import courtyard from '@/assets/vastu/vastu-courtyard.jpg.asset.json';
-import compassPlan from '@/assets/vastu/vastu-compass-plan.jpg.asset.json';
-import consultation from '@/assets/vastu/vastu-consultation.jpg.asset.json';
+const courtyard = { url: '/images/vastu/vastu-courtyard.jpg' };
+const compassPlan = { url: '/images/vastu/vastu-compass-plan.jpg' };
+const consultation = { url: '/images/vastu/vastu-consultation.jpg' };
 import { roomReferences } from '@/lib/room-references';
 
 /** Design content for service pages that have their own Stitch screen. */

@@ -33,7 +33,7 @@ use the editor.
 - Use TanStack Start routes and shared site navigation; this keeps the supplied website experience consistent across pages.
 - Connect guest guidance, the calculators and sign-in to the existing MistriQ API through validated server functions; this site keeps no user data of its own.
 - Keep the MistriQ access and refresh tokens in httpOnly cookies set by server functions (src/lib/account.server.ts), never in browser storage; verify the person with the API on each read.
-- Use Lovable asset pointers for supplied media, never embed reference page screenshots.
+- Serve site images and logos from public/images with root-relative URLs so self-hosting needs no Lovable asset proxy; retain original asset pointers only as provenance, never embed reference page screenshots.
 - Keep the mirrored service, material and tool catalogue in src/lib/catalogue.ts and its JSON data; menus, group pages and detail pages all read from it so names, prices and links stay in step.
 - Booking, shop products and checkout, saved plans, and the canvas tools (floor plan, layout planner, tile calculator, visualizers) link out to the original MistriQ site; they need its live data.
 - Keep mirrored page content in data modules (src/lib/shop.ts, support.ts, tool-pages.ts) rather than in route files, so a refresh from the original site touches one place.

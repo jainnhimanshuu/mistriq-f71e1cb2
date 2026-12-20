@@ -2,14 +2,14 @@ import { Link } from '@tanstack/react-router';
 import { useEffect, useState, type CSSProperties } from 'react';
 import { ArrowLeft, ArrowRight, ArrowUpRight, Pause, Play } from 'lucide-react';
 import { getCategory, getService , priceBand } from '@/lib/catalogue';
-import plot from '@/assets/catalogue/lp-journey-plot.asset.json';
-import plan from '@/assets/catalogue/lp-journey-plan.asset.json';
-import approvals from '@/assets/catalogue/mistriq-svc-approvals.asset.json';
-import build from '@/assets/catalogue/lp-journey-build.asset.json';
-import structure from '@/assets/catalogue/mistriq-resources-site.asset.json';
-import supervise from '@/assets/stage-supervise.asset.json';
-import finish from '@/assets/catalogue/mistriq-svc-kitchen.asset.json';
-import handover from '@/assets/catalogue/lp-journey-handover.asset.json';
+const plot = { url: '/images/catalogue/lp-journey-plot.jpg' };
+const plan = { url: '/images/catalogue/lp-journey-plan.jpg' };
+const approvals = { url: '/images/catalogue/mistriq-svc-approvals.jpg' };
+const build = { url: '/images/catalogue/lp-journey-build.jpg' };
+const structure = { url: '/images/catalogue/mistriq-resources-site.jpg' };
+const supervise = { url: '/images/mistriq-stage-supervise.png' };
+const finish = { url: '/images/catalogue/mistriq-svc-kitchen.jpg' };
+const handover = { url: '/images/catalogue/lp-journey-handover.jpg' };
 
 type Stage = { name: string; detail: string; services: [category: string, slug: string][] };
 

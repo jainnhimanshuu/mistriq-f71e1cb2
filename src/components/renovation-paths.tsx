@@ -4,9 +4,9 @@ import { useEffect, useState } from 'react';
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious, type CarouselApi } from '@/components/ui/carousel';
 import { Button } from '@/components/ui/button';
 import { getCategory } from '@/lib/catalogue';
-import roomRenovation from '@/assets/renovation/room-renovation.jpg.asset.json';
-import terraceExtension from '@/assets/renovation/indian-terrace-extension.jpg.asset.json';
-import repairTeam from '@/assets/renovation/mistriq-repair-team.jpg.asset.json';
+const roomRenovation = { url: '/images/renovation/room-renovation.jpg' };
+const terraceExtension = { url: '/images/renovation/indian-terrace-extension.jpg' };
+const repairTeam = { url: '/images/renovation/mistriq-repair-team.jpg' };
 
 /** Ways into MistriQ for a home that already stands; every link is a real catalogue service. */
 export const renovationPaths = [

@@ -1,9 +1,9 @@
 import { ArrowUpRight, ShieldCheck, PackageCheck, ReceiptText } from 'lucide-react';
-import ultratech from '@/assets/products/ultratech.png.asset.json';
-import plywood from '@/assets/shop/mat-plywood-laminates.asset.json';
-import paint from '@/assets/products/paint-category.png.asset.json';
-import wires from '@/assets/products/wires-category.png.asset.json';
-import bathware from '@/assets/shop/mat-bath.asset.json';
+const ultratech = { url: '/images/products/ultratech.png' };
+const plywood = { url: '/images/shop/mat-plywood-laminates.jpg' };
+const paint = { url: '/images/products/paint-category.png' };
+const wires = { url: '/images/products/wires-category.png' };
+const bathware = { url: '/images/shop/mat-bath.jpg' };
 
 const shopUrl = 'https://mistriq-app.up.railway.app';
 const materials = [

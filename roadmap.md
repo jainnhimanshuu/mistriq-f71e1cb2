@@ -1,4 +1,5 @@
 # MistriQ
+- [x] Bundle existing images locally and verify they load without Lovable asset serving.
 - [x] Replace the homepage material-quote section with twelve consumer benefits and verify desktop, current-screen and phone layouts.
 - [x] Split homepage materials into assurance information and five real-photo material categories.
 - [x] Redesign the homepage materials section with genuine catalogue product photos and direct links to the MistriQ shop.

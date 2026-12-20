@@ -4,7 +4,7 @@ import { useServerFn } from '@tanstack/react-start';
 import { useEffect, useState } from 'react';
 import { ArrowLeft, ArrowUpRight, Eye, EyeOff, LoaderCircle } from 'lucide-react';
 import { z } from 'zod';
-import logoAsset from '@/assets/mistriq-logo.svg.asset.json';
+const logoAsset = { url: '/images/mistriq-logo.svg' };
 import { accountQuery, signInInput, signUpInput } from '@/lib/account';
 import { signIn, signUp } from '@/lib/account.functions';
 import { MISTRIQ_SITE, pageHead } from '@/lib/mistriq';
