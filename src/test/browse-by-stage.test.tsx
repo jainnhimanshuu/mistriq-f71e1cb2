@@ -18,7 +18,7 @@ it('offers direct group links for the five compact cards but keeps Plan & Design
     ['04 Build & Supervise', 'build-supervise'],
     ['05 Workforce & Contractors', 'workforce-contractors'],
     ['06 Home Care', 'home-care'],
-  ];
+  ] as const;
   for (const [name, slug] of groups) {
     expect(screen.getByRole('link', { name })).toHaveAttribute('href', `/services/${slug}`);
   }
