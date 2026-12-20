@@ -380,7 +380,7 @@
    "how": "Consultation",
    "youGet": "Readiness checklist",
    "priceFrom": "₹4,999",
-   "image": "mistriq-svc-approvals",
+   "image": "approvals-sanction",
    "packages": [],
    "deliverables": [
     "Readiness checklist",
@@ -448,7 +448,7 @@
    "how": "Consultation",
    "youGet": "Bank-file checklist",
    "priceFrom": "₹5,499",
-   "image": "mistriq-svc-approvals",
+   "image": "approvals-bank",
    "packages": [],
    "deliverables": [
     "Bank-file checklist",
@@ -481,7 +481,7 @@
    "how": "Consultation",
    "youGet": "Certificate gap list",
    "priceFrom": "₹4,499",
-   "image": "mistriq-svc-approvals",
+   "image": "approvals-noc",
    "packages": [],
    "deliverables": [
     "Certificate gap list"

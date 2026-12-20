@@ -1,7 +1,7 @@
-import g0 from '@/assets/groups/grp-approvals-bank.jpg.asset.json';
-import g1 from '@/assets/groups/grp-approvals-noc.jpg.asset.json';
-import g2 from '@/assets/groups/grp-approvals-sanction.jpg.asset.json';
-import planDocumentation from '@/assets/approvals/plan-documentation.jpg.asset.json';
+import g0 from '@/assets/approvals/bank-branch.jpg.asset.json';
+import g1 from '@/assets/approvals/certificate-office.jpg.asset.json';
+import g2 from '@/assets/approvals/municipal-office.jpg.asset.json';
+import planDocumentation from '@/assets/approvals/architect-studio.jpg.asset.json';
 import g4 from '@/assets/groups/grp-build-electrical.jpg.asset.json';
 import g5 from '@/assets/groups/grp-build-excavation.jpg.asset.json';
 import g6 from '@/assets/groups/grp-build-finishing.jpg.asset.json';
@@ -145,7 +145,7 @@ export const groupPages: GroupPage[] = [
       { label: '03 · Bank Loan Docs', image: 'approvals-bank' },
       { label: '04 · Statutory NOCs', image: 'approvals-noc' },
     ],
-    mosaicNote: 'Illustrative documentation stages',
+    mosaicNote: 'AI-generated illustrations of documentation settings',
     sectionEyebrow: 'APPROVAL SERVICES',
     sectionTitle: 'What approvals does your home build need?',
     sectionIntro: 'Browse the papers your project will be asked for, or connect directly with a specialist.',
@@ -153,6 +153,7 @@ export const groupPages: GroupPage[] = [
       'building-approvals': 'approvals-sanction',
       'plan-documentation': 'approvals-plan-documentation',
       'bank-documentation': 'approvals-bank',
+      'required-certificates-document-support': 'approvals-noc',
     },
     sample: {
       title: 'What your review looks like',
