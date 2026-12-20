@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from '@tanstack/react-router';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, Check } from 'lucide-react';
 import { pageHead } from '@/lib/mistriq';
 
 export const Route = createFileRoute('/about')({
@@ -54,31 +54,39 @@ function AboutPage() {
           understand their project, organize the information, make decisions at the right time, and bring in the right
           expertise when required.
         </p>
-        <p>We help answer the questions that matter throughout the journey:</p>
+      </div>
+      <section className="about-questions" aria-labelledby="about-questions-title">
+        <h2 id="about-questions-title">We help answer the questions that matter throughout the journey:</h2>
         <ul>
           {questions.map((q) => (
-            <li key={q}>{q}</li>
+            <li key={q}>
+              <Check size={16} aria-hidden="true" /> {q}
+            </li>
           ))}
         </ul>
+      </section>
+      <div className="about-body">
         <p>
           MistriQ brings your project information, documents, plans, decisions, budget and services together so that
           your construction journey is not managed as a collection of disconnected decisions.
         </p>
-        <p className="about-quote">AI when it helps. Experts when they matter. Independent guidance when you need it.</p>
-        <h2>Our vision is simple:</h2>
+      </div>
+      <p className="about-quote">AI when it helps. Experts when they matter. Independent guidance when you need it.</p>
+      <section className="about-vision" aria-labelledby="about-vision-title">
+        <h2 id="about-vision-title">Our vision is simple:</h2>
         <p>
           To make building a home more informed, more transparent and more controlled for every individual homeowner
           in India.
         </p>
-      </div>
-      <div className="inline-actions">
-        <Link className="button dark small" to="/services">
-          Browse services <ArrowRight size={14} />
-        </Link>
-        <Link className="button outline small" to="/plan-my-home">
-          Plan my home
-        </Link>
-      </div>
+        <div className="inline-actions">
+          <Link className="button dark small" to="/plan-my-home">
+            Plan my home <ArrowRight size={14} />
+          </Link>
+          <Link className="button outline small" to="/services">
+            Browse services
+          </Link>
+        </div>
+      </section>
     </main>
   );
 }

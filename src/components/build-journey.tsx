@@ -1,7 +1,7 @@
 import { Link } from '@tanstack/react-router';
 import { useEffect, useState, type CSSProperties } from 'react';
 import { ArrowLeft, ArrowRight, ArrowUpRight, Pause, Play } from 'lucide-react';
-import { getService } from '@/lib/catalogue';
+import { getService , priceBand } from '@/lib/catalogue';
 import plot from '@/assets/catalogue/lp-journey-plot.asset.json';
 import plan from '@/assets/catalogue/lp-journey-plan.asset.json';
 import approvals from '@/assets/catalogue/mistriq-svc-approvals.asset.json';
@@ -100,7 +100,7 @@ export function BuildJourney() {
                 <li key={s.slug}>
                   <Link to="/services/$category/$service" params={{ category: s.category, service: s.slug }}>
                     <span>{s.title}</span>
-                    <em>{s.priceFrom ? `from ${s.priceFrom}` : 'Hire a professional'}</em>
+                    <em>{priceBand(s.priceFrom) ?? 'Hire a professional'}</em>
                     <ArrowUpRight size={15} />
                   </Link>
                 </li>

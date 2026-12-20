@@ -1,6 +1,6 @@
 import { Link } from '@tanstack/react-router';
 import { ArrowRight } from 'lucide-react';
-import { catalogueImage, serviceBySlug } from '@/lib/catalogue';
+import { catalogueImage, serviceBySlug , priceBand } from '@/lib/catalogue';
 
 /** Ways into MistriQ for a home that already stands; every link is a real catalogue service. */
 export const renovationPaths = [
@@ -53,7 +53,7 @@ export function RenovationPaths() {
                     <li key={slug}>
                       <Link to="/services/$category/$service" params={{ category: s.category, service: s.slug }}>
                         <span>{s.title}</span>
-                        <em>{s.priceFrom ? `From ${s.priceFrom}` : 'Quote after visit'}</em>
+                        <em>{priceBand(s.priceFrom) ?? 'Quote after visit'}</em>
                       </Link>
                     </li>
                   ) : null;

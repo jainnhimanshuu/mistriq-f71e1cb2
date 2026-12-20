@@ -104,6 +104,33 @@ export function priceValue(price: string | null): number | null {
   return Number.isFinite(n) && n > 0 ? n : null;
 }
 
+/**
+ * The site shows a price range marker instead of a rupee amount (owner's rule):
+ * ₹₹ is the low end and ₹₹₹₹ the high end.
+ */
+export type PriceBand = '₹₹' | '₹₹₹' | '₹₹₹₹';
+export const priceBands = [
+  ['₹₹', 'Lower'],
+  ['₹₹₹', 'Mid-range'],
+  ['₹₹₹₹', 'Higher'],
+] as const satisfies readonly (readonly [PriceBand, string])[];
+/** Range for a service, from its starting price: under ₹3,000 low, ₹6,000 and above high. */
+export function priceBand(price: string | null): PriceBand | null {
+  const value = priceValue(price);
+  if (value === null) return null;
+  if (value < 3000) return '₹₹';
+  return value < 6000 ? '₹₹₹' : '₹₹₹₹';
+}
+/** Range for one package among a service's packages, cheapest first. */
+export function packageBand(index: number, count: number): PriceBand {
+  if (count <= 1 || index <= 0) return '₹₹';
+  if (index >= count - 1) return '₹₹₹₹';
+  return '₹₹₹';
+}
+export function bandLabel(band: PriceBand): string {
+  return `${priceBands.find(([b]) => b === band)?.[1] ?? ''} price range`;
+}
+
 /** The build journey used on the services page; every service appears in exactly one stage. */
 export const journeyStages = [
   {

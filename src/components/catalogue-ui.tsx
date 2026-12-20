@@ -1,7 +1,7 @@
 import { Link } from '@tanstack/react-router';
 import { ArrowRight, ChevronRight } from 'lucide-react';
 import type { ReactNode } from 'react';
-import type { Service } from '@/lib/catalogue';
+import { bandLabel, priceBand, priceBands, type PriceBand, type Service } from '@/lib/catalogue';
 
 export function AssuranceStrip({ items }: { items: readonly (readonly [string, string])[] }) {
   return (
@@ -13,6 +13,28 @@ export function AssuranceStrip({ items }: { items: readonly (readonly [string, s
         </li>
       ))}
     </ul>
+  );
+}
+
+/** A price range marker such as ₹₹, read out as words. */
+export function Band({ band }: { band: PriceBand }) {
+  return (
+    <span className="price-band" role="img" aria-label={bandLabel(band)} title={bandLabel(band)}>
+      {band}
+    </span>
+  );
+}
+
+export function PriceKey() {
+  return (
+    <p className="price-key">
+      {priceBands.map(([band, label]) => (
+        <span key={band}>
+          <strong aria-hidden="true">{band}</strong> {label}
+        </span>
+      ))}
+      <span>You see the exact price before you pay.</span>
+    </p>
   );
 }
 
@@ -28,6 +50,7 @@ export function CrumbSep() {
 }
 
 export function ServiceRow({ service, badge }: { service: Service; badge?: string }) {
+  const band = priceBand(service.priceFrom);
   return (
     <Link
       className="svc-row"
@@ -44,10 +67,10 @@ export function ServiceRow({ service, badge }: { service: Service; badge?: strin
         </span>
       </span>
       <span className="svc-row-price">
-        {service.priceFrom ? (
-          <>
-            From <strong>{service.priceFrom}</strong>
-          </>
+        {band ? (
+          <strong>
+            <Band band={band} />
+          </strong>
         ) : (
           'Quote after site visit'
         )}

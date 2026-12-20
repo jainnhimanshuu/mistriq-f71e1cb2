@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as AccountRouteImport } from './routes/account'
+import { Route as JoinAsProfessionalRouteImport } from './routes/join-as-professional'
 import { Route as LoginRouteImport } from './routes/login'
 import { Route as MistriRouteImport } from './routes/mistri'
 import { Route as StartRouteImport } from './routes/start'
@@ -40,6 +41,11 @@ const AboutRoute = AboutRouteImport.update({
 const AccountRoute = AccountRouteImport.update({
   id: '/account',
   path: '/account',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const JoinAsProfessionalRoute = JoinAsProfessionalRouteImport.update({
+  id: '/join-as-professional',
+  path: '/join-as-professional',
   getParentRoute: () => rootRouteImport,
 } as any)
 const LoginRoute = LoginRouteImport.update({
@@ -117,6 +123,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/account': typeof AccountRoute
+  '/join-as-professional': typeof JoinAsProfessionalRoute
   '/login': typeof LoginRoute
   '/mistri': typeof MistriRoute
   '/start': typeof StartRoute
@@ -136,6 +143,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/account': typeof AccountRoute
+  '/join-as-professional': typeof JoinAsProfessionalRoute
   '/login': typeof LoginRoute
   '/mistri': typeof MistriRoute
   '/start': typeof StartRoute
@@ -156,6 +164,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/account': typeof AccountRoute
+  '/join-as-professional': typeof JoinAsProfessionalRoute
   '/login': typeof LoginRoute
   '/mistri': typeof MistriRoute
   '/start': typeof StartRoute
@@ -177,6 +186,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/account'
+    | '/join-as-professional'
     | '/login'
     | '/mistri'
     | '/start'
@@ -196,6 +206,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/account'
+    | '/join-as-professional'
     | '/login'
     | '/mistri'
     | '/start'
@@ -215,6 +226,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/account'
+    | '/join-as-professional'
     | '/login'
     | '/mistri'
     | '/start'
@@ -235,6 +247,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
   AccountRoute: typeof AccountRoute
+  JoinAsProfessionalRoute: typeof JoinAsProfessionalRoute
   LoginRoute: typeof LoginRoute
   MistriRoute: typeof MistriRoute
   StartRoute: typeof StartRoute
@@ -272,6 +285,13 @@ declare module '@tanstack/react-router' {
       path: '/account'
       fullPath: '/account'
       preLoaderRoute: typeof AccountRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/join-as-professional': {
+      id: '/join-as-professional'
+      path: '/join-as-professional'
+      fullPath: '/join-as-professional'
+      preLoaderRoute: typeof JoinAsProfessionalRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/login': {
@@ -379,6 +399,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
   AccountRoute: AccountRoute,
+  JoinAsProfessionalRoute: JoinAsProfessionalRoute,
   LoginRoute: LoginRoute,
   MistriRoute: MistriRoute,
   StartRoute: StartRoute,

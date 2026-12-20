@@ -10,8 +10,7 @@ import {
   serviceCategories,
   services,
   servicesInCategory,
-  toolGroups,
-} from '@/lib/catalogue';
+  toolGroups, packageBand, priceBand } from '@/lib/catalogue';
 import { routeTree } from '@/routeTree.gen';
 
 describe('service catalogue', () => {
@@ -64,8 +63,23 @@ describe('inner page routing', () => {
     '/tools',
     '/tools/home-build-calculator',
     '/about',
+    '/join-as-professional',
   ])('matches a page for %s', (path) => {
     const router = createRouter({ routeTree, context: { queryClient: new QueryClient() } });
     expect(router.matchRoutes(path).at(-1)?.routeId).not.toBe(rootRouteId);
+  });
+});
+
+describe('price range markers', () => {
+  it('runs from ₹₹ for the lowest prices to ₹₹₹₹ for the highest', () => {
+    expect(priceBand('₹1,499')).toBe('₹₹');
+    expect(priceBand('₹2,999')).toBe('₹₹');
+    expect(priceBand('₹4,499')).toBe('₹₹₹');
+    expect(priceBand('₹7,999')).toBe('₹₹₹₹');
+    expect(priceBand(null)).toBeNull();
+  });
+  it('ranks packages from low to high', () => {
+    expect([0, 1, 2].map((i) => packageBand(i, 3))).toEqual(['₹₹', '₹₹₹', '₹₹₹₹']);
+    expect(packageBand(0, 1)).toBe('₹₹');
   });
 });

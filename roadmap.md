@@ -18,3 +18,9 @@
 
 - [x] Remove Site Survey and Soil Testing, and decorative section labels, across the site.
 - [x] Verify automatic plan-to-handover rotation, pause/play, and reduced-motion behavior.
+
+- [x] Vastu page in the Stitch "Home Vastu services" design, showing the five Stitch services without prices, marked coming soon (owner's choice).
+- [x] Bring the remaining inner pages in line with Stitch: free tools directory, about, join as a professional.
+- [x] Replace rupee prices on every page with a ₹₹ (low) to ₹₹₹₹ (high) range marker.
+- [ ] Left as rupee amounts on purpose: calculator results, the sample material quote on the homepage, policy text and the budget field. Waits on the owner saying whether these should change too.
+- [ ] Professional application form (steps 1–4) still completes on the original MistriQ site.

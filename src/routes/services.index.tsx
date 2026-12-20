@@ -1,12 +1,13 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, Search, X } from "lucide-react";
 import { useState } from "react";
-import { AssuranceStrip, ServiceRow } from "@/components/catalogue-ui";
+import { AssuranceStrip, ServiceRow, PriceKey } from "@/components/catalogue-ui";
 import {
   catalogueImage,
   filterServices,
   getCategory,
   journeyStages,
+  priceBand,
   priceValue,
   serviceBySlug,
   type Service,
@@ -91,7 +92,7 @@ function ServicesPage() {
     return {
       ...stage,
       count: all.length,
-      from: lowest === null ? null : `₹${lowest.toLocaleString("en-IN")}`,
+      from: lowest === null ? null : priceBand(String(lowest)),
     };
   });
 
@@ -128,7 +129,7 @@ function ServicesPage() {
                     <span>{stage.count} services</span>
                   </span>
                   {stage.from ? (
-                    <span className="svc-overview-price">From {stage.from}</span>
+                    <span className="svc-overview-price">{stage.from}</span>
                   ) : null}
                 </a>
               </li>
@@ -148,6 +149,7 @@ function ServicesPage() {
           </strong>
           {category ? <> in {category.name}</> : null}
         </p>
+        <PriceKey />
         {category ? (
           <span className="svc-filter">
             {category.name}
@@ -257,9 +259,9 @@ function ServicesPage() {
             <a className="button outline small" href="mailto:help@mistriq.com">
               Email help@mistriq.com
             </a>
-            <a className="button outline small" href={`${MISTRIQ_SITE}/join-as-professional`}>
+            <Link className="button outline small" to="/join-as-professional">
               Apply as a professional
-            </a>
+            </Link>
           </div>
         </div>
       </section>

@@ -2,7 +2,7 @@ import { createFileRoute, Link, notFound, type ErrorComponentProps } from '@tans
 import { useState } from 'react';
 import { ArrowRight, Check, CircleCheck, Clock, TriangleAlert, CircleX } from 'lucide-react';
 import { AssuranceStrip, CrumbSep, Crumbs, PageMissing } from '@/components/catalogue-ui';
-import { getCategory, serviceAssurances, servicesInCategory, type Service } from '@/lib/catalogue';
+import { getCategory, serviceAssurances, servicesInCategory, type Service , priceBand } from '@/lib/catalogue';
 import {
   getGroupPage,
   groupPhoto,
@@ -78,7 +78,7 @@ function ServiceCard({ service, index, page }: { service: Service; index: number
             ))}
           </ul>
           <div className="gp-card-foot">
-            <strong>{service.priceFrom ? `Starting at ${service.priceFrom}` : 'Quote after site visit'}</strong>
+            <strong>{priceBand(service.priceFrom) ?? 'Quote after site visit'}</strong>
             <span>
               {service.priceFrom ? 'Fixed scope' : 'Hire for the job'} <ArrowRight size={14} aria-hidden="true" />
             </span>
@@ -244,7 +244,7 @@ function GroupPageView() {
                 <strong>{s.title}</strong>
                 <em>
                   {s.who}
-                  {s.priceFrom ? ` · From ${s.priceFrom}` : ''}
+                  {s.priceFrom ? ` · ${priceBand(s.priceFrom) ?? ''}` : ''}
                 </em>
               </a>
             </li>

@@ -486,7 +486,7 @@ export function SiteFooter() {
           <Link to="/services">Services</Link>
           <Link to="/plan-my-home">Plan my home</Link>
           <Link to="/marketplace">Materials</Link>
-          <a href={`${MISTRIQ_SITE}/join-as-professional`}>For professionals</a>
+          <Link to="/join-as-professional">For professionals</Link>
           <Link to="/about">About us</Link>
         </div>
         <div>

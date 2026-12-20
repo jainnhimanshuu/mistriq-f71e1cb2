@@ -1,9 +1,11 @@
 import { createFileRoute, Link, notFound, type ErrorComponentProps } from '@tanstack/react-router';
 import { ArrowRight, ArrowUpRight, Check, Minus } from 'lucide-react';
 import { useState } from 'react';
-import { Crumbs, CrumbSep, PageMissing, ServiceRow } from '@/components/catalogue-ui';
-import { catalogueImage, getCategory, getService, servicesInCategory } from '@/lib/catalogue';
+import { Band, Crumbs, CrumbSep, PageMissing, PriceKey, ServiceRow } from '@/components/catalogue-ui';
+import { catalogueImage, getCategory, getService, packageBand, priceBand, servicesInCategory } from '@/lib/catalogue';
+import { VastuServicePage } from '@/components/vastu-service';
 import { MISTRIQ_SITE, pageHead } from '@/lib/mistriq';
+import { hasVastuDesign, vastuPage } from '@/lib/service-pages';
 
 export const Route = createFileRoute('/services/$category/$service')({
   loader: ({ params }) => {
@@ -13,11 +15,13 @@ export const Route = createFileRoute('/services/$category/$service')({
     return { category: { slug: category.slug, name: category.name }, service };
   },
   head: ({ loaderData }) =>
-    loaderData
+    loaderData && hasVastuDesign(loaderData.category.slug, loaderData.service.slug)
+      ? pageHead(`${vastuPage.title} — ${loaderData.category.name} | MistriQ`, vastuPage.metaDescription)
+      : loaderData
       ? pageHead(
           `${loaderData.service.title} — ${loaderData.category.name} | MistriQ`,
           `${loaderData.service.tagline} ${
-            loaderData.service.priceFrom ? `From ${loaderData.service.priceFrom}.` : 'Quote after a site visit.'
+            loaderData.service.priceFrom ? 'Fixed packages.' : 'Quote after a site visit.'
           }`,
         )
       : { meta: [{ title: 'Service not found — MistriQ' }, { name: 'robots', content: 'noindex' }] },
@@ -39,6 +43,13 @@ export const Route = createFileRoute('/services/$category/$service')({
 });
 
 function ServicePage() {
+  const { category, service } = Route.useLoaderData();
+  if (hasVastuDesign(category.slug, service.slug))
+    return <VastuServicePage categoryName={category.name} goodToKnow={service.goodToKnow} />;
+  return <StandardServicePage />;
+}
+
+function StandardServicePage() {
   const { category, service } = Route.useLoaderData();
   const [chosen, setChosen] = useState<string | null>(null);
   const image = catalogueImage(service.image);
@@ -82,9 +93,9 @@ function ServicePage() {
           <div className="sd-actions">
             <p className="sd-price">
               {service.priceFrom ? (
-                <>
-                  From <strong>{service.priceFrom}</strong>
-                </>
+                <strong>
+                  <Band band={priceBand(service.priceFrom) ?? '₹₹'} />
+                </strong>
               ) : (
                 <strong>Quote after site visit</strong>
               )}
@@ -114,14 +125,17 @@ function ServicePage() {
             <section id="packages" aria-labelledby="packages-title">
               <h2 id="packages-title">Choose a package</h2>
               <p>Each package has a fixed scope and price. You can change your choice before you pay.</p>
+              <PriceKey />
               <ul className="sd-packages">
-                {service.packages.map((p) => {
+                {service.packages.map((p, i) => {
                   const on = chosen === p.name;
                   return (
                     <li key={p.name} className={on ? 'is-chosen' : ''}>
                       <h3>{p.name}</h3>
                       <p>{p.bestFor}</p>
-                      <p className="sd-package-price">{p.price}</p>
+                      <p className="sd-package-price">
+                        <Band band={packageBand(i, service.packages.length)} />
+                      </p>
                       <ul aria-label="Included">
                         {p.included.map((x) => (
                           <li key={x}>
@@ -216,14 +230,16 @@ function ServicePage() {
             {selected ? (
               <>
                 <p className="sd-booking-name">{selected.name}</p>
-                <p className="sd-booking-price">{selected.price}</p>
+                <p className="sd-booking-price">
+                  <Band band={packageBand(service.packages.indexOf(selected), service.packages.length)} />
+                </p>
               </>
             ) : (
               <p>
                 {hasPackages
                   ? 'Choose a package to see what you will pay.'
                   : service.priceFrom
-                    ? `Starts from ${service.priceFrom}. The exact package is confirmed before you pay.`
+                    ? 'The exact package and price are confirmed before you pay.'
                     : 'Priced after a professional has seen the site.'}
               </p>
             )}

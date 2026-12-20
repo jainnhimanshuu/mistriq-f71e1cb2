@@ -894,3 +894,122 @@ main.inner-page:not(.wrap){padding-top:0}
 .small-label{font-size:12px;font-weight:600;color:var(--muted-foreground);margin-bottom:12px}
 .bj-nav{align-items:center}.bj-play{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:38px;padding:6px 10px;border:1px solid var(--border);border-radius:20px;background:var(--card);font-size:11px;white-space:nowrap}.bj-play:hover{border-color:var(--brand);color:var(--brand)}
 @media(max-width:600px){.bj-foot{flex-wrap:wrap}.bj-nav{margin-left:auto}}
+
+/* ---------- Vastu service page (Stitch: Home Vastu services) ---------- */
+.vs-page{padding-bottom:0}
+.vs-page .crumbs{margin:18px 0 0}
+.vs-soon{display:inline-flex;align-items:center;gap:8px;padding:5px 12px;border:1px solid color-mix(in oklab,var(--brand) 25%,var(--border));border-radius:999px;background:var(--brand-soft);color:var(--brand-dark);font-family:monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+.vs-soon i{width:6px;height:6px;border-radius:50%;background:var(--brand)}
+.vs-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;padding:40px 0}
+.vs-hero h1{font-size:48px;line-height:1.05;margin:16px 0}
+.vs-intro{font-size:18px;line-height:1.55;max-width:32em;margin-bottom:30px}
+.vs-actions{display:flex;flex-wrap:wrap;gap:14px}
+.vs-actions .button{margin:0;padding:13px 24px;font-size:14px}
+.vs-hint{font-size:14px;margin-top:22px}
+.vs-hint a{color:var(--brand-dark);font-weight:500;text-decoration:underline;text-underline-offset:4px}
+.vs-photo-card{padding:12px;border:1px solid var(--border);border-radius:16px;background:var(--card)}
+.vs-photo{position:relative;border-radius:12px;overflow:hidden}
+.vs-photo img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.vs-photo span{position:absolute;left:12px;bottom:12px;display:inline-flex;align-items:center;gap:7px;padding:7px 13px;border-radius:999px;background:color-mix(in oklab,var(--foreground) 85%,transparent);color:var(--primary-foreground);font-size:13px}
+.vs-photo span svg{color:var(--brand)}
+.vs-zones{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.vs-zones li{display:grid;gap:2px;padding:10px 12px;border:1px solid var(--border);border-radius:8px;background:var(--secondary)}
+.vs-zones span{font-family:monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--brand-dark)}
+.vs-zones strong{font-size:14px;font-weight:500}
+.vs-section{padding-bottom:56px;scroll-margin-top:90px}
+.vs-section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:24px}
+.inner-page .vs-section-head h2{font-size:24px;line-height:1.2}
+.vs-checks{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.vs-checks li{padding:16px;border:1px solid var(--border);border-radius:12px;background:var(--card)}
+.vs-checks img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:8px;margin-bottom:16px}
+.vs-checks h3{font-family:var(--font-sans);font-size:16px;font-weight:600;letter-spacing:0;margin-bottom:4px}
+.vs-checks p{font-size:14px;line-height:1.45}
+.vs-rows{list-style:none;margin:0;padding:0;border:1px solid var(--border);border-radius:12px;background:var(--card);overflow:hidden}
+.vs-rows>li{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr) auto;gap:24px;align-items:center;padding:24px;scroll-margin-top:100px}
+.vs-rows>li+li{border-top:1px solid var(--border)}
+.vs-rows>li:hover,.vs-rows>li:target{background:color-mix(in oklab,var(--secondary) 55%,var(--card))}
+.vs-row-name{display:flex;align-items:center;gap:16px;min-width:0}
+.vs-row-icon{flex-shrink:0;width:44px;height:44px;display:grid;place-items:center;border-radius:50%;background:var(--brand-soft);color:var(--brand-dark)}
+.vs-row-name h3{font-size:24px;line-height:1.15}
+.vs-row-body p{font-size:16px;line-height:1.5}
+.vs-row-body ul{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.vs-row-body li{display:inline-flex;align-items:center;gap:6px;padding:4px 12px;border:1px solid var(--border);border-radius:999px;background:var(--background);font-size:14px;color:var(--muted-foreground)}
+.vs-flow{margin-bottom:64px;padding:48px;border:1px solid var(--border);border-radius:12px;background:var(--secondary)}
+.vs-flow-head{max-width:760px;margin-bottom:40px}
+.inner-page .vs-flow-head h2{font-size:36px;line-height:1.06;margin-bottom:16px}
+.vs-flow-head p{font-size:16px;line-height:1.5}
+.vs-flow ol{list-style:none;margin:0 0 40px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.vs-flow ol li{padding:24px;border:1px solid var(--border);border-radius:12px;background:var(--card)}
+.vs-flow ol span{display:block;font-family:monospace;font-size:12px;letter-spacing:.08em;color:var(--brand-dark);margin-bottom:12px}
+.vs-flow ol h3{font-family:var(--font-sans);font-size:16px;font-weight:600;letter-spacing:0;margin-bottom:8px}
+.vs-flow ol p{font-size:14px;line-height:1.45}
+.vs-flow .vs-actions .button.outline{border-radius:12px;background:var(--card)}
+.vs-note{margin-top:28px;font-size:13px;line-height:1.65;max-width:760px}
+.vs-note strong{color:var(--foreground)}
+.vs-assure{border-top:1px solid var(--border);padding:26px 0 38px}
+.vs-assure .assure-strip{border:0}
+@media(max-width:900px){
+ .vs-hero{grid-template-columns:minmax(0,1fr);gap:28px;padding:28px 0 40px}
+ .vs-hero h1{font-size:34px}
+ .vs-intro{font-size:16px;margin-bottom:24px}
+ .vs-checks,.vs-flow ol{grid-template-columns:minmax(0,1fr);gap:16px}
+ .vs-rows>li{grid-template-columns:minmax(0,1fr);gap:12px;padding:20px}
+ .vs-row-name h3{font-size:21px}
+ .vs-flow{padding:28px 20px;margin-bottom:44px}
+ .inner-page .vs-flow-head h2{font-size:28px}
+ .vs-section-head{flex-direction:column;align-items:flex-start}
+ .vs-section{padding-bottom:40px}
+}
+@media(max-width:600px){
+ .vs-zones{grid-template-columns:minmax(0,1fr)}
+ .vs-actions .button{width:100%;justify-content:center}
+}
+
+/* ---------- Free tools directory (Stitch) ---------- */
+.inner-page .tools-group-title{font-size:24px;margin-bottom:18px}
+.tools-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.tools-grid.tools-grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tools-grid a{padding:24px;min-height:190px;border-radius:12px}
+.tools-icon{width:44px;height:44px;display:grid;place-items:center;border:1px solid var(--border);border-radius:10px;background:var(--secondary);color:var(--brand-dark);margin-bottom:6px}
+@media(max-width:900px){.tools-grid,.tools-grid.tools-grid-2{grid-template-columns:minmax(0,1fr);gap:12px}.tools-grid a{min-height:0}}
+
+/* ---------- About (Stitch manifesto) ---------- */
+.about-page{max-width:calc(760px + 48px);margin-left:auto;margin-right:auto}
+.about-page h1{text-align:center;font-size:48px;line-height:1.08;padding:28px 0 12px}
+.about-questions{margin:8px 0 30px;padding:32px;border:1px solid var(--border);border-radius:14px;background:var(--card)}
+.inner-page .about-questions h2{font-family:var(--font-sans);font-size:17px;font-weight:600;letter-spacing:0;margin-bottom:18px}
+.about-questions ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 28px}
+.about-questions li{display:flex;align-items:flex-start;gap:10px;font-size:16px;line-height:1.45}
+.about-questions li svg{flex-shrink:0;margin-top:3px;color:var(--brand-dark)}
+.about-page .about-quote{margin:8px 0 34px;padding:30px 34px;border:0;border-left:3px solid var(--brand);border-radius:0 14px 14px 0;background:var(--brand-soft);font-size:28px!important;color:var(--foreground)}
+.about-vision{padding:36px;border:1px solid var(--border);border-radius:14px;background:var(--secondary);text-align:center}
+.about-vision p{font-family:var(--font-serif);font-size:22px;line-height:1.4;color:var(--foreground);margin:12px auto 26px;max-width:26em}
+.about-vision .inline-actions{justify-content:center}
+@media(max-width:760px){.about-page h1{font-size:32px;text-align:left;padding-top:8px}.about-questions{padding:22px}.about-questions ul{grid-template-columns:minmax(0,1fr)}.about-page .about-quote{font-size:22px!important;padding:22px}.about-vision{padding:26px 20px}.about-vision p{font-size:19px}}
+
+/* ---------- Join as a professional (Stitch) ---------- */
+.join-head{max-width:720px;padding:22px 0 36px}
+.join-head p{font-size:17px;line-height:1.6;margin-top:16px}
+.join-grid{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:28px;align-items:start}
+.join-card,.join-next{padding:32px;border:1px solid var(--border);border-radius:14px;background:var(--card)}
+.join-next{background:var(--secondary)}
+.join-step{display:inline-block;padding:4px 12px;border-radius:999px;background:var(--brand-soft);color:var(--brand-dark);font-size:12px;font-weight:500;margin-bottom:14px}
+.inner-page .join-card h2,.inner-page .join-next h2{font-size:24px;margin-bottom:18px}
+.join-card dl{margin:0 0 26px;display:grid}
+.join-card dl>div{padding:14px 0;border-top:1px solid var(--border)}
+.join-card dt{font-size:15px;font-weight:600}
+.join-card dd{margin:2px 0 0;font-size:14px;color:var(--muted-foreground)}
+.join-card .button{margin:0;width:100%;justify-content:center}
+.join-foot{margin-top:16px;font-size:14px;text-align:center}
+.join-foot a{color:var(--brand-dark);text-decoration:underline;text-underline-offset:4px}
+.join-next ol{list-style:none;margin:0;padding:0;display:grid;gap:20px}
+.join-next li{display:flex;gap:14px}
+.join-next li>span{font-family:monospace;font-size:12px;color:var(--brand-dark);padding-top:3px}
+.join-next strong{font-size:15px;font-weight:600}
+.join-next p{font-size:14px;line-height:1.5;margin-top:2px}
+@media(max-width:900px){.join-grid{grid-template-columns:minmax(0,1fr)}.join-card,.join-next{padding:22px}}
+
+/* ---------- Price range markers ---------- */
+.price-band{letter-spacing:.04em;font-weight:600;color:var(--foreground);white-space:nowrap}
+.price-key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--muted-foreground);margin:10px 0 0}
+.price-key strong{color:var(--foreground);letter-spacing:.04em;margin-right:2px}

@@ -4,6 +4,7 @@ import { signInInput, signUpInput } from '@/lib/account';
 import { getMaterialCategory, getTool, serviceBySlug } from '@/lib/catalogue';
 import { shopMaterials } from '@/lib/shop';
 import { getSupportDoc, supportOrder } from '@/lib/support';
+import { hasVastuDesign, vastuPage } from '@/lib/service-pages';
 import { toolPages } from '@/lib/tool-pages';
 import { buildEstimateInput, formatLakh, formatRupees, plywoodInput } from '@/lib/tools';
 
@@ -54,5 +55,25 @@ describe('account forms', () => {
     expect(signInInput.safeParse({ email: 'not-an-email', password: 'x' }).success).toBe(false);
     expect(signUpInput.safeParse({ fullName: 'Asha', email: 'a@b.co', password: '1234567' }).success).toBe(false);
     expect(signUpInput.safeParse({ fullName: 'Asha', email: 'a@b.co', password: '12345678' }).success).toBe(true);
+  });
+});
+
+describe('Vastu page', () => {
+  it('shows the five Stitch services, coming soon and without prices', () => {
+    expect(vastuPage.offers.map((o) => o.name)).toEqual([
+      'Home Assessment',
+      'Floor Plan Review',
+      'Renovation Guidance',
+      'Site Visit',
+      'Follow-up Consultation',
+    ]);
+    expect(vastuPage.status).toBe('Coming soon');
+    expect(vastuPage.offers.map((o) => o.id)).toContain(vastuPage.startWith.id);
+    expect(JSON.stringify(vastuPage)).not.toContain('₹');
+  });
+  it('applies only to the real Vastu service', () => {
+    expect(serviceBySlug('vastu')?.category).toBe('plan-design');
+    expect(hasVastuDesign('plan-design', 'vastu')).toBe(true);
+    expect(hasVastuDesign('plan-design', 'architecture-structural-engineering')).toBe(false);
   });
 });
