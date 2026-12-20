@@ -5,7 +5,7 @@ import { BrowseByStage } from '@/components/browse-by-stage';
 import { RenovationPaths } from '@/components/renovation-paths';
 import { MaterialsShowcase } from '@/components/materials-showcase';
 import { ConsumerBenefits } from '@/components/consumer-benefits';
-import { ArrowUp, ArrowUpRight, ArrowRight, HardHat, House, Check } from 'lucide-react';
+import { ArrowUp, ArrowUpRight, HardHat } from 'lucide-react';
 import { images, MISTRIQ_SITE, pageHead } from '@/lib/mistriq';
 export const Route = createFileRoute('/')({head:()=>pageHead('MistriQ — Everything your home needs','Build new, renovate or repair. Plan with Mistri, book verified professionals and buy materials at clear prices, from plot to handover and after.',images.hero),component:Home});
 function AskBox({compact=false}:{compact?:boolean}){
@@ -21,5 +21,4 @@ function Home(){return <main>
 <MaterialsShowcase/>
 <ConsumerBenefits/>
 <section className="wrap section final-ask"><div className="ask-banner"><span className="mistri-avatar"><HardHat size={23}/></span><h2>Not sure where to start? Ask Mistri.</h2><p>A little guidance can make the next step a lot clearer.</p><AskBox compact/></div><div className="help-grid"><Link to="/services"><span>Know what you need?</span><strong>Browse services and prices <ArrowUpRight size={14}/></strong></Link><a href="mailto:help@mistriq.com"><span>Rather talk to a person?</span><strong>help@mistriq.com <ArrowUpRight size={14}/></strong></a><a href={`https://wa.me/?text=${encodeURIComponent('We’re planning our home. Take a look at MistriQ: '+MISTRIQ_SITE)}`} target="_blank" rel="noreferrer"><span>Deciding with family?</span><strong>Send this page on WhatsApp <ArrowUpRight size={14}/></strong></a></div></section>
-<section className="pro-band"><div className="wrap"><div><h2>Grow your practice with homeowners<br/>who are ready to build or renovate.</h2><p>Bring your expertise. We’ll help you find the right projects.</p><div className="pro-perks"><span><Check size={14}/> Verified badge on your profile</span><span><Check size={14}/> Requests matched by PIN code</span><span><Check size={14}/> Scope agreed before work starts</span></div><Link className="button brand small" to="/join-as-professional">Apply as a professional <ArrowRight size={14}/></Link></div><div className="pro-drawing"><House size={145} strokeWidth={0.6}/><span>EXPERTISE THAT BUILDS TRUST.</span></div></div></section>
 </main>}
