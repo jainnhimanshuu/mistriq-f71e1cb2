@@ -857,7 +857,7 @@
    "how": "Private quotes",
    "youGet": "Work request",
    "priceFrom": null,
-   "image": "lp-pro-workforce",
+   "image": "workforce-mason",
    "packages": [],
    "deliverables": [
     "Work request",
@@ -888,7 +888,7 @@
    "how": "Private quotes",
    "youGet": "Work request",
    "priceFrom": null,
-   "image": "mistriq-cat-electrical",
+   "image": "workforce-electrician",
    "packages": [],
    "deliverables": [
     "Work request",
@@ -919,7 +919,7 @@
    "how": "Private quotes",
    "youGet": "Work request",
    "priceFrom": null,
-   "image": "mistriq-svc-kitchen",
+   "image": "workforce-plumber",
    "packages": [],
    "deliverables": [
     "Work request",
@@ -950,7 +950,7 @@
    "how": "Private quotes",
    "youGet": "Work request",
    "priceFrom": null,
-   "image": "mistriq-cat-doors",
+   "image": "workforce-carpenter",
    "packages": [],
    "deliverables": [
     "Work request",
@@ -981,7 +981,7 @@
    "how": "Private quotes",
    "youGet": "Work request",
    "priceFrom": null,
-   "image": "mistriq-cat-paint",
+   "image": "workforce-painter",
    "packages": [],
    "deliverables": [
     "Work request",
@@ -1012,7 +1012,7 @@
    "how": "Private quotes",
    "youGet": "Work request",
    "priceFrom": null,
-   "image": "mistriq-cat-tiles",
+   "image": "workforce-flooring-mason",
    "packages": [],
    "deliverables": [
     "Work request",
@@ -1043,7 +1043,7 @@
    "how": "Private quotes",
    "youGet": "Work request",
    "priceFrom": null,
-   "image": "mistriq-cat-doors",
+   "image": "workforce-upvc-aluminium",
    "packages": [],
    "deliverables": [
     "Work request",
@@ -1074,7 +1074,7 @@
    "how": "Private quotes",
    "youGet": "Work request",
    "priceFrom": null,
-   "image": "mistriq-cat-doors",
+   "image": "workforce-railing",
    "packages": [],
    "deliverables": [
     "Work request",
@@ -1105,7 +1105,7 @@
    "how": "Private quotes",
    "youGet": "Work request",
    "priceFrom": null,
-   "image": "mistriq-cat-doors",
+   "image": "workforce-woodwork",
    "packages": [],
    "deliverables": [
     "Work request",
@@ -1136,7 +1136,7 @@
    "how": "Private quotes",
    "youGet": "Work request",
    "priceFrom": null,
-   "image": "lp-pro-workforce",
+   "image": "workforce-other-specialist-contractors",
    "packages": [],
    "deliverables": [
     "Work request",

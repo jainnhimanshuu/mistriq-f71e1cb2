@@ -1,3 +1,13 @@
+import workforce0 from '@/assets/workforce/carpenter.jpg.asset.json';
+import workforce1 from '@/assets/workforce/electrician.jpg.asset.json';
+import workforce2 from '@/assets/workforce/flooring-mason.jpg.asset.json';
+import workforce3 from '@/assets/workforce/mason.jpg.asset.json';
+import workforce4 from '@/assets/workforce/other-specialist-contractors.jpg.asset.json';
+import workforce5 from '@/assets/workforce/painter.jpg.asset.json';
+import workforce6 from '@/assets/workforce/plumber.jpg.asset.json';
+import workforce7 from '@/assets/workforce/railing.jpg.asset.json';
+import workforce8 from '@/assets/workforce/upvc-aluminium.jpg.asset.json';
+import workforce9 from '@/assets/workforce/woodwork.jpg.asset.json';
 import img0 from '@/assets/catalogue/lp-journey-build.asset.json';
 import img1 from '@/assets/catalogue/lp-journey-handover.asset.json';
 import img2 from '@/assets/catalogue/lp-journey-plan.asset.json';
@@ -19,6 +29,17 @@ import img17 from '@/assets/catalogue/mistriq-svc-kitchen.asset.json';
 import img18 from '@/assets/catalogue/mistriq-svc-structure.asset.json';
 import img19 from '@/assets/catalogue/mistriq-svc-vastu.asset.json';
 const catalogueImages: Record<string, string> = {
+  'workforce-carpenter': workforce0.url,
+  'workforce-electrician': workforce1.url,
+  'workforce-flooring-mason': workforce2.url,
+  'workforce-mason': workforce3.url,
+  'workforce-other-specialist-contractors': workforce4.url,
+  'workforce-painter': workforce5.url,
+  'workforce-plumber': workforce6.url,
+  'workforce-railing': workforce7.url,
+  'workforce-upvc-aluminium': workforce8.url,
+  'workforce-woodwork': workforce9.url,
+
   'lp-journey-build': img0.url,
   'lp-journey-handover': img1.url,
   'lp-journey-plan': img2.url,
