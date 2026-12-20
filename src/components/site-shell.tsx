@@ -14,6 +14,13 @@ import {
   MapPin,
   Menu,
   PencilRuler,
+  ShieldCheck,
+  Tag,
+  ClipboardList,
+  Ruler,
+  Building2,
+  Compass,
+  FlaskConical,
   Shovel,
   Users,
   X,
@@ -22,6 +29,7 @@ import {
 import { useEffect, useRef, useState, type MouseEvent } from 'react';
 import { MISTRIQ_SITE } from '@/lib/mistriq';
 import logoAsset from '@/assets/mistriq-logo.svg.asset.json';
+import menuHome from '@/assets/catalogue/lp-journey-handover.asset.json';
 import logoOnDarkAsset from '@/assets/mistriq-logo-on-dark.svg.asset.json';
 import {
   allMaterialCategories,
@@ -43,17 +51,20 @@ const menuLabels: { id: MenuId; label: string }[] = [
   { id: 'tools', label: 'Free tools' },
 ];
 const categoryIcons: LucideIcon[] = [PencilRuler, FileText, Shovel, HardHat, Users, House];
+const assuranceIcons: LucideIcon[] = [ShieldCheck, Tag, MapPin, ClipboardList];
+const professionalIcons: LucideIcon[] = [Ruler, Building2, Compass, MapPin, FlaskConical];
 const groupIcons: LucideIcon[] = [Boxes, Droplets, Bath, DoorOpen];
 
 function Assurances({ items }: { items: readonly (readonly [string, string])[] }) {
   return (
     <ul className="mm-assurances">
-      {items.map(([title, text]) => (
-        <li key={title}>
-          <strong>{title}</strong>
-          <span>{text}</span>
-        </li>
-      ))}
+      {items.map(([title, text], i) => {
+        const Icon = assuranceIcons[i] ?? ShieldCheck;
+        return <li key={title}>
+          <Icon size={20} aria-hidden="true" />
+          <div><strong>{title}</strong><span>{text}</span></div>
+        </li>;
+      })}
     </ul>
   );
 }
@@ -65,7 +76,7 @@ function ServicesPanel() {
   const list = servicesInCategory(category.slug);
   return (
     <>
-      <div className="mm-grid">
+      <div className="mm-grid mm-grid-services">
         <div className="mm-col">
           <p className="mm-label">What do you need?</p>
           <ul className="mm-primary">
@@ -109,23 +120,27 @@ function ServicesPanel() {
         </div>
         <div className="mm-col mm-divided">
           <p className="mm-label">By professional</p>
-          <ul className="mm-list">
-            {category.professionals.map((p) => (
-              <li key={p.label}>
+          <ul className="mm-list mm-professionals">
+            {category.professionals.map((p, i) => {
+              const Icon = professionalIcons[i] ?? HardHat;
+              return <li key={p.label}>
                 <Link to="/services/$category/$service" params={{ category: category.slug, service: p.service }}>
-                  <span>{p.label}</span>
+                  <Icon size={18} aria-hidden="true" /><span>{p.label}</span>
                 </Link>
-              </li>
-            ))}
+              </li>;
+            })}
           </ul>
         </div>
-        <aside className="mm-aside">
+        <aside className="mm-aside mm-home-aside">
+          <div className="mm-aside-copy">
           <p className="mm-label">Not sure where to start</p>
           <p className="mm-aside-title">Tell us your plot and stage.</p>
           <p>We point you to the service that comes next, with its price where one is fixed.</p>
           <Link className="button dark small" to="/mistri">
             Ask a question <ArrowRight size={14} />
           </Link>
+          </div>
+          <img src={menuHome.url} alt="Modern two-storey home at dusk" width={600} height={600} loading="lazy" />
         </aside>
       </div>
       <Assurances items={serviceAssurances} />
@@ -291,15 +306,13 @@ export function SiteHeader() {
     <>
       <div className="utility">
         <div className="wrap utility-inner">
-          <Link to="/tools/$slug" params={{ slug: 'home-build-calculator' }}>
-            <span className="tiny-dot" /> Your home. A clearer way forward. <ArrowUpRight size={12} />
+          <Link to="/tools/$slug" params={{ slug: 'color-visualizer' }}>
+            New: Colour &amp; material visualizer <ArrowRight size={12} />
           </Link>
           <div className="utility-right">
             <span>English</span>
-            <span>Maharashtra</span>
-            <span>
-              <MapPin size={12} /> Nashik
-            </span>
+            <span><MapPin size={14} /> Maharashtra</span>
+            <span>Nashik</span>
           </div>
         </div>
       </div>
@@ -330,7 +343,7 @@ export function SiteHeader() {
               Sign in
             </a>
             <Link className="button dark small" to="/plan-my-home">
-              Plan my home <ArrowUpRight size={15} />
+              Plan my home
             </Link>
             <button
               type="button"
