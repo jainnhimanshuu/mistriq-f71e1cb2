@@ -1,0 +1,40 @@
+{
+  "source": "uploaded MistriQ design archive and supplied production URL",
+  "capabilities": [
+    {
+      "capability": "Homepage design and supplied images",
+      "source": "Stitch HTML and photographs",
+      "outcome": "Recreate as a web app",
+      "status": "verified",
+      "next_action": "None; verified in browser"
+    },
+    {
+      "capability": "Mistri guest chat",
+      "source": "Public production JavaScript",
+      "outcome": "Connect existing public guest API",
+      "status": "verified",
+      "next_action": "None; verified in browser"
+    },
+    {
+      "capability": "Saved home planning",
+      "source": "Production projects API",
+      "outcome": "Preserve existing authenticated planning on supplied website",
+      "status": "requires_sign_in",
+      "next_action": "Use original MistriQ sign-in; no account or record migration requested"
+    },
+    {
+      "capability": "Floor-plan image rendering",
+      "source": "Production tools API",
+      "outcome": "Document discovered API and show supplied inspiration images",
+      "status": "external_blocker",
+      "next_action": "Existing render service reports unreachable"
+    },
+    {
+      "capability": "Schema, records and auth identities",
+      "source": "Uploaded archive",
+      "outcome": "Not present in design archive; not a database migration",
+      "status": "not_in_scope",
+      "next_action": "None"
+    }
+  ]
+}

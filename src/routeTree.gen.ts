@@ -10,33 +10,53 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as MistriRouteImport } from './routes/mistri'
+import { Route as PlanMyHomeRouteImport } from './routes/plan-my-home'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const MistriRoute = MistriRouteImport.update({
+  id: '/mistri',
+  path: '/mistri',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PlanMyHomeRoute = PlanMyHomeRouteImport.update({
+  id: '/plan-my-home',
+  path: '/plan-my-home',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/mistri': typeof MistriRoute
+  '/plan-my-home': typeof PlanMyHomeRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/mistri': typeof MistriRoute
+  '/plan-my-home': typeof PlanMyHomeRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/mistri': typeof MistriRoute
+  '/plan-my-home': typeof PlanMyHomeRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths: '/' | '/mistri' | '/plan-my-home'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to: '/' | '/mistri' | '/plan-my-home'
+  id: '__root__' | '/' | '/mistri' | '/plan-my-home'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  MistriRoute: typeof MistriRoute
+  PlanMyHomeRoute: typeof PlanMyHomeRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +68,27 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/mistri': {
+      id: '/mistri'
+      path: '/mistri'
+      fullPath: '/mistri'
+      preLoaderRoute: typeof MistriRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/plan-my-home': {
+      id: '/plan-my-home'
+      path: '/plan-my-home'
+      fullPath: '/plan-my-home'
+      preLoaderRoute: typeof PlanMyHomeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  MistriRoute: MistriRoute,
+  PlanMyHomeRoute: PlanMyHomeRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

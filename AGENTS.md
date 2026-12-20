@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## MistriQ architecture
+- Use TanStack Start routes and shared site navigation; this keeps the supplied website experience consistent across pages.
+- Connect guest guidance to the existing MistriQ API through a validated server function; keep saved-project sign-in on the original service until a full account integration is requested.
+- Use Lovable asset pointers for supplied media, never embed reference page screenshots.

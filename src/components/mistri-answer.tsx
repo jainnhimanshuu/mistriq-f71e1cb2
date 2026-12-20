@@ -1,0 +1,8 @@
+import type { MistriResult } from '@/lib/mistri.functions';
+import { MISTRIQ_SITE } from '@/lib/mistriq';
+import { ArrowUpRight, TriangleAlert, HardHat } from 'lucide-react';
+function InlineText({text}:{text:string}){return <>{text.split(/(\*\*[^*]+\*\*)/g).map((part,i)=>part.startsWith('**')?<strong key={i}>{part.slice(2,-2)}</strong>:part)}</>}
+export function MistriAnswer({result,onSuggestion}:{result:MistriResult;onSuggestion?:(message:string)=>void}){
+ if(!result.ok)return <div className="api-error" role="alert"><TriangleAlert size={19}/><div><p>{result.message}</p><a href={`${MISTRIQ_SITE}${result.signIn?'/login':'/mistri'}`}>Continue on MistriQ <ArrowUpRight size={14}/></a></div></div>;
+ return <div className="mistri-answer"><div className="assistant-label"><span className="mistri-avatar"><HardHat size={18}/></span><strong>Mistri</strong><span>Your home-building assistant</span></div><div className="answer-text">{result.content.split('\n').map((line,i)=>line.startsWith('- ')?<div className="answer-bullet" key={i}><span>•</span><p><InlineText text={line.slice(2)}/></p></div>:<p key={i}><InlineText text={line}/></p>)}</div>{result.degraded&&<p className="muted">Limited guidance is available right now. Confirm advice with your architect or engineer.</p>}{onSuggestion&&result.suggestions.length>0&&<div className="prompt-chips">{result.suggestions.map(s=><button key={s.label} onClick={()=>onSuggestion(s.message)}>{s.label}<ArrowUpRight size={13}/></button>)}</div>}<div className="advice-note">Guidance, not a licensed professional’s sign-off. Confirm site-specific design, costs and approvals with your architect or engineer.</div></div>
+}
