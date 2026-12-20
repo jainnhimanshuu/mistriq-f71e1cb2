@@ -184,7 +184,8 @@ function InspectionChecks() {
 
 function GroupPageView() {
   const { category, page, services } = Route.useLoaderData();
-  const strip = services.slice(0, 4);
+  const showServiceCards = services.length > 0 && category.slug !== 'build-supervise';
+  const strip = showServiceCards ? services.slice(0, 4) : [];
   return (
     <main className="inner-page group-page">
       <div className="wrap gp-wrap">
@@ -202,7 +203,7 @@ function GroupPageView() {
               <a className="button dark" href={category.slug === 'build-supervise' ? '#checks' : services.length ? '#services' : '#cta'}>
                 {services.length || category.slug === 'build-supervise' ? page.primaryLabel : 'Plan my home'} <ArrowRight size={15} />
               </a>
-              {services.length > 0 && page.secondary && ('tool' in page.secondary ? (
+              {showServiceCards && page.secondary && ('tool' in page.secondary ? (
                 <Link className="button outline" to="/tools/$slug" params={{ slug: page.secondary.tool }}>
                   {page.secondary.label}
                 </Link>
@@ -250,7 +251,7 @@ function GroupPageView() {
 
       {category.slug === 'build-supervise' ? <InspectionChecks /> : null}
 
-      {services.length > 0 && <section className="wrap gp-wrap gp-section" id="services" aria-labelledby={page.sectionTitle ? 'services-title' : undefined} aria-label={page.sectionTitle ? undefined : `${category.name} services`}>
+      {showServiceCards && <section className="wrap gp-wrap gp-section" id="services" aria-labelledby={page.sectionTitle ? 'services-title' : undefined} aria-label={page.sectionTitle ? undefined : `${category.name} services`}>
         {page.sectionTitle ? <h2 id="services-title">{page.sectionTitle}</h2> : null}
         <p className="gp-lede">{page.sectionIntro}</p>
         <ul className="gp-cards">
