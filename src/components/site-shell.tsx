@@ -21,6 +21,8 @@ import {
 } from 'lucide-react';
 import { useEffect, useRef, useState, type MouseEvent } from 'react';
 import { MISTRIQ_SITE } from '@/lib/mistriq';
+import logoAsset from '@/assets/mistriq-logo.svg.asset.json';
+import logoOnDarkAsset from '@/assets/mistriq-logo-on-dark.svg.asset.json';
 import {
   allMaterialCategories,
   getMaterialCategory,
@@ -304,7 +306,7 @@ export function SiteHeader() {
       <header className="site-header" ref={shellRef} onClick={closeOnLink}>
         <div className="wrap nav">
           <Link to="/" className="wordmark" aria-label="MistriQ home">
-            Mistri<span>Q</span>
+            <img src={logoAsset.url} alt="" width={3252} height={876} />
           </Link>
           <nav className="desktop-links" aria-label="Primary navigation">
             {menuLabels.map((m) => (
@@ -454,8 +456,8 @@ export function SiteFooter() {
     <footer className="site-footer">
       <div className="wrap footer-grid">
         <div>
-          <Link className="wordmark" to="/">
-            Mistri<span>Q</span>
+          <Link className="wordmark" to="/" aria-label="MistriQ home">
+            <img src={logoOnDarkAsset.url} alt="" width={3252} height={876} loading="lazy" />
           </Link>
           <p>
             Thoughtful expertise. Honest pricing.
