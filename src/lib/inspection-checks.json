@@ -1,0 +1,306 @@
+[
+ {
+  "id": "excavation",
+  "name": "Excavation",
+  "checks": 28,
+  "note": "Site preparation, foundation rebar, M20 concrete & curing",
+  "columns": [
+   {
+    "title": "SITE & LAYOUT",
+    "items": [
+     "Plot boundary & setback verification",
+     "Centerline & grid marking",
+     "Excavation depth per soil report",
+     "Trench width & side slope safety",
+     "Dewatering & water-table check"
+    ]
+   },
+   {
+    "title": "PCC & FOOTING BASE",
+    "items": [
+     "Anti-termite soil treatment",
+     "Loose soil & silt removal",
+     "PCC mix ratio 1:4:8 / 1:5:10",
+     "PCC thickness & level check",
+     "Curing & surface clean before rebar"
+    ]
+   },
+   {
+    "title": "REBAR & DOCUMENTATION",
+    "items": [
+     "Footing rebar grade & dia check",
+     "Cover block placement 50mm",
+     "Column starter bar alignment",
+     "Soil strata photo log",
+     "Engineer sign-off before pour"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "structure",
+  "name": "Structure",
+  "checks": 36,
+  "note": "Columns, beams & slabs, cube tests & QA sign-off",
+  "columns": [
+   {
+    "title": "REINFORCEMENT",
+    "items": [
+     "Fe 550D TMT bar grade & brand",
+     "Column & beam stirrup spacing",
+     "Lap length & anchorage check",
+     "Cover blocks 25mm / 40mm",
+     "Electrical conduit & sleeve cutouts"
+    ]
+   },
+   {
+    "title": "SHUTTERING & POUR",
+    "items": [
+     "Shuttering plumb, level & props",
+     "Shuttering oil & joint sealing",
+     "M20/M25 concrete slump test",
+     "Cube sample casting for 7/28d",
+     "Needle vibrator compaction"
+    ]
+   },
+   {
+    "title": "CURING & QA",
+    "items": [
+     "Deshuttering timeline compliance",
+     "Honeycombing & surface check",
+     "Ponding / wet Hessian curing 14d",
+     "Beam-column junction alignment",
+     "Structural engineer sign-off"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "masonry",
+  "name": "Masonry",
+  "checks": 24,
+  "note": "Brickwork mortar ratio, plastering & joint curing",
+  "columns": [
+   {
+    "title": "MATERIALS & MORTAR",
+    "items": [
+     "Brick / AAC block strength & brand",
+     "Mortar mix ratio 1:6 / 1:4",
+     "Pre-wetting of bricks before lay",
+     "Adhesive thickness for AAC blocks",
+     "Sand sieve & silt content check"
+    ]
+   },
+   {
+    "title": "WALL ALIGNMENT",
+    "items": [
+     "Plumb bob verticality check",
+     "Line dori horizontal alignment",
+     "Staggered vertical joints",
+     "Sill & lintel band reinforcement",
+     "Door/window frame holdfasts"
+    ]
+   },
+   {
+    "title": "PLASTERING & CURING",
+    "items": [
+     "Chicken mesh at RCC-masonry joint",
+     "Internal plaster 12mm / external 20mm",
+     "Right-angle corner & level check",
+     "Continuous curing 7–10 days",
+     "Masonry & plaster sign-off"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "electrical",
+  "name": "Electrical",
+  "checks": 42,
+  "note": "Cables & conduits, DB board & earthing, load tests",
+  "columns": [
+   {
+    "title": "CABLES & CONDUITS",
+    "items": [
+     "Wire gauge per load (Polycab/KEI)",
+     "Conduit depth in wall (min 20mm)",
+     "PVC conduit brand (AKG/Sudhakar)",
+     "Junction box placement",
+     "Wire colour coding compliance"
+    ]
+   },
+   {
+    "title": "DB BOARD & EARTHING",
+    "items": [
+     "DB board rating per load",
+     "MCB trip rating verification",
+     "Earth leakage circuit breaker",
+     "Earthing continuity test",
+     "Neutral and earth segregation"
+    ]
+   },
+   {
+    "title": "POINTS & FIXTURES",
+    "items": [
+     "Point locations per electrical drawing",
+     "Switch box level and plumb",
+     "Legrand Myrius / GM Luxury brand",
+     "Load test per circuit",
+     "EV point installation"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "plumbing",
+  "name": "Plumbing",
+  "checks": 38,
+  "note": "CPVC supply lines, 6-bar pressure test, drainage slope & fixtures",
+  "columns": [
+   {
+    "title": "SUPPLY LINES",
+    "items": [
+     "CPVC/UPVC pipe brand (Astral/Finolex)",
+     "Hot & cold line separation",
+     "Wall chase depth & clamping",
+     "Concealed diverter alignment",
+     "Mixer & tap point heights"
+    ]
+   },
+   {
+    "title": "PRESSURE & DRAINAGE",
+    "items": [
+     "6-bar hydrostatic pressure test",
+     "SWR pipe slope 1:40 to 1:60",
+     "Nahani trap & floor trap levels",
+     "Vent pipe & rainwater down-take",
+     "Shaft & sunken slab sleeves"
+    ]
+   },
+   {
+    "title": "FIXTURES & TESTING",
+    "items": [
+     "Sanitaryware level & sealing",
+     "Geyser & RO point connections",
+     "Overhead tank & float valve",
+     "Zero-leakage 24-hr hold test",
+     "Plumbing engineer sign-off"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "finishing",
+  "name": "Finishing",
+  "checks": 44,
+  "note": "Flooring bond & level, putty/paint coats, doors & windows",
+  "columns": [
+   {
+    "title": "FLOORING & TILING",
+    "items": [
+     "Vitrified tile batch & shade match",
+     "Hollowness tap test on tiles",
+     "Floor slope to bathroom traps",
+     "Epoxy grout & spacer uniformity",
+     "Skirting flush & level check"
+    ]
+   },
+   {
+    "title": "WALLS & PAINTING",
+    "items": [
+     "Wall putty 2-coat smoothness",
+     "Primer & emulsion coat count",
+     "Edge & ceiling line cut-in",
+     "Dampness & efflorescence check",
+     "False ceiling framing & level"
+    ]
+   },
+   {
+    "title": "DOORS & WINDOWS",
+    "items": [
+     "Door frame plumb & gap check",
+     "UPVC/aluminium window sealing",
+     "Hardware, locks & hinges test",
+     "Glass thickness & toughened stamp",
+     "Finishing stage sign-off"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "waterproofing",
+  "name": "Waterproofing",
+  "checks": 22,
+  "note": "Dr. Fixit / Fosroc batch check, terrace layers & 24-hr ponding test",
+  "columns": [
+   {
+    "title": "SURFACE PREP",
+    "items": [
+     "Concrete slab crack & laitance clean",
+     "V-groove & polymer mortar fill",
+     "Angle fillet (wata) at parapet",
+     "Core-cut & pipe sleeve sealing",
+     "Moisture & dust-free substrate"
+    ]
+   },
+   {
+    "title": "COATING & LAYERS",
+    "items": [
+     "Dr. Fixit / Fosroc batch check",
+     "2-coat elastomeric membrane",
+     "Fibre mesh at corners & joints",
+     "Brick-bat coba slope 1:100",
+     "China mosaic / tile top protection"
+    ]
+   },
+   {
+    "title": "PONDING & QA",
+    "items": [
+     "24-hr water ponding test",
+     "Zero-dampness ceiling check",
+     "Bathroom sunken slab coating",
+     "Balcony & planter box sealing",
+     "Waterproofing warranty sign-off"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "handover",
+  "name": "Handover",
+  "checks": 38,
+  "note": "Systems operational test, crack survey, warranties & key handover",
+  "columns": [
+   {
+    "title": "SYSTEMS & MEP",
+    "items": [
+     "Main DB & MCB load test",
+     "Earthing & ELCB trip test",
+     "Plumbing flow & drainage test",
+     "AC, geyser & exhaust check",
+     "Lift / pump / solar operational"
+    ]
+   },
+   {
+    "title": "SNAG & FINISHES",
+    "items": [
+     "Room-by-room crack survey",
+     "Door/window lock & alignment",
+     "Paint touch-up & tile polish",
+     "Terrace & balcony slope check",
+     "Deep cleaning & debris removal"
+    ]
+   },
+   {
+    "title": "DOCS & KEYS",
+    "items": [
+     "As-built electrical/plumbing plans",
+     "Material & appliance warranties",
+     "Municipal & completion records",
+     "Meter & society NOC handover",
+     "Final key & digital sign-off"
+    ]
+   }
+  ]
+ }
+]

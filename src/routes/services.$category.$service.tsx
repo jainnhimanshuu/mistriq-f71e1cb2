@@ -54,7 +54,7 @@ function ServicePage() {
       <Crumbs>
         <Link to="/services">Services</Link>
         <CrumbSep />
-        <Link to="/services" search={{ category: category.slug }}>
+        <Link to="/services/$category" params={{ category: category.slug }}>
           {category.name}
         </Link>
         <CrumbSep />
@@ -247,7 +247,7 @@ function ServicePage() {
         <section className="sd-related" aria-labelledby="related-title">
           <div className="sd-related-head">
             <h2 id="related-title">More in {category.name}</h2>
-            <Link className="text-link" to="/services" search={{ category: category.slug }}>
+            <Link className="text-link" to="/services/$category" params={{ category: category.slug }}>
               View all <ArrowRight size={13} />
             </Link>
           </div>

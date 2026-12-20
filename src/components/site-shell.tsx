@@ -85,8 +85,8 @@ function ServicesPanel() {
               return (
                 <li key={c.slug}>
                   <Link
-                    to="/services"
-                    search={{ category: c.slug }}
+                    to="/services/$category"
+                    params={{ category: c.slug }}
                     className={i === active ? 'is-active' : ''}
                     onMouseEnter={() => setActive(i)}
                     onFocus={() => setActive(i)}
@@ -393,7 +393,7 @@ export function SiteHeader() {
                       {m.id === 'services' && (
                         <>
                           {serviceCategories.map((c) => (
-                            <Link key={c.slug} to="/services" search={{ category: c.slug }}>
+                            <Link key={c.slug} to="/services/$category" params={{ category: c.slug }}>
                               <strong>{c.name}</strong>
                               <span>{c.menuDescription}</span>
                             </Link>

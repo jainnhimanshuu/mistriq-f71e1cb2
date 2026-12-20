@@ -35,3 +35,4 @@ use the editor.
 - Use Lovable asset pointers for supplied media, never embed reference page screenshots.
 - Keep the mirrored service, material and tool catalogue in src/lib/catalogue.ts and its JSON data; menus, group pages and detail pages all read from it so names, prices and links stay in step.
 - Booking, the materials shop, the calculators, sign-in and support pages link out to the original MistriQ site; they need its accounts and live data.
+- Keep the design content for service group pages (hero copy, photo keys, sample panels, inspection checklists) in src/lib/group-pages.ts; the page takes its service list and prices from the catalogue so the two never disagree.
