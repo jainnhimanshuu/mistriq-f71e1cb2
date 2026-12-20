@@ -1014,6 +1014,19 @@ main.inner-page:not(.wrap){padding-top:0}
 .price-key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--muted-foreground);margin:10px 0 0}
 .price-key strong{color:var(--foreground);letter-spacing:.04em;margin-right:2px}
 
+/* ---------- Consumer benefits: editorial three-pillar layout ---------- */
+.consumer-benefits{padding-top:64px;padding-bottom:64px}
+.benefits-heading{display:grid;grid-template-columns:minmax(0,.65fr) minmax(0,1.35fr);gap:48px;align-items:center;margin-bottom:38px}
+.benefits-count{display:flex;align-items:center;gap:22px}.benefits-count>span{font-family:var(--font-serif);font-size:116px;line-height:.9;letter-spacing:-.07em;color:var(--brand-dark)}.benefits-count p{font-size:17px;line-height:1.4;color:var(--foreground)}
+.benefits-intro h2{font-size:35px;line-height:1.18}.benefits-intro h2 span{color:var(--brand-dark)}.benefits-intro>p{font-size:13px;line-height:1.8;margin-top:15px;max-width:580px}
+.benefits-groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--border);border-radius:18px;overflow:hidden;background:var(--card)}
+.benefits-group{padding:28px 26px 8px;border-top:3px solid var(--brand-dark);min-width:0}.benefits-group+.benefits-group{border-left:1px solid var(--border)}.benefits-group:nth-child(2){border-top-color:var(--success);background:var(--secondary)}.benefits-group:nth-child(3){border-top-color:var(--foreground)}
+.benefits-group-number{display:block;font-size:11px;font-family:monospace;color:var(--muted-foreground);margin-bottom:14px}.benefits-group-heading h3{font-size:25px;line-height:1.25}.benefits-group-heading>p{font-size:11px;line-height:1.6;margin-top:8px}
+.benefits-list{list-style:none;margin:23px 0 0;padding:0}.benefits-list li{display:grid;grid-template-columns:21px minmax(0,1fr);gap:13px;padding:20px 0;border-top:1px solid var(--border);min-height:108px}.benefits-list svg{margin-top:2px;color:var(--brand-dark)}.benefits-group:nth-child(2) .benefits-list svg{color:var(--success)}.benefits-group:nth-child(3) .benefits-list svg{color:var(--foreground)}.benefits-list h4{font-size:14px;font-weight:600;line-height:1.4}.benefits-list p{font-size:12px;line-height:1.65;margin-top:6px}
+.benefits-closing{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:26px}.benefits-closing>span{width:6px;height:6px;border-radius:50%;background:var(--brand);flex-shrink:0}.benefits-closing p{font-size:12px}.benefits-closing strong{font-weight:500;color:var(--foreground)}
+@media(max-width:1000px){.benefits-heading{gap:30px}.benefits-count>span{font-size:100px}.benefits-count{gap:16px}.benefits-count p{font-size:15px}.benefits-intro h2{font-size:30px}.benefits-group{padding:24px 19px 6px}.benefits-group-heading h3{font-size:23px}.benefits-list li{min-height:118px;gap:10px}}
+@media(max-width:760px){.consumer-benefits{padding-top:40px;padding-bottom:40px}.benefits-heading{grid-template-columns:minmax(0,1fr);gap:24px;margin-bottom:28px}.benefits-count>span{font-size:80px}.benefits-count p{font-size:16px}.benefits-intro h2{font-size:29px}.benefits-groups{grid-template-columns:minmax(0,1fr)}.benefits-group{padding:24px 22px 6px}.benefits-group+.benefits-group{border-left:0}.benefits-group-heading h3{font-size:26px}.benefits-list{margin-top:20px}.benefits-list li{min-height:0;padding:18px 0;gap:14px}.benefits-list p{font-size:13px}.benefits-closing{align-items:flex-start;justify-content:flex-start;gap:10px}.benefits-closing>span{margin-top:7px}}
+
 /* ---------- Real catalogue products on the homepage ---------- */
  .material-split{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:54px;align-items:center}
 .material-story h2{font-size:38px;line-height:1.15}.material-story h2 span{color:var(--brand-dark)}

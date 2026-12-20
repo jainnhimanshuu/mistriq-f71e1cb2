@@ -1,4 +1,5 @@
 # MistriQ
+- [x] Replace the homepage material-quote section with twelve consumer benefits and verify desktop, current-screen and phone layouts.
 - [x] Split homepage materials into assurance information and five real-photo material categories.
 - [x] Redesign the homepage materials section with genuine catalogue product photos and direct links to the MistriQ shop.
 - [x] Replace homepage renovation photos with an Indian room renovation, terrace extension, and MistriQ-uniformed repair team.
@@ -32,5 +33,5 @@
 - [x] Vastu page in the Stitch "Home Vastu services" design, showing the five Stitch services without prices, marked coming soon (owner's choice).
 - [x] Bring the remaining inner pages in line with Stitch: free tools directory, about, join as a professional.
 - [x] Replace rupee prices on every page with a ₹₹ (low) to ₹₹₹₹ (high) range marker.
-- [ ] Left as rupee amounts on purpose: calculator results, the sample material quote on the homepage, policy text and the budget field. Waits on the owner saying whether these should change too.
+- [ ] Left as rupee amounts on purpose: calculator results, policy text and the budget field. Waits on the owner saying whether these should change too.
 - [ ] Professional application form (steps 1–4) still completes on the original MistriQ site.
