@@ -20,16 +20,6 @@ const actions = [
   { icon: Camera, kicker: 'PHOTO OR PASTE', title: 'Upload Parchi', text: 'Send your list as a photo, PDF or text.', path: '/marketplace/rfq' },
 ] as const;
 
-/** Each trade tile opens the matching hire-a-trade service page. */
-const tradeService: Record<string, string> = {
-  plumbing: 'plumber',
-  electrical: 'electrician',
-  painting: 'painter',
-  tiling: 'flooring-mason',
-  carpentry: 'carpenter',
-  mason: 'mason',
-  fabricator: 'railing',
-};
 const quantityTools = [
   ['home-build-calculator', 'What will the house cost?'],
   ['material-calculator', 'How many boxes of tiles?'],
@@ -159,7 +149,7 @@ function MaterialsPage() {
               const image = shopImage(t.image);
               return (
                 <li key={t.code}>
-                  <Link to="/services/$category/$service" params={{ category: 'workforce-contractors', service: tradeService[t.code] ?? 'other-specialist-contractors' }}>
+                  <Link to="/services/$category" params={{ category: 'workforce-contractors' }}>
                     {image ? <img src={image} alt="" width={640} height={480} loading="lazy" /> : null}
                     <span>{t.label}</span>
                   </Link>

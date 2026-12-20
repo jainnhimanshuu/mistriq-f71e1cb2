@@ -1,7 +1,7 @@
 import { Link } from '@tanstack/react-router';
 import { useEffect, useState, type CSSProperties } from 'react';
 import { ArrowLeft, ArrowRight, ArrowUpRight, Pause, Play } from 'lucide-react';
-import { getService , priceBand } from '@/lib/catalogue';
+import { getCategory, getService , priceBand } from '@/lib/catalogue';
 import plot from '@/assets/catalogue/lp-journey-plot.asset.json';
 import plan from '@/assets/catalogue/lp-journey-plan.asset.json';
 import approvals from '@/assets/catalogue/mistriq-svc-approvals.asset.json';
@@ -16,12 +16,12 @@ type Stage = { name: string; detail: string; services: [category: string, slug: 
 export const buildStages: Stage[] = [
   { name: 'Imagine', detail: 'Turn your ideas into a clear brief. Tell Mistri what you have in mind.', services: [['plan-design', 'vastu']] },
   { name: 'Plan', detail: 'Get architectural drawings and structural guidance for your new home or renovation.', services: [['plan-design', 'architecture-structural-engineering']] },
-  { name: 'Prepare', detail: 'Get approvals and documentation in place before work begins.', services: [['approvals-documentation', 'building-approvals'], ['approvals-documentation', 'plan-documentation'], ['approvals-documentation', 'bank-documentation']] },
-  { name: 'Execute', detail: 'Prepare your site and find the right workforce for the work ahead.', services: [['site-groundwork', 'site-preparation'], ['site-groundwork', 'jcb-excavation'], ['workforce-contractors', 'mason']] },
-  { name: 'Structure', detail: 'Book independent structural checks at the important milestones.', services: [['build-supervise', 'structural-supervision'], ['build-supervise', 'waterproofing']] },
-  { name: 'Assured', detail: 'Keep scope in writing and arrange inspections to verify site progress.', services: [['build-supervise', 'site-inspection'], ['build-supervise', 'plumbing'], ['build-supervise', 'electrical']] },
-  { name: 'Finish', detail: 'Bring your home together with finishes, fittings and quality checks.', services: [['build-supervise', 'flooring'], ['build-supervise', 'painting'], ['workforce-contractors', 'carpenter']] },
-  { name: 'Handover', detail: 'Review the completed work and prepare for a confident move-in.', services: [['build-supervise', 'final-quality-inspection'], ['home-care', 'post-construction-maintenance']] },
+  { name: 'Prepare', detail: 'Get approvals and documentation in place before work begins.', services: [['approvals-documentation', ''], ['approvals-documentation', ''], ['approvals-documentation', '']] },
+  { name: 'Execute', detail: 'Prepare your site and find the right workforce for the work ahead.', services: [['site-groundwork', ''], ['site-groundwork', ''], ['workforce-contractors', '']] },
+  { name: 'Structure', detail: 'Book independent structural checks at the important milestones.', services: [['build-supervise', ''], ['build-supervise', '']] },
+  { name: 'Assured', detail: 'Keep scope in writing and arrange inspections to verify site progress.', services: [['build-supervise', ''], ['build-supervise', ''], ['build-supervise', '']] },
+  { name: 'Finish', detail: 'Bring your home together with finishes, fittings and quality checks.', services: [['build-supervise', ''], ['build-supervise', ''], ['workforce-contractors', '']] },
+  { name: 'Handover', detail: 'Review the completed work and prepare for a confident move-in.', services: [['build-supervise', ''], ['home-care', '']] },
 ];
 
 const two = (n: number) => String(n).padStart(2, '0');
@@ -58,10 +58,10 @@ export function BuildJourney() {
   const last = buildStages.length - 1;
   const current = buildStages[stage] ?? buildStages[0]!;
   const photo = stagePhotos[stage] ?? stagePhotos[0]!;
-  const rows = current.services.flatMap(([category, slug]) => {
-    const s = getService(category, slug);
-    return s ? [s] : [];
-  });
+  const rows = Array.from(new Map(current.services.flatMap(([category, slug]) => {
+    const s = slug ? getService(category, slug) : getCategory(category);
+    return s ? [{ category, slug, title: 'title' in s ? s.title : s.name, priceFrom: 'priceFrom' in s ? s.priceFrom : null }] : [];
+  }).map((row) => [`${row.category}/${row.slug}`, row])).values());
   const progress: CSSProperties = { ['--p' as string]: stage / last };
   return (
     <section className="wrap bj" aria-labelledby="bj-title">
@@ -97,10 +97,10 @@ export function BuildJourney() {
             <p>{current.detail}</p>
             <ul className="bj-list">
               {rows.map((s) => (
-                <li key={s.slug}>
-                  <Link to="/services/$category/$service" params={{ category: s.category, service: s.slug }}>
+                <li key={`${s.category}/${s.slug}`}>
+                  <Link to={s.slug ? "/services/$category/$service" : "/services/$category"} params={{ category: s.category, service: s.slug }}>
                     <span>{s.title}</span>
-                    <em>{priceBand(s.priceFrom) ?? 'Hire a professional'}</em>
+                    <em>{s.slug ? priceBand(s.priceFrom) : 'Explore group'}</em>
                     <ArrowUpRight size={15} />
                   </Link>
                 </li>

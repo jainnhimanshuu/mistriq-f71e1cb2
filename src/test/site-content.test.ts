@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { renovationPaths } from '@/components/renovation-paths';
 import { signInInput, signUpInput } from '@/lib/account';
-import { getMaterialCategory, getTool, serviceBySlug } from '@/lib/catalogue';
+import { getCategory, getMaterialCategory, getTool, serviceBySlug } from '@/lib/catalogue';
 import { shopMaterials } from '@/lib/shop';
 import { getSupportDoc, supportOrder } from '@/lib/support';
 import { hasVastuDesign, vastuPage } from '@/lib/service-pages';
@@ -10,7 +10,7 @@ import { buildEstimateInput, formatLakh, formatRupees, plywoodInput } from '@/li
 
 describe('renovation section', () => {
   it('links only to services that exist', () => {
-    for (const path of renovationPaths) for (const slug of path.services) expect(serviceBySlug(slug), slug).toBeDefined();
+    for (const path of renovationPaths) for (const slug of path.services) expect(getCategory(slug), slug).toBeDefined();
   });
 });
 describe('materials storefront', () => {

@@ -185,7 +185,7 @@ export const journeyStages = [
     intro: 'Get the papers ready for the municipal office and the bank. They decide. We help you file it right.',
     image: 'mistriq-svc-approvals',
     startHere: '',
-    fixed: ['building-approvals', 'plan-documentation', 'bank-documentation', 'required-certificates-document-support'],
+    fixed: [] as string[],
     hire: [] as string[],
   },
   {
@@ -194,7 +194,7 @@ export const journeyStages = [
     intro: 'Clear and open the site, and find water, before the foundation work starts.',
     image: 'lp-journey-plot',
     startHere: '',
-    fixed: ['jcb-excavation', 'borewell', 'site-preparation'],
+    fixed: [] as string[],
     hire: [] as string[],
   },
   {
@@ -203,8 +203,8 @@ export const journeyStages = [
     intro: 'Check the work while the walls are still open. Hire trades for the jobs you name.',
     image: 'lp-journey-build',
     startHere: '',
-    fixed: ['site-inspection', 'structural-supervision', 'plumbing', 'electrical', 'waterproofing'],
-    hire: ['mason', 'electrician', 'plumber', 'other-specialist-contractors'],
+    fixed: [] as string[],
+    hire: [] as string[],
   },
   {
     id: 'finishing',
@@ -212,8 +212,8 @@ export const journeyStages = [
     intro: 'Floors, paint, doors and windows. Scope the job before the crew arrives.',
     image: 'mistriq-living-room',
     startHere: '',
-    fixed: ['flooring', 'painting'],
-    hire: ['carpenter', 'upvc-aluminium', 'railing', 'woodwork', 'painter', 'flooring-mason'],
+    fixed: [] as string[],
+    hire: [] as string[],
   },
   {
     id: 'after-completion',
@@ -221,14 +221,7 @@ export const journeyStages = [
     intro: "A snag list before you take the keys, and care once you've moved in.",
     image: 'lp-journey-handover',
     startHere: '',
-    fixed: [
-      'final-quality-inspection',
-      'pest-control',
-      'sewage-cleaning',
-      'drain-cleaning',
-      'water-tank-cleaning',
-      'post-construction-maintenance',
-    ],
+    fixed: [] as string[],
     hire: [] as string[],
   },
 ];

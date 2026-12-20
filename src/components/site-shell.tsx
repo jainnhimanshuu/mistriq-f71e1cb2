@@ -108,7 +108,8 @@ function ServicesPanel() {
           </ul>
         </div>
         <div className="mm-col mm-divided">
-          <p className="mm-label">By service</p>
+          <p className="mm-label">{list.length ? 'By service' : category.name}</p>
+          {list.length === 0 && <p>{category.menuDescription}</p>}
           <ul className="mm-list">
             {list.map((s) => (
               <li key={s.slug}>
@@ -121,7 +122,8 @@ function ServicesPanel() {
           </ul>
         </div>
         <div className="mm-col mm-divided">
-          <p className="mm-label">By professional</p>
+          {category.professionals.length > 0 && <p className="mm-label">By professional</p>}
+          {category.professionals.length === 0 && <Link className="text-link" to="/services/$category" params={{ category: category.slug }}>Explore {category.name} <ArrowRight size={14} /></Link>}
           <ul className="mm-list mm-professionals">
             {category.professionals.map((p, i) => {
               const Icon = professionalIcons[i] ?? HardHat;

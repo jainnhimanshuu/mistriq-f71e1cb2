@@ -149,12 +149,7 @@ export const groupPages: GroupPage[] = [
     sectionEyebrow: 'APPROVAL SERVICES',
     sectionTitle: 'What approvals does your home build need?',
     sectionIntro: 'Browse the papers your project will be asked for, or connect directly with a specialist.',
-    serviceImages: {
-      'building-approvals': 'approvals-sanction',
-      'plan-documentation': 'approvals-plan-documentation',
-      'bank-documentation': 'approvals-bank',
-      'required-certificates-document-support': 'approvals-noc',
-    },
+    serviceImages: {},
     sample: {
       title: 'What your review looks like',
       text: 'No confusing legal jargon. We organize every finding into a plain-language checklist showing what is verified, what needs follow-up, and what is missing from your file.',
@@ -217,7 +212,7 @@ export const groupPages: GroupPage[] = [
     sectionEyebrow: 'GROUNDWORK SERVICES',
     sectionTitle: 'Every machine and crew before masonry begins.',
     sectionIntro: 'So your plot is cleared, excavated and watered without idle labour or surprise haulage bills.',
-    serviceImages: { 'jcb-excavation': 'site-jcb', borewell: 'site-borewell', 'site-preparation': 'site-site-prep' },
+    serviceImages: {},
     sample: {
       title: 'What your site log looks like',
       text: 'Every machine shift and material tipper is logged in plain language — daily JCB hours, load counts, borewell depth, and photo-verified deliveries stored in one record.',
@@ -258,16 +253,7 @@ export const groupPages: GroupPage[] = [
     sectionEyebrow: 'BUILD & SUPERVISE SERVICES',
     sectionTitle: '',
     sectionIntro: 'Book a single visit or ongoing supervision. Every service shows its scope and price first.',
-    serviceImages: {
-      'site-inspection': 'build-masonry',
-      'structural-supervision': 'build-structure',
-      plumbing: 'build-plumbing',
-      electrical: 'build-electrical',
-      flooring: 'build-finishing',
-      waterproofing: 'build-waterproofing',
-      painting: 'care-colour',
-      'final-quality-inspection': 'build-handover',
-    },
+    serviceImages: {},
     cta: {
       eyebrow: 'ONE RECORD',
       title: 'See every check in one place',
@@ -291,12 +277,7 @@ export const groupPages: GroupPage[] = [
     sectionEyebrow: 'TRADES YOU CAN HIRE',
     sectionTitle: 'Hire for the job you name.',
     sectionIntro: 'Pick a trade, describe the work, and get matched with professionals who cover your PIN code.',
-    serviceImages: {
-      electrician: 'workforce-electrician',
-      plumber: 'workforce-plumber',
-      'flooring-mason': 'workforce-flooring-mason',
-      painter: 'workforce-painter',
-    },
+    serviceImages: {},
     cta: {
       eyebrow: 'POST YOUR WORK',
       title: 'Not sure which trade the job needs?',
@@ -320,13 +301,7 @@ export const groupPages: GroupPage[] = [
     sectionEyebrow: 'HOME CARE SERVICES',
     sectionTitle: 'Everything your home needs after construction.',
     sectionIntro: 'Look after the house after you move in, one scheduled visit at a time.',
-    serviceImages: {
-      'pest-control': 'care-pest',
-      'sewage-cleaning': 'care-sewage',
-      'drain-cleaning': 'care-drain',
-      'water-tank-cleaning': 'care-tank',
-      'post-construction-maintenance': 'care-upkeep',
-    },
+    serviceImages: {},
     sample: {
       title: 'What your home care log looks like',
       text: 'Every Home Care visit is documented in a single maintenance record, with before-and-after photographs and the materials used, so nothing is ever lost.',

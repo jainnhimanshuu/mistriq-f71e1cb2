@@ -149,10 +149,9 @@ function InspectionChecks() {
               <p>The table uses reference specifications. Your supervisor confirms the criteria applicable to your site.</p>
               <Link
                 className="button dark small"
-                to="/services/$category/$service"
-                params={{ category: 'build-supervise', service: 'site-inspection' }}
+                to="/plan-my-home"
               >
-                Book a site inspection <ArrowRight size={14} />
+                Plan my home <ArrowRight size={14} />
               </Link>
             </div>
           </div>
@@ -203,10 +202,10 @@ function GroupPageView() {
             <h1>{page.headline}</h1>
             <p>{page.intro}</p>
             <div className="inline-actions">
-              <a className="button dark" href={category.slug === 'build-supervise' ? '#checks' : '#services'}>
-                {page.primaryLabel} <ArrowRight size={15} />
+              <a className="button dark" href={category.slug === 'build-supervise' ? '#checks' : services.length ? '#services' : '#cta'}>
+                {services.length || category.slug === 'build-supervise' ? page.primaryLabel : 'Plan my home'} <ArrowRight size={15} />
               </a>
-              {page.secondary && ('tool' in page.secondary ? (
+              {services.length > 0 && page.secondary && ('tool' in page.secondary ? (
                 <Link className="button outline" to="/tools/$slug" params={{ slug: page.secondary.tool }}>
                   {page.secondary.label}
                 </Link>
@@ -236,7 +235,7 @@ function GroupPageView() {
           </figure>
         </header>
 
-        <ol className="gp-strip" aria-label={`${category.name} at a glance`}>
+        {strip.length > 0 && <ol className="gp-strip" aria-label={`${category.name} at a glance`}>
           {strip.map((s, i) => (
             <li key={s.slug}>
               <a href={`#service-${s.slug}`}>
@@ -249,12 +248,12 @@ function GroupPageView() {
               </a>
             </li>
           ))}
-        </ol>
+        </ol>}
       </div>
 
       {category.slug === 'build-supervise' ? <InspectionChecks /> : null}
 
-      <section className="wrap gp-wrap gp-section" id="services" aria-labelledby={page.sectionTitle ? 'services-title' : undefined} aria-label={page.sectionTitle ? undefined : `${category.name} services`}>
+      {services.length > 0 && <section className="wrap gp-wrap gp-section" id="services" aria-labelledby={page.sectionTitle ? 'services-title' : undefined} aria-label={page.sectionTitle ? undefined : `${category.name} services`}>
         {page.sectionTitle ? <h2 id="services-title">{page.sectionTitle}</h2> : null}
         <p className="gp-lede">{page.sectionIntro}</p>
         <ul className="gp-cards">
@@ -262,7 +261,7 @@ function GroupPageView() {
             <ServiceCard key={s.slug} service={s} index={i} page={page} />
           ))}
         </ul>
-      </section>
+      </section>}
 
       {page.sample ? (
         <section className="gp-band" id="sample" aria-labelledby="sample-title">

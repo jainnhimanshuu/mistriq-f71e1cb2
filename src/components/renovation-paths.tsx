@@ -1,6 +1,6 @@
 import { Link } from '@tanstack/react-router';
 import { ArrowRight } from 'lucide-react';
-import { catalogueImage, serviceBySlug , priceBand } from '@/lib/catalogue';
+import { catalogueImage, getCategory } from '@/lib/catalogue';
 
 /** Ways into MistriQ for a home that already stands; every link is a real catalogue service. */
 export const renovationPaths = [
@@ -9,21 +9,21 @@ export const renovationPaths = [
     title: 'Renovate a room',
     text: 'Kitchen, bathroom, floors or paint. Get the scope checked before the crew arrives.',
     image: 'mistriq-svc-kitchen',
-    services: ['flooring', 'painting', 'waterproofing', 'woodwork'],
+    services: ['build-supervise', 'workforce-contractors'],
   },
   {
     id: 'add-floor',
     title: 'Add a floor',
     text: 'Have the existing structure checked before you add load, and file the right papers.',
     image: 'mistriq-svc-structure',
-    services: ['structural-supervision', 'architecture-structural-engineering', 'building-approvals'],
+    services: ['plan-design', 'build-supervise', 'approvals-documentation'],
   },
   {
     id: 'repair',
     title: 'Repair and upkeep',
     text: 'Leaks, wiring, pests and tanks. Book one visit for the problem in front of you.',
     image: 'lp-pro-care',
-    services: ['plumbing', 'electrical', 'pest-control', 'post-construction-maintenance'],
+    services: ['build-supervise', 'home-care'],
   },
 ] as const;
 
@@ -48,12 +48,12 @@ export function RenovationPaths() {
               <p>{path.text}</p>
               <ul>
                 {path.services.map((slug) => {
-                  const s = serviceBySlug(slug);
+                  const s = getCategory(slug);
                   return s ? (
                     <li key={slug}>
-                      <Link to="/services/$category/$service" params={{ category: s.category, service: s.slug }}>
-                        <span>{s.title}</span>
-                        <em>{priceBand(s.priceFrom) ?? 'Quote after visit'}</em>
+                      <Link to="/services/$category" params={{ category: s.slug }}>
+                        <span>{s.name}</span>
+                        <em>Explore group</em>
                       </Link>
                     </li>
                   ) : null;
