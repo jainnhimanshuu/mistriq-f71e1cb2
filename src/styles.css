@@ -461,6 +461,7 @@ main.inner-page:not(.wrap){padding-top:0}
 .gp-tabs button.is-active{background:var(--card);border-bottom-color:var(--brand-dark)}
 .gp-tabs button.is-active strong{color:var(--brand-dark)}
 .gp-tabs button:focus-visible{outline-offset:-3px}
+@media(max-width:760px){.gp-tabs button{flex:0 0 calc(100% / 3.5);min-width:0;padding:12px 10px}.gp-tabs button strong{font-size:12px;line-height:1.35;overflow-wrap:anywhere}.gp-tabs button em{font-size:11px}.gp-tabs{overscroll-behavior-x:contain}}
 .gp-checks-head{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 28px;border-bottom:1px solid var(--border)}
 .gp-checks-head h3{font-family:var(--font-sans);font-size:17px;font-weight:600;letter-spacing:0}
 .gp-checks-head p{font-size:13px}
