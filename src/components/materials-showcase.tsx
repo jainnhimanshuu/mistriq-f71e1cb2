@@ -1,3 +1,4 @@
+import { MISTRIQ_SHOP } from '@/lib/mistriq';
 import { ArrowUpRight, ShieldCheck, PackageCheck, ReceiptText } from 'lucide-react';
 const ultratech = { url: '/images/products/ultratech.png' };
 const plywood = { url: '/images/shop/mat-plywood-laminates.jpg' };
@@ -5,7 +6,7 @@ const paint = { url: '/images/products/paint-category.png' };
 const wires = { url: '/images/products/wires-category.png' };
 const bathware = { url: '/images/shop/mat-bath.jpg' };
 
-const shopUrl = 'https://mistriq-app.up.railway.app';
+const shopUrl = MISTRIQ_SHOP;
 const materials = [
   { name: 'Cement', brand: 'UltraTech', detail: 'PPC · 50 kg bag', image: ultratech.url, category: 'cement-concrete' },
   { name: 'Paint', brand: 'Birla Opus', detail: 'Color Fresh interior emulsion', image: paint.url, category: 'paint' },

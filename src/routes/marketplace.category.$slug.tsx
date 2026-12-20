@@ -2,7 +2,7 @@ import { createFileRoute, Link, notFound, type ErrorComponentProps } from '@tans
 import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import { AssuranceStrip, Crumbs, CrumbSep, PageMissing } from '@/components/catalogue-ui';
 import { catalogueImage, getMaterialCategory, materialAssurances } from '@/lib/catalogue';
-import { MISTRIQ_SITE, pageHead } from '@/lib/mistriq';
+import { MISTRIQ_SHOP, pageHead } from '@/lib/mistriq';
 const paint = { url: '/images/mistriq-paint.png' };
 const tiles = { url: '/images/mistriq-tiles.png' };
 const bathroom = { url: '/images/mistriq-bathroom.png' };
@@ -71,10 +71,10 @@ function MaterialCategoryPage() {
             date are confirmed before dispatch.
           </p>
           <div className="inline-actions">
-            <a className="button dark small" href={`${MISTRIQ_SITE}/marketplace/category/${category.slug}`}>
+            <a className="button dark small" href={`${MISTRIQ_SHOP}/marketplace/category/${category.slug}`}>
               Shop {category.name} <ArrowUpRight size={14} />
             </a>
-            <a className="button outline small" href={`${MISTRIQ_SITE}/marketplace/rfq`}>
+            <a className="button outline small" href={`${MISTRIQ_SHOP}/marketplace/rfq`}>
               Send my list <ArrowUpRight size={14} />
             </a>
           </div>

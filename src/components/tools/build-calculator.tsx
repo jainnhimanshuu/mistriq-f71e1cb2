@@ -3,7 +3,7 @@ import { useMutation } from '@tanstack/react-query';
 import { useServerFn } from '@tanstack/react-start';
 import { useEffect, useState } from 'react';
 import { ArrowRight, ArrowUpRight, LoaderCircle } from 'lucide-react';
-import { MISTRIQ_SITE } from '@/lib/mistriq';
+import { MISTRIQ_SHOP } from '@/lib/mistriq';
 import { estimateHomeBuild } from '@/lib/tools.functions';
 import { buildEstimateInput, formatLakh, formatQty, formatRupees } from '@/lib/tools';
 
@@ -216,7 +216,7 @@ export function BuildCalculator() {
               contractor quote.
             </p>
             <div className="tw-actions">
-              <a className="button dark small" href={`${MISTRIQ_SITE}/marketplace/rfq`}>
+              <a className="button dark small" href={`${MISTRIQ_SHOP}/marketplace/rfq`}>
                 Request firm material quote <ArrowUpRight size={14} />
               </a>
               <Link

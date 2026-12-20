@@ -2,7 +2,7 @@ import { createFileRoute, Link } from '@tanstack/react-router';
 import { ArrowRight, ArrowUpRight, CalendarClock, Camera, FileText } from 'lucide-react';
 import { AssuranceStrip } from '@/components/catalogue-ui';
 import { materialAssurances, materialGroups } from '@/lib/catalogue';
-import { MISTRIQ_SITE, pageHead } from '@/lib/mistriq';
+import { MISTRIQ_SHOP, pageHead } from '@/lib/mistriq';
 import { shopBrands, shopCities, shopDesigns, shopImage, shopMaterials, shopNotes, shopSpaces, shopTrades } from '@/lib/shop';
 
 export const Route = createFileRoute('/marketplace/')({
@@ -35,7 +35,7 @@ function MaterialsPage() {
           <h1>Rates before the truck leaves.</h1>
           <p>For a new build or a single room you are redoing. Browse by material or by space — GST is included on the shelf price.</p>
         </div>
-        <a className="button dark small" href={`${MISTRIQ_SITE}/marketplace`}>
+        <a className="button dark small" href={`${MISTRIQ_SHOP}/marketplace`}>
           Open the shop <ArrowUpRight size={14} />
         </a>
       </header>
@@ -43,7 +43,7 @@ function MaterialsPage() {
       <ul className="shop-actions">
         {actions.map((a) => (
           <li key={a.title}>
-            <a href={`${MISTRIQ_SITE}${a.path}`}>
+            <a href={`${MISTRIQ_SHOP}${a.path}`}>
               <a.icon size={22} aria-hidden="true" />
               <span>
                 <em>{a.kicker}</em>
@@ -78,7 +78,7 @@ function MaterialsPage() {
                     {body}
                   </Link>
                 ) : (
-                  <a href={`${MISTRIQ_SITE}/marketplace`}>{body}</a>
+                  <a href={`${MISTRIQ_SHOP}/marketplace`}>{body}</a>
                 )}
               </li>
             );
@@ -96,7 +96,7 @@ function MaterialsPage() {
         <ul className="shop-spaces">
           {shopSpaces.map((s) => (
             <li key={s.space}>
-              <a href={`${MISTRIQ_SITE}/marketplace`}>
+              <a href={`${MISTRIQ_SHOP}/marketplace`}>
                 <img src={shopImage(s.image)} alt="" width={800} height={534} loading="lazy" />
                 <span>
                   {s.label} <ArrowUpRight size={14} aria-hidden="true" />
@@ -131,7 +131,7 @@ function MaterialsPage() {
               </li>
             ))}
             <li>
-              <a href={`${MISTRIQ_SITE}/marketplace/rfq`}>
+              <a href={`${MISTRIQ_SHOP}/marketplace/rfq`}>
                 Get a quote for a whole stage <ArrowUpRight size={14} aria-hidden="true" />
               </a>
             </li>
@@ -170,7 +170,7 @@ function MaterialsPage() {
         <ul className="shop-designs">
           {shopDesigns.map((d) => (
             <li key={d.label}>
-              <a href={`${MISTRIQ_SITE}/marketplace`}>
+              <a href={`${MISTRIQ_SHOP}/marketplace`}>
                 <img src={shopImage(d.image)} alt="" width={900} height={675} loading="lazy" />
                 <span>
                   <strong>{d.label}</strong>

@@ -5,7 +5,7 @@ import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import { PageMissing } from '@/components/catalogue-ui';
 import { accountQuery } from '@/lib/account';
 import { signOut } from '@/lib/account.functions';
-import { MISTRIQ_SITE } from '@/lib/mistriq';
+import { MISTRIQ_SHOP, MISTRIQ_SITE } from '@/lib/mistriq';
 
 export const Route = createFileRoute('/account')({
   loader: async ({ context }) => {
@@ -67,7 +67,7 @@ function AccountPage() {
           </a>
         </li>
         <li>
-          <a href={`${MISTRIQ_SITE}/marketplace`}>
+          <a href={`${MISTRIQ_SHOP}/marketplace`}>
             <strong>My orders</strong>
             <em>Orders and material quotes open on the main MistriQ site for now.</em>
             <span>
