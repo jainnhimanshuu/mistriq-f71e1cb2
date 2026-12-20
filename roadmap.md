@@ -1,4 +1,5 @@
 # MistriQ
+- [x] Replace Build & Supervise masonry/plumbing photos with Indian men and verify Excavation opens on every visit.
 - [x] Replace images in all thirteen architecture room galleries with four distinct references each and check desktop/phone selection.
 - [x] Apply the Stitch Plan & Design workspace to Architecture & Structural Engineering and verify room choices, brief and desktop/phone layouts.
 - [x] Recreate supplied homepage with supplied photography.

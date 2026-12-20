@@ -90,7 +90,7 @@ function ServiceCard({ service, index, page }: { service: Service; index: number
 }
 
 function InspectionChecks() {
-  const [active, setActive] = useState('electrical');
+  const [active, setActive] = useState('excavation');
   const stage = inspectionStages.find((s) => s.id === active) ?? inspectionStages[0];
   if (!stage) return null;
   const total = inspectionStages.reduce((sum, s) => sum + s.checks, 0);
