@@ -1,0 +1,855 @@
+{
+ "help-center": {
+  "slug": "help-center",
+  "title": "Help Center",
+  "intro": [
+   "Answers to the questions we are asked most, grouped by what you are trying to do. If none of these match, email us and include your project name so we can find your record."
+  ],
+  "sections": [
+   {
+    "number": "01",
+    "heading": "Planning your home",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "Plan My Home asks only the questions that apply to your stage, and saves your progress automatically — you can leave and return without losing answers."
+     },
+     {
+      "type": "p",
+      "text": "You can keep more than one plan. The plan you mark primary is the one MistriQ uses as context when you ask it a question, and you can change which is primary at any time from the Plan My Home screen."
+     },
+     {
+      "type": "p",
+      "text": "Plans can be renamed or deleted from the same screen. Deleting a plan removes its saved planning context permanently."
+     }
+    ]
+   },
+   {
+    "number": "02",
+    "heading": "Ordering materials",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "The catalogue, specifications and sample prices are public — you do not need an account to browse or to build a cart."
+     },
+     {
+      "type": "p",
+      "text": "Signing in is required at checkout, because every order is linked to one of your home projects rather than to a generic basket."
+     },
+     {
+      "type": "p",
+      "text": "Prices are today's price, GST included, and are checked again at checkout before you order. There is no separate shipping or handling fee; see the Delivery policy for the advance and optional unloading."
+     },
+     {
+      "type": "p",
+      "text": "The advance, a scheduled-delivery token or a MistriQ Now order is paid online through Razorpay. The balance of a standard order is paid at delivery, after you count: cash up to ₹50,000, above that by UPI or bank transfer."
+     }
+    ]
+   },
+   {
+    "number": "03",
+    "heading": "Uploading a material list",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "Instead of adding items one by one, upload a BOQ or material list as a PDF, image, DOCX, XLSX, TXT or CSV file. MistriQ reads it and separates catalogue matches from items it could not find."
+     },
+     {
+      "type": "p",
+      "text": "Matched items can be added to your cart directly, and you can switch any of them to an alternative before you do."
+     },
+     {
+      "type": "p",
+      "text": "Items with no catalogue match can be pre-booked instead, so our team can source them for your project."
+     },
+     {
+      "type": "p",
+      "text": "Handwritten or low-resolution lists sometimes read imperfectly. You can correct the extracted text in the review panel and re-run the match."
+     }
+    ]
+   },
+   {
+    "number": "04",
+    "heading": "Tracking an order",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "Signed-in users can see every order and sourcing request across their projects under My orders in the marketplace."
+     },
+     {
+      "type": "p",
+      "text": "Each order shows its current status, the delivery pincode and item count. Where payment is still outstanding, you can complete it from the same screen."
+     }
+    ]
+   },
+   {
+    "number": "05",
+    "heading": "Working with professionals",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "Professional services are grouped into six categories, from planning and approvals through to home care after you move in."
+     },
+     {
+      "type": "p",
+      "text": "To offer your services on MistriQ, apply through Join as a professional. Applications are reviewed by our team, including your credential documents, before a profile becomes active."
+     }
+    ]
+   },
+   {
+    "number": "06",
+    "heading": "Account and privacy",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "You can read how we handle your data, what we store and how to withdraw consent in the Privacy policy, and how browser storage is used in the Cookie policy."
+     },
+     {
+      "type": "p",
+      "text": "For data access, correction, erasure or grievance requests, write to privacy@mistriq.com rather than general support."
+     }
+    ]
+   }
+  ],
+  "contact": {
+   "title": "Contact",
+   "text": [
+    "Still stuck? Email MistriQ support with your project name, and your order ID if the question is about an order. It helps us route the query without a round trip."
+   ],
+   "emails": [
+    "help@mistriq.com"
+   ],
+   "related": [
+    "delivery-policy",
+    "return-refund-policy",
+    "privacy-policy"
+   ]
+  }
+ },
+ "privacy-policy": {
+  "slug": "privacy-policy",
+  "title": "Privacy policy",
+  "intro": [
+   "This notice explains how MistriQ Solutions Pvt Ltd (“MistriQ”, mistriq.com) processes personal data under India’s Digital Personal Data Protection Act, 2023 (DPDP Act) and the Digital Personal Data Protection Rules, 2025. MistriQ Solutions Pvt Ltd is the Data Fiduciary for personal data processed through our website, app, and related services."
+  ],
+  "sections": [
+   {
+    "number": "01",
+    "heading": "Who we are",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "Legal entity: MistriQ Solutions Pvt Ltd."
+     },
+     {
+      "type": "p",
+      "text": "MistriQ provides construction intelligence, Plan My Home intake, project assistant chat, professional services discovery, and a materials marketplace for Indian homeowners and related professionals."
+     },
+     {
+      "type": "p",
+      "text": "Website and app: https://mistriq.com"
+     },
+     {
+      "type": "p",
+      "text": "For privacy requests and grievances, email privacy@mistriq.com. For general product support, email help@mistriq.com."
+     }
+    ]
+   },
+   {
+    "number": "02",
+    "heading": "Personal data we process (itemised)",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "Account data: email address, password (stored as a hash), full name, phone number, locale preference, and role (for example homeowner, professional, or staff)."
+     },
+     {
+      "type": "p",
+      "text": "Project and planning data: project name, plot and location details you provide, construction facts and preferences, uploaded documents and photos, and derived project-state summaries needed to run the product."
+     },
+     {
+      "type": "p",
+      "text": "Chat and assistant data: messages you send to Mistri, session context bound to a project or a temporary consultation, and related interaction records."
+     },
+     {
+      "type": "p",
+      "text": "Marketplace and fulfilment data: cart and order details, delivery pincode and site access notes, contact name and mobile for visits or delivery, payment method choice, and vendor routing status."
+     },
+     {
+      "type": "p",
+      "text": "Professional profile data (if you register as a professional): display name, profession, bio, experience, contact details, service areas, and credential documents you submit for verification."
+     },
+     {
+      "type": "p",
+      "text": "Technical and security data: authentication tokens stored in your browser, device/browser signals needed to secure the service, and server logs used to prevent abuse and debug failures."
+     },
+     {
+      "type": "p",
+      "text": "We do not ask for sensitive personal data beyond what you choose to upload in project documents. Do not upload information you do not want processed for the purposes below."
+     }
+    ]
+   },
+   {
+    "number": "03",
+    "heading": "Purposes of processing",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "Create and secure your account, authenticate you, and prevent fraud or misuse."
+     },
+     {
+      "type": "p",
+      "text": "Run Plan My Home, project readiness, approvals guidance, estimates, and related construction intelligence features."
+     },
+     {
+      "type": "p",
+      "text": "Provide project-assistant chat and route questions to AI model providers only as needed to generate answers."
+     },
+     {
+      "type": "p",
+      "text": "Process marketplace orders, site visits, vendor fulfilment, payments (including Stripe where used), refunds, and customer support."
+     },
+     {
+      "type": "p",
+      "text": "Match or display professional services where you request them, and run staff verification workflows for professionals."
+     },
+     {
+      "type": "p",
+      "text": "Meet legal obligations, resolve disputes, and respond to lawful requests."
+     },
+     {
+      "type": "p",
+      "text": "Improve reliability and safety of the service using aggregated or de-identified signals where practicable. We do not sell personal data."
+     }
+    ]
+   },
+   {
+    "number": "04",
+    "heading": "Consent and other grounds",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "Where the DPDP Act requires consent, we process personal data for the purposes described in this notice after you take a clear affirmative action — for example creating an account, submitting a visit request with consent, uploading a document, or placing an order."
+     },
+     {
+      "type": "p",
+      "text": "You may withdraw consent for processing that relies on consent by emailing privacy@mistriq.com or by deleting your account or relevant project data where the product allows it. Withdrawal is as easy as giving consent and does not affect processing already completed before withdrawal."
+     },
+     {
+      "type": "p",
+      "text": "Some processing is necessary to provide the goods or services you request, to protect against fraud or security threats, or to comply with law. If you refuse required data, we may be unable to provide that feature."
+     }
+    ]
+   },
+   {
+    "number": "05",
+    "heading": "Sharing and processors",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "Hosting and infrastructure providers that store or transmit data to operate mistriq.com."
+     },
+     {
+      "type": "p",
+      "text": "AI model providers that process chat and related prompts solely to generate responses for your request (currently including hosted providers such as DeepSeek when enabled)."
+     },
+     {
+      "type": "p",
+      "text": "Payment processors such as Stripe for prepaid checkout."
+     },
+     {
+      "type": "p",
+      "text": "Supplying vendors and logistics partners for marketplace fulfilment, limited to data needed to confirm price, stock, and delivery."
+     },
+     {
+      "type": "p",
+      "text": "Professionals you choose to engage, limited to information required for the assignment or service request."
+     },
+     {
+      "type": "p",
+      "text": "Advisors or authorities where disclosure is required by law or needed to establish, exercise, or defend legal claims."
+     },
+     {
+      "type": "p",
+      "text": "Entities that process personal data on our behalf act as Data Processors under contract and may process only for our instructed purposes."
+     }
+    ]
+   },
+   {
+    "number": "06",
+    "heading": "Cross-border transfer",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "Some processors (including certain AI or payment providers) may process personal data outside India."
+     },
+     {
+      "type": "p",
+      "text": "We transfer personal data only in ways permitted under the DPDP Act, including to countries or territories that are not restricted by the Central Government, and with safeguards appropriate to the processing."
+     }
+    ]
+   },
+   {
+    "number": "07",
+    "heading": "Retention",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "We keep personal data only as long as needed for the purposes above, including the life of your account and active projects, marketplace order and refund records, professional verification files, and legal retention periods."
+     },
+     {
+      "type": "p",
+      "text": "When data is no longer required, we erase or anonymise it, subject to backups and logs that are deleted on a rolling schedule."
+     },
+     {
+      "type": "p",
+      "text": "Temporary “Not sure yet” consultations are stored in your browser session storage and are not seeded as a durable project unless you continue into Plan My Home."
+     }
+    ]
+   },
+   {
+    "number": "08",
+    "heading": "Security",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "We use access controls, hashed passwords, project ownership checks, and operational safeguards appropriate to the nature of construction and marketplace data."
+     },
+     {
+      "type": "p",
+      "text": "No method of transmission or storage is perfectly secure. Please use a strong unique password and keep your login details confidential."
+     }
+    ]
+   },
+   {
+    "number": "09",
+    "heading": "Your rights as a Data Principal",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "Right to access information about your personal data and a summary of processing activities and sharing, as provided under the DPDP Act."
+     },
+     {
+      "type": "p",
+      "text": "Right to correction and erasure of personal data that is inaccurate, incomplete, or no longer required for the stated purpose, subject to lawful retention needs."
+     },
+     {
+      "type": "p",
+      "text": "Right to withdraw consent where processing is based on consent."
+     },
+     {
+      "type": "p",
+      "text": "Right of grievance redressal as described below."
+     },
+     {
+      "type": "p",
+      "text": "Right to nominate another individual to exercise your rights in the event of death or incapacity, by writing to privacy@mistriq.com with the nominee’s details."
+     },
+     {
+      "type": "p",
+      "text": "To exercise these rights, email privacy@mistriq.com from your registered email address and include the account email, a clear request (access, correction, erasure, withdrawal, or nomination), and enough detail for us to locate the relevant records. We may ask for additional information to verify your identity."
+     }
+    ]
+   },
+   {
+    "number": "10",
+    "heading": "Grievance redressal",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "Contact our grievance contact at privacy@mistriq.com. We aim to acknowledge privacy requests promptly and resolve grievances within the timelines required under the DPDP framework."
+     },
+     {
+      "type": "p",
+      "text": "If you are not satisfied with our response, you may escalate a complaint to the Data Protection Board of India in the manner prescribed under the DPDP Act and Rules."
+     }
+    ]
+   },
+   {
+    "number": "11",
+    "heading": "Children",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "MistriQ is intended for adults planning or building homes and for credentialed professionals. We do not knowingly offer the service to children under 18 years of age."
+     },
+     {
+      "type": "p",
+      "text": "If you believe a child has provided personal data, contact privacy@mistriq.com and we will take steps to delete it."
+     }
+    ]
+   },
+   {
+    "number": "12",
+    "heading": "Cookies and similar technologies",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "We use browser storage and, where applicable, cookies as described in our Cookie policy. Essential storage needed to keep you signed in and run the product does not require separate marketing consent. Non-essential analytics or advertising technologies, if introduced later, will require consent before use."
+     }
+    ]
+   },
+   {
+    "number": "13",
+    "heading": "Changes",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "We may update this notice when our processing or the law changes. The updated notice will be posted on this page with a revised effective date. Material changes that require fresh consent will be presented independently so you can give or withhold consent."
+     },
+     {
+      "type": "p",
+      "text": "Effective date: 20 September 2026."
+     }
+    ]
+   }
+  ],
+  "contact": {
+   "title": "Contact",
+   "text": [
+    "Data Principal requests, consent withdrawal, nomination, and privacy grievances: privacy@mistriq.com. Product support that is not a privacy request: help@mistriq.com."
+   ],
+   "emails": [
+    "privacy@mistriq.com"
+   ],
+   "related": [
+    "cookie-policy"
+   ]
+  }
+ },
+ "cookie-policy": {
+  "slug": "cookie-policy",
+  "title": "Cookie policy",
+  "intro": [
+   "This policy describes how MistriQ Solutions Pvt Ltd (“MistriQ”, mistriq.com) uses cookies and similar technologies under India’s Digital Personal Data Protection Act, 2023. The DPDP Act regulates personal data — including data stored in cookies, local storage, or session storage when it relates to an identifiable individual."
+  ],
+  "sections": [
+   {
+    "number": "01",
+    "heading": "What we mean by cookies and similar technologies",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "Cookies are small files placed on your device by a website. Similar technologies include local storage, session storage, and pixels that store or read identifiers on your device."
+     },
+     {
+      "type": "p",
+      "text": "Today, MistriQ primarily uses browser local storage and session storage for authentication and product state. We may also set strictly necessary cookies if required by hosting, security, or payment flows."
+     }
+    ]
+   },
+   {
+    "number": "02",
+    "heading": "Categories we use",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "Essential (always on): required to provide the service you request — for example keeping you signed in, remembering the selected project in a session, storing a marketplace cart on your device, holding temporary Plan My Home or chat consultation drafts, and protecting the service against abuse."
+     },
+     {
+      "type": "p",
+      "text": "Functional (optional when introduced): remember preferences that are not strictly required, such as language or display choices beyond the defaults needed to run the product."
+     },
+     {
+      "type": "p",
+      "text": "Analytics (optional when introduced): help us understand aggregated usage. These are not enabled by default in the current product and will not run without your consent if we introduce them."
+     },
+     {
+      "type": "p",
+      "text": "Advertising (optional when introduced): used to measure or deliver ads. MistriQ does not currently use advertising cookies or pixels."
+     },
+     {
+      "type": "table",
+      "head": [
+       "Technology",
+       "Purpose",
+       "Category",
+       "Consent"
+      ],
+      "rows": [
+       [
+        "Auth tokens (local storage)",
+        "Keep you signed in to your account",
+        "Essential",
+        "Not required for this purpose"
+       ],
+       [
+        "Selected project (session storage)",
+        "Remember which home project you are working on",
+        "Essential",
+        "Not required for this purpose"
+       ],
+       [
+        "Marketplace cart (local storage)",
+        "Keep items in your cart on this device",
+        "Essential",
+        "Not required for this purpose"
+       ],
+       [
+        "Chat / intake drafts (session storage)",
+        "Hold temporary consultation or form progress",
+        "Essential",
+        "Not required for this purpose"
+       ],
+       [
+        "Payment / security cookies (if set by Stripe or hosting)",
+        "Complete checkout and protect the session",
+        "Essential",
+        "Not required for this purpose"
+       ],
+       [
+        "Analytics or advertising cookies",
+        "Not currently used",
+        "Optional",
+        "Only after affirmative consent"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "number": "03",
+    "heading": "Consent under the DPDP Act",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "Essential storage needed to provide the service does not rely on a separate marketing-style consent banner."
+     },
+     {
+      "type": "p",
+      "text": "For any non-essential cookie or similar technology that processes personal data, we will seek free, specific, informed, unconditional, and unambiguous consent through a clear affirmative action before activation."
+     },
+     {
+      "type": "p",
+      "text": "Consent notices will describe the personal data and purposes in plain language, independently of other information, and will let you accept or refuse optional categories."
+     },
+     {
+      "type": "p",
+      "text": "Withdrawing consent for optional technologies will be as easy as giving it — for example through privacy@mistriq.com or a preferences control when available. Withdrawal does not affect essential processing needed to keep the service working."
+     }
+    ]
+   },
+   {
+    "number": "04",
+    "heading": "How long storage lasts",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "Session storage is cleared when you close the browser tab or window, unless the browser restores the session."
+     },
+     {
+      "type": "p",
+      "text": "Local storage (such as auth tokens or cart contents) remains until you sign out, clear site data, or we replace or expire the value."
+     },
+     {
+      "type": "p",
+      "text": "Any cookie we set will carry an expiry appropriate to its purpose. Payment or security cookies follow the provider’s documented lifetime."
+     }
+    ]
+   },
+   {
+    "number": "05",
+    "heading": "Managing cookies and storage",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "You can clear cookies and site data in your browser settings, or use private browsing. Clearing essential storage will sign you out and empty local carts or drafts."
+     },
+     {
+      "type": "p",
+      "text": "Browser controls that block all cookies may break sign-in, checkout, or project selection."
+     },
+     {
+      "type": "p",
+      "text": "To withdraw consent for optional technologies once offered, or to ask what identifiers we hold, email privacy@mistriq.com from your registered address."
+     }
+    ]
+   },
+   {
+    "number": "06",
+    "heading": "Sharing",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "Essential payment or security cookies may be set by processors such as Stripe or our hosting provider acting on our instructions."
+     },
+     {
+      "type": "p",
+      "text": "We do not share cookie identifiers with advertising networks because we do not currently run advertising cookies."
+     },
+     {
+      "type": "p",
+      "text": "Personal data read from cookies or storage is processed under our Privacy policy."
+     }
+    ]
+   },
+   {
+    "number": "07",
+    "heading": "Your rights and grievances",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "Where cookie or storage data is personal data, you have the Data Principal rights described in our Privacy policy, including access, correction, erasure, consent withdrawal, nomination, and grievance redressal."
+     },
+     {
+      "type": "p",
+      "text": "Email privacy@mistriq.com for privacy requests. If unresolved, you may complain to the Data Protection Board of India under the DPDP Act."
+     },
+     {
+      "type": "p",
+      "text": "Effective date: 20 September 2026."
+     }
+    ]
+   }
+  ],
+  "contact": {
+   "title": "Contact",
+   "text": [
+    "Questions about cookies, browser storage, or consent withdrawal: privacy@mistriq.com. Read the Privacy policy for the full DPDP notice."
+   ],
+   "emails": [
+    "privacy@mistriq.com"
+   ],
+   "related": [
+    "privacy-policy"
+   ]
+  }
+ },
+ "delivery-policy": {
+  "slug": "delivery-policy",
+  "title": "Delivery policy",
+  "intro": [
+   "MistriQ sells, bills and delivers every item in your order to your project site. These are starting values, not yet adopted, and may change before launch."
+  ],
+  "sections": [
+   {
+    "number": "01",
+    "heading": "How delivery works",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "After you order, we confirm every item and call you on the number you gave to agree the delivery day and the vehicle your lane needs."
+     },
+     {
+      "type": "p",
+      "text": "For a standard order we never promise a time in minutes. MistriQ Now, where it runs, is the only timed promise."
+     },
+     {
+      "type": "p",
+      "text": "Large orders may arrive in more than one delivery. Each delivery is counted on its own, and your order screen shows what is still to come."
+     }
+    ]
+   },
+   {
+    "number": "02",
+    "heading": "What you pay for delivery",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "There is no separate shipping, handling or platform fee."
+     },
+     {
+      "type": "p",
+      "text": "An advance confirms dispatch: ₹500, or ₹1,000 when materials come to ₹25,000 or more. It is paid online before dispatch and taken off your bill, not added to it."
+     },
+     {
+      "type": "p",
+      "text": "If you cancel after paying it, the advance is not refunded. If we cannot deliver, you get it back in full."
+     },
+     {
+      "type": "p",
+      "text": "Unloading labour is only charged if you ask for it at checkout, and the amount is shown before you order."
+     },
+     {
+      "type": "table",
+      "head": [
+       "Unloading, only if you ask",
+       "Rate"
+      ],
+      "rows": [
+       [
+        "Per bag",
+        "₹10"
+       ],
+       [
+        "Per kg (loose)",
+        "₹0.60"
+       ],
+       [
+        "Per tank",
+        "₹150"
+       ],
+       [
+        "Per bucket",
+        "₹5"
+       ],
+       [
+        "Each floor above the ground",
+        "50% more"
+       ],
+       [
+        "Minimum",
+        "₹200"
+       ],
+       [
+        "Pieces, packs, pipes",
+        "No charge"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "number": "03",
+    "heading": "Paying at delivery",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "Pay the balance after you count the bags and pieces. Cash is accepted up to ₹50,000; above that, pay by UPI or bank transfer."
+     }
+    ]
+   },
+   {
+    "number": "04",
+    "heading": "Scheduled delivery",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "Book a day 2 to 120 days ahead. A token of 5% of the total (₹1,000 to ₹10,000) books it, and the day is held for 48 hours while you pay the token."
+     },
+     {
+      "type": "p",
+      "text": "The token is taken off your bill. It is refunded in full until we commit to the supplier; after that, half of it is kept if you cancel."
+     }
+    ]
+   },
+   {
+    "number": "05",
+    "heading": "MistriQ Now (pilot)",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "Urgent delivery runs only where it is switched on for your area and for each product, from 8:00 to 19:00, with the last order 4 hours before closing."
+     },
+     {
+      "type": "p",
+      "text": "It is paid in full before dispatch. The 4 hours start when your payment is confirmed, never when you place the order."
+     }
+    ]
+   },
+   {
+    "number": "06",
+    "heading": "At the site",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "Check quantity and visible condition at delivery. Report any shortage, damage or wrong item within 24 hours from your order screen."
+     },
+     {
+      "type": "p",
+      "text": "Tell us at checkout if a truck cannot reach the site, the floor for unloading, and who receives the materials."
+     }
+    ]
+   }
+  ],
+  "contact": {
+   "title": "Contact",
+   "text": [
+    "For delivery questions, email MistriQ support with your order number, or use Report a problem on the order screen."
+   ],
+   "emails": [
+    "help@mistriq.com"
+   ],
+   "related": []
+  }
+ },
+ "return-refund-policy": {
+  "slug": "return-refund-policy",
+  "title": "Return & refund policy",
+  "intro": [
+   "MistriQ is the seller on every order, and these are the terms for returning what you bought. They are starting values, not yet adopted, and may change before launch."
+  ],
+  "sections": [
+   {
+    "number": "01",
+    "heading": "Items you did not need",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "Sealed, unused items can be returned within 7 days of delivery, up to 10% of the bill."
+     },
+     {
+      "type": "p",
+      "text": "Cement: unused, sealed bags within 7 days. Paint: sealed tins only; tinted shades are made to order and cannot be returned as not needed. Plywood: uncut sheets only."
+     },
+     {
+      "type": "p",
+      "text": "Some products carry the manufacturer's own return rule. Where they do, the product page shows it before you buy."
+     },
+     {
+      "type": "p",
+      "text": "When an order is returned, ₹300 of the delivery advance is kept."
+     }
+    ]
+   },
+   {
+    "number": "02",
+    "heading": "Damaged or wrong items",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "Tell us within 24 hours of delivery from the order screen. These returns are not counted against the 10% limit."
+     },
+     {
+      "type": "p",
+      "text": "Keep the items and packing as they are until we collect them."
+     }
+    ]
+   },
+   {
+    "number": "03",
+    "heading": "How a return works",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "Open the order and choose Return items. We check the goods when we collect them, and the refund is what we approve after that check."
+     }
+    ]
+   },
+   {
+    "number": "04",
+    "heading": "Refunds",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "Refunds go back to the online payment they came from. Cash paid at delivery is refunded by UPI or bank transfer to an account in your name, which we confirm with you first."
+     },
+     {
+      "type": "p",
+      "text": "Anything MistriQ caused is refunded in full, advance included."
+     }
+    ]
+   },
+   {
+    "number": "05",
+    "heading": "Not returnable",
+    "blocks": [
+     {
+      "type": "p",
+      "text": "Tinted or custom-mixed paints, cut materials such as cables and pipes, and opened bulk goods."
+     }
+    ]
+   }
+  ],
+  "contact": {
+   "title": "Contact",
+   "text": [
+    "For a return or refund, use Return items or Report a problem on the order screen, or email MistriQ support with your order number."
+   ],
+   "emails": [
+    "help@mistriq.com"
+   ],
+   "related": []
+  }
+ }
+}

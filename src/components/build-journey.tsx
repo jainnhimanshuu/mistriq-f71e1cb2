@@ -53,7 +53,7 @@ export function BuildJourney() {
           <div className="eyebrow">YOUR HOME, STEP BY STEP.</div>
           <h2 id="bj-title">With you, from plan to handover.</h2>
         </div>
-        <p>From the first plan to the final key. Explore each stage and find the right help for where you are today.</p>
+        <p>From the first plan to the final key. Building new, or renovating a home you have, start at the stage you are in.</p>
       </div>
       <ol className="bj-steps" style={progress}>
         {buildStages.map((s, i) => (

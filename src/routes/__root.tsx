@@ -1,6 +1,7 @@
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import {
   Outlet,
+  useLocation,
   Link,
   createRootRouteWithContext,
   useRouter,
@@ -123,13 +124,15 @@ function RootShell({ children }: { children: ReactNode }) {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  // The sign-in screen stands alone, without the site header and footer.
+  const bare = useLocation({ select: (l) => l.pathname === '/login' });
 
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-      <SiteHeader />
+      {bare ? null : <SiteHeader />}
       <Outlet />
-      <SiteFooter />
+      {bare ? null : <SiteFooter />}
     </QueryClientProvider>
   );
 }

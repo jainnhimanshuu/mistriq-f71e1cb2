@@ -1,0 +1,248 @@
+{
+ "materials": [
+  {
+   "label": "Cement",
+   "title": "Cement & Concrete",
+   "category": "cement-concrete",
+   "image": "mat-cement"
+  },
+  {
+   "label": "Steel",
+   "title": "Steel",
+   "category": "steel",
+   "image": "mat-steel"
+  },
+  {
+   "label": "Electrical",
+   "title": "Electrical",
+   "category": "electrical",
+   "image": "mat-electrical"
+  },
+  {
+   "label": "Plumbing",
+   "title": "Plumbing",
+   "category": "plumbing",
+   "image": "mat-plumbing"
+  },
+  {
+   "label": "Waterproofing",
+   "title": "Waterproofing",
+   "category": "waterproofing",
+   "image": "mat-waterproofing"
+  },
+  {
+   "label": "Paint",
+   "title": "Paint",
+   "category": "paint",
+   "image": "mat-paint"
+  },
+  {
+   "label": "Tiles",
+   "title": "Tiles & Flooring",
+   "category": "tiles-flooring",
+   "image": "mat-tiles"
+  },
+  {
+   "label": "Bath",
+   "title": "Bathroom & Sanitaryware",
+   "category": "bathroom-sanitaryware",
+   "image": "mat-bath"
+  },
+  {
+   "label": "Doors & Windows",
+   "title": "Doors & Windows",
+   "category": "doors-windows",
+   "image": "mat-doors-windows"
+  },
+  {
+   "label": "Bricks & Blocks",
+   "title": "Bricks & Blocks",
+   "category": "bricks-blocks",
+   "image": "mat-bricks-blocks"
+  },
+  {
+   "label": "Sand & Aggregates",
+   "title": "Sand & Aggregates",
+   "category": "sand-aggregates",
+   "image": "mat-sand-aggregates"
+  },
+  {
+   "label": "Plywood & Laminates",
+   "title": "Plywood & Laminates",
+   "category": "plywood-laminates",
+   "image": "mat-plywood-laminates"
+  },
+  {
+   "label": "Kitchen",
+   "title": "Kitchen",
+   "category": "kitchen",
+   "image": "mat-kitchen"
+  },
+  {
+   "label": "Hardware",
+   "title": "Hardware",
+   "category": "hardware",
+   "image": "mat-hardware"
+  },
+  {
+   "label": "Light",
+   "title": "Lighting",
+   "category": "lighting",
+   "image": "mat-light"
+  },
+  {
+   "label": "Adhesive & Sealant",
+   "title": null,
+   "category": null,
+   "image": "mat-adhesive-sealant"
+  }
+ ],
+ "spaces": [
+  {
+   "label": "Bathroom",
+   "space": "bathroom",
+   "image": "space-bathroom"
+  },
+  {
+   "label": "Kitchen",
+   "space": "kitchen",
+   "image": "space-kitchen"
+  },
+  {
+   "label": "Living and dining",
+   "space": "living-dining",
+   "image": "space-living-and-dining"
+  },
+  {
+   "label": "Bedroom",
+   "space": "bedroom",
+   "image": "space-bedroom"
+  },
+  {
+   "label": "Puja room",
+   "space": "puja-room",
+   "image": "space-puja-room"
+  },
+  {
+   "label": "Parking",
+   "space": "parking",
+   "image": "space-parking"
+  },
+  {
+   "label": "Balcony and terrace",
+   "space": "balcony-terrace",
+   "image": "space-balcony-and-terrace"
+  },
+  {
+   "label": "Utility and garden",
+   "space": "utility-garden",
+   "image": "space-utility-and-garden"
+  }
+ ],
+ "brands": [
+  "UltraTech",
+  "Asian Paints",
+  "Prince",
+  "Schneider",
+  "CERA",
+  "NeoSeal"
+ ],
+ "trades": [
+  {
+   "label": "Plumbing",
+   "code": "plumbing",
+   "count": 5,
+   "image": "trade-plumbing"
+  },
+  {
+   "label": "Electrical",
+   "code": "electrical",
+   "count": 3,
+   "image": "trade-electrical"
+  },
+  {
+   "label": "Painting",
+   "code": "painting",
+   "count": 2,
+   "image": "trade-painting"
+  },
+  {
+   "label": "Tiling",
+   "code": "tiling",
+   "count": 2,
+   "image": "trade-tiling"
+  },
+  {
+   "label": "Carpentry",
+   "code": "carpentry",
+   "count": 2,
+   "image": "trade-carpentry"
+  },
+  {
+   "label": "Mason",
+   "code": "mason",
+   "count": 2,
+   "image": null
+  },
+  {
+   "label": "Fabricator",
+   "code": "fabricator",
+   "count": 2,
+   "image": null
+  }
+ ],
+ "designs": [
+  {
+   "label": "Gates",
+   "kicker": "3 options",
+   "image": "design-gates"
+  },
+  {
+   "label": "False ceilings",
+   "kicker": "3 options",
+   "image": "design-false-ceilings"
+  },
+  {
+   "label": "TV units",
+   "kicker": "3 options",
+   "image": "design-tv-units"
+  },
+  {
+   "label": "Wardrobes",
+   "kicker": "3 options",
+   "image": "design-wardrobes"
+  },
+  {
+   "label": "Modular kitchens",
+   "kicker": "3 options",
+   "image": "design-modular-kitchens"
+  },
+  {
+   "label": "Bathroom vanities",
+   "kicker": "3 options",
+   "image": "design-bathroom-vanities"
+  },
+  {
+   "label": "Puja units",
+   "kicker": "2 options",
+   "image": "design-puja-units"
+  },
+  {
+   "label": "Balcony decks",
+   "kicker": "2 options",
+   "image": "design-balcony-decks"
+  }
+ ],
+ "notes": {
+  "work": "MistriQ professionals look first, then send a written quote.",
+  "design": "We measure for ₹100, taken off your bill if you go ahead."
+ },
+ "cities": [
+  "Cuttack",
+  "Khordha",
+  "Mumbai",
+  "Nashik",
+  "Thane",
+  "Vasai-Virar"
+ ]
+}

@@ -6,5 +6,12 @@
 - [x] Match the original menus and navigation on desktop and phone.
 - [x] Add services, materials, tools and about pages, with 34 service pages and 19 material category pages.
 - [x] Apply the Stitch designs: six service group pages and the Plan my home intro card.
-- [ ] Stitch screens not yet applied: materials storefront (shop by space, brands), the multi-step Plan my home wizard, tool workspaces, sign-in and policy pages — they need accounts, live products or saved projects.
+- [x] Renovation wording on the homepage and planning flow, with a renovation section.
+- [x] Stitch designs: materials storefront, Plan my home steps (start, 3 quick questions, 6-step plan), tool pages, sign-in, help and policy pages.
+- [x] Working tools here: build cost calculator, plywood calculator, Vastu colour wheel.
+- [x] Sign-in and account creation on this site with existing MistriQ accounts (email and password).
+- [ ] Sign-in with a real account not yet tried: only the wrong-password path was checked. Waits on the owner trying their own account.
+- [ ] Saved plans and orders inside the account page, and saving a finished plan to the account: need the original service's project format from its owner.
+- [ ] Mobile-number sign-in, floor plan, layout planner, tile calculator and the two visualizers still open on the original site.
+- [ ] Shop by space, brands and shop by design tiles open the original shop; live products are not shown here.
 - [ ] External: restore MistriQ floor-plan image renderer (currently unreachable; requires service owner).

@@ -28,6 +28,8 @@ import {
 } from 'lucide-react';
 import { useEffect, useRef, useState, type MouseEvent } from 'react';
 import { MISTRIQ_SITE } from '@/lib/mistriq';
+import { useQuery } from '@tanstack/react-query';
+import { accountQuery } from '@/lib/account';
 import logoAsset from '@/assets/mistriq-logo.svg.asset.json';
 import menuHome from '@/assets/catalogue/lp-journey-handover.asset.json';
 import logoOnDarkAsset from '@/assets/mistriq-logo-on-dark.svg.asset.json';
@@ -271,6 +273,7 @@ function ToolsPanel() {
 }
 
 export function SiteHeader() {
+  const signedIn = Boolean(useQuery(accountQuery).data?.user);
   const [menu, setMenu] = useState<MenuId | null>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mobileSection, setMobileSection] = useState<MenuId | null>(null);
@@ -339,9 +342,9 @@ export function SiteHeader() {
             </Link>
           </nav>
           <div className="nav-actions">
-            <a className="sign-in" href={`${MISTRIQ_SITE}/login`}>
-              Sign in
-            </a>
+            <Link className="sign-in" to={signedIn ? '/account' : '/login'}>
+              {signedIn ? 'Account' : 'Sign in'}
+            </Link>
             <Link className="button dark small" to="/plan-my-home">
               Plan my home
             </Link>
@@ -444,9 +447,9 @@ export function SiteHeader() {
             <Link className="mnav-direct" to="/mistri">
               Ask Mistri
             </Link>
-            <a className="mnav-direct" href={`${MISTRIQ_SITE}/login`}>
-              Sign in
-            </a>
+            <Link className="mnav-direct" to={signedIn ? '/account' : '/login'}>
+              {signedIn ? 'Account' : 'Sign in'}
+            </Link>
           </nav>
         )}
       </header>
@@ -457,11 +460,11 @@ export function SiteHeader() {
 const footerMaterials = allMaterialCategories.slice(0, 8);
 const footerTools = toolGroups.flatMap((g) => g.tools).slice(0, 6);
 const supportLinks = [
-  ['Help centre', '/support/help-center'],
-  ['Delivery policy', '/support/delivery-policy'],
-  ['Return & refund policy', '/support/return-refund-policy'],
-  ['Privacy policy', '/support/privacy-policy'],
-  ['Cookie policy', '/support/cookie-policy'],
+  ['Help centre', 'help-center'],
+  ['Delivery policy', 'delivery-policy'],
+  ['Return & refund policy', 'return-refund-policy'],
+  ['Privacy policy', 'privacy-policy'],
+  ['Cookie policy', 'cookie-policy'],
 ] as const;
 
 export function SiteFooter() {
@@ -506,10 +509,10 @@ export function SiteFooter() {
         </div>
         <div>
           <h4>Support</h4>
-          {supportLinks.map(([label, path]) => (
-            <a key={path} href={`${MISTRIQ_SITE}${path}`}>
+          {supportLinks.map(([label, slug]) => (
+            <Link key={slug} to="/support/$slug" params={{ slug }}>
               {label}
-            </a>
+            </Link>
           ))}
         </div>
       </div>

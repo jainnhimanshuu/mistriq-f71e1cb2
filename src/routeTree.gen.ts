@@ -11,10 +11,16 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
+import { Route as AccountRouteImport } from './routes/account'
+import { Route as LoginRouteImport } from './routes/login'
 import { Route as MistriRouteImport } from './routes/mistri'
-import { Route as PlanMyHomeRouteImport } from './routes/plan-my-home'
+import { Route as StartRouteImport } from './routes/start'
 import { Route as MarketplaceIndexRouteImport } from './routes/marketplace.index'
+import { Route as PlanMyHomeIndexRouteImport } from './routes/plan-my-home.index'
+import { Route as PlanMyHomeIntakeRouteImport } from './routes/plan-my-home.intake'
+import { Route as PlanMyHomeQuickRouteImport } from './routes/plan-my-home.quick'
 import { Route as ServicesIndexRouteImport } from './routes/services.index'
+import { Route as SupportSlugRouteImport } from './routes/support.$slug'
 import { Route as ToolsIndexRouteImport } from './routes/tools.index'
 import { Route as ToolsSlugRouteImport } from './routes/tools.$slug'
 import { Route as MarketplaceCategorySlugRouteImport } from './routes/marketplace.category.$slug'
@@ -31,14 +37,24 @@ const AboutRoute = AboutRouteImport.update({
   path: '/about',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AccountRoute = AccountRouteImport.update({
+  id: '/account',
+  path: '/account',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LoginRoute = LoginRouteImport.update({
+  id: '/login',
+  path: '/login',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const MistriRoute = MistriRouteImport.update({
   id: '/mistri',
   path: '/mistri',
   getParentRoute: () => rootRouteImport,
 } as any)
-const PlanMyHomeRoute = PlanMyHomeRouteImport.update({
-  id: '/plan-my-home',
-  path: '/plan-my-home',
+const StartRoute = StartRouteImport.update({
+  id: '/start',
+  path: '/start',
   getParentRoute: () => rootRouteImport,
 } as any)
 const MarketplaceIndexRoute = MarketplaceIndexRouteImport.update({
@@ -46,9 +62,29 @@ const MarketplaceIndexRoute = MarketplaceIndexRouteImport.update({
   path: '/marketplace/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PlanMyHomeIndexRoute = PlanMyHomeIndexRouteImport.update({
+  id: '/plan-my-home/',
+  path: '/plan-my-home/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PlanMyHomeIntakeRoute = PlanMyHomeIntakeRouteImport.update({
+  id: '/plan-my-home/intake',
+  path: '/plan-my-home/intake',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PlanMyHomeQuickRoute = PlanMyHomeQuickRouteImport.update({
+  id: '/plan-my-home/quick',
+  path: '/plan-my-home/quick',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ServicesIndexRoute = ServicesIndexRouteImport.update({
   id: '/services/',
   path: '/services/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SupportSlugRoute = SupportSlugRouteImport.update({
+  id: '/support/$slug',
+  path: '/support/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ToolsIndexRoute = ToolsIndexRouteImport.update({
@@ -80,10 +116,16 @@ const ServicesCategoryServiceRoute = ServicesCategoryServiceRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/account': typeof AccountRoute
+  '/login': typeof LoginRoute
   '/mistri': typeof MistriRoute
-  '/plan-my-home': typeof PlanMyHomeRoute
+  '/start': typeof StartRoute
+  '/plan-my-home/intake': typeof PlanMyHomeIntakeRoute
+  '/plan-my-home/quick': typeof PlanMyHomeQuickRoute
+  '/support/$slug': typeof SupportSlugRoute
   '/tools/$slug': typeof ToolsSlugRoute
   '/marketplace/': typeof MarketplaceIndexRoute
+  '/plan-my-home/': typeof PlanMyHomeIndexRoute
   '/services/': typeof ServicesIndexRoute
   '/tools/': typeof ToolsIndexRoute
   '/marketplace/category/$slug': typeof MarketplaceCategorySlugRoute
@@ -93,10 +135,16 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/account': typeof AccountRoute
+  '/login': typeof LoginRoute
   '/mistri': typeof MistriRoute
-  '/plan-my-home': typeof PlanMyHomeRoute
+  '/start': typeof StartRoute
+  '/plan-my-home/intake': typeof PlanMyHomeIntakeRoute
+  '/plan-my-home/quick': typeof PlanMyHomeQuickRoute
+  '/support/$slug': typeof SupportSlugRoute
   '/tools/$slug': typeof ToolsSlugRoute
   '/marketplace': typeof MarketplaceIndexRoute
+  '/plan-my-home': typeof PlanMyHomeIndexRoute
   '/services': typeof ServicesIndexRoute
   '/tools': typeof ToolsIndexRoute
   '/marketplace/category/$slug': typeof MarketplaceCategorySlugRoute
@@ -107,10 +155,16 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/account': typeof AccountRoute
+  '/login': typeof LoginRoute
   '/mistri': typeof MistriRoute
-  '/plan-my-home': typeof PlanMyHomeRoute
+  '/start': typeof StartRoute
+  '/plan-my-home/intake': typeof PlanMyHomeIntakeRoute
+  '/plan-my-home/quick': typeof PlanMyHomeQuickRoute
+  '/support/$slug': typeof SupportSlugRoute
   '/tools/$slug': typeof ToolsSlugRoute
   '/marketplace/': typeof MarketplaceIndexRoute
+  '/plan-my-home/': typeof PlanMyHomeIndexRoute
   '/services/': typeof ServicesIndexRoute
   '/tools/': typeof ToolsIndexRoute
   '/marketplace/category/$slug': typeof MarketplaceCategorySlugRoute
@@ -122,10 +176,16 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/about'
+    | '/account'
+    | '/login'
     | '/mistri'
-    | '/plan-my-home'
+    | '/start'
+    | '/plan-my-home/intake'
+    | '/plan-my-home/quick'
+    | '/support/$slug'
     | '/tools/$slug'
     | '/marketplace/'
+    | '/plan-my-home/'
     | '/services/'
     | '/tools/'
     | '/marketplace/category/$slug'
@@ -135,10 +195,16 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/about'
+    | '/account'
+    | '/login'
     | '/mistri'
-    | '/plan-my-home'
+    | '/start'
+    | '/plan-my-home/intake'
+    | '/plan-my-home/quick'
+    | '/support/$slug'
     | '/tools/$slug'
     | '/marketplace'
+    | '/plan-my-home'
     | '/services'
     | '/tools'
     | '/marketplace/category/$slug'
@@ -148,10 +214,16 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/about'
+    | '/account'
+    | '/login'
     | '/mistri'
-    | '/plan-my-home'
+    | '/start'
+    | '/plan-my-home/intake'
+    | '/plan-my-home/quick'
+    | '/support/$slug'
     | '/tools/$slug'
     | '/marketplace/'
+    | '/plan-my-home/'
     | '/services/'
     | '/tools/'
     | '/marketplace/category/$slug'
@@ -162,10 +234,16 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
+  AccountRoute: typeof AccountRoute
+  LoginRoute: typeof LoginRoute
   MistriRoute: typeof MistriRoute
-  PlanMyHomeRoute: typeof PlanMyHomeRoute
+  StartRoute: typeof StartRoute
+  PlanMyHomeIntakeRoute: typeof PlanMyHomeIntakeRoute
+  PlanMyHomeQuickRoute: typeof PlanMyHomeQuickRoute
+  SupportSlugRoute: typeof SupportSlugRoute
   ToolsSlugRoute: typeof ToolsSlugRoute
   MarketplaceIndexRoute: typeof MarketplaceIndexRoute
+  PlanMyHomeIndexRoute: typeof PlanMyHomeIndexRoute
   ServicesIndexRoute: typeof ServicesIndexRoute
   ToolsIndexRoute: typeof ToolsIndexRoute
   MarketplaceCategorySlugRoute: typeof MarketplaceCategorySlugRoute
@@ -189,6 +267,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AboutRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/account': {
+      id: '/account'
+      path: '/account'
+      fullPath: '/account'
+      preLoaderRoute: typeof AccountRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/login': {
+      id: '/login'
+      path: '/login'
+      fullPath: '/login'
+      preLoaderRoute: typeof LoginRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/mistri': {
       id: '/mistri'
       path: '/mistri'
@@ -196,11 +288,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof MistriRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/plan-my-home': {
-      id: '/plan-my-home'
-      path: '/plan-my-home'
-      fullPath: '/plan-my-home'
-      preLoaderRoute: typeof PlanMyHomeRouteImport
+    '/start': {
+      id: '/start'
+      path: '/start'
+      fullPath: '/start'
+      preLoaderRoute: typeof StartRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/marketplace/': {
@@ -210,11 +302,39 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof MarketplaceIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/plan-my-home/': {
+      id: '/plan-my-home/'
+      path: '/plan-my-home'
+      fullPath: '/plan-my-home/'
+      preLoaderRoute: typeof PlanMyHomeIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/plan-my-home/intake': {
+      id: '/plan-my-home/intake'
+      path: '/plan-my-home/intake'
+      fullPath: '/plan-my-home/intake'
+      preLoaderRoute: typeof PlanMyHomeIntakeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/plan-my-home/quick': {
+      id: '/plan-my-home/quick'
+      path: '/plan-my-home/quick'
+      fullPath: '/plan-my-home/quick'
+      preLoaderRoute: typeof PlanMyHomeQuickRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/services/': {
       id: '/services/'
       path: '/services'
       fullPath: '/services/'
       preLoaderRoute: typeof ServicesIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/support/$slug': {
+      id: '/support/$slug'
+      path: '/support/$slug'
+      fullPath: '/support/$slug'
+      preLoaderRoute: typeof SupportSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/tools/': {
@@ -258,10 +378,16 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
+  AccountRoute: AccountRoute,
+  LoginRoute: LoginRoute,
   MistriRoute: MistriRoute,
-  PlanMyHomeRoute: PlanMyHomeRoute,
+  StartRoute: StartRoute,
+  PlanMyHomeIntakeRoute: PlanMyHomeIntakeRoute,
+  PlanMyHomeQuickRoute: PlanMyHomeQuickRoute,
+  SupportSlugRoute: SupportSlugRoute,
   ToolsSlugRoute: ToolsSlugRoute,
   MarketplaceIndexRoute: MarketplaceIndexRoute,
+  PlanMyHomeIndexRoute: PlanMyHomeIndexRoute,
   ServicesIndexRoute: ServicesIndexRoute,
   ToolsIndexRoute: ToolsIndexRoute,
   MarketplaceCategorySlugRoute: MarketplaceCategorySlugRoute,
