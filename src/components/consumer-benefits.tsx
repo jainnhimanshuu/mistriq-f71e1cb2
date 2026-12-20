@@ -58,7 +58,7 @@ export function ConsumerBenefits() {
   }, []);
   useEffect(() => {
     if (!api || !playing) return;
-    const timer = window.setInterval(() => api.scrollNext(), 6000);
+    const timer = window.setInterval(() => api.scrollNext(), 1500);
     return () => window.clearInterval(timer);
   }, [api, playing]);
   useEffect(() => {
