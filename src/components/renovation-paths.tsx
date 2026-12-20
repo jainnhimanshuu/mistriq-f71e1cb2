@@ -1,5 +1,8 @@
 import { Link } from '@tanstack/react-router';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, Pause } from 'lucide-react';
+import { useEffect, useState } from 'react';
+import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious, type CarouselApi } from '@/components/ui/carousel';
+import { Button } from '@/components/ui/button';
 import { getCategory } from '@/lib/catalogue';
 import roomRenovation from '@/assets/renovation/room-renovation.jpg.asset.json';
 import terraceExtension from '@/assets/renovation/indian-terrace-extension.jpg.asset.json';
@@ -34,6 +37,31 @@ export const renovationPaths = [
 ] as const;
 
 export function RenovationPaths() {
+  const [api, setApi] = useState<CarouselApi>();
+  const [playing, setPlaying] = useState(false);
+  useEffect(() => {
+    const compact = window.matchMedia('(max-width: 1023px)');
+    const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const update = () => setPlaying(compact.matches && !motion.matches);
+    update();
+    compact.addEventListener('change', update);
+    motion.addEventListener('change', update);
+    return () => {
+      compact.removeEventListener('change', update);
+      motion.removeEventListener('change', update);
+    };
+  }, []);
+  useEffect(() => {
+    if (!api || !playing) return;
+    const timer = window.setInterval(() => api.scrollNext(), 1500);
+    return () => window.clearInterval(timer);
+  }, [api, playing]);
+  useEffect(() => {
+    if (!api) return;
+    const pause = () => setPlaying(false);
+    api.on('pointerDown', pause);
+    return () => { api.off('pointerDown', pause); };
+  }, [api]);
   return (
     <section className="wrap section reno" aria-labelledby="reno-title">
       <div className="reno-head">
@@ -45,9 +73,24 @@ export function RenovationPaths() {
           Plan a renovation <ArrowRight size={14} />
         </Link>
       </div>
-      <ul className="reno-grid">
+      <Carousel className="reno-carousel" aria-label="Renovation options" setApi={setApi} opts={{ loop: true, align: 'start', breakpoints: { '(min-width: 1024px)': { active: false } } }} onKeyDownCapture={(event) => {
+        if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+        event.preventDefault();
+        setPlaying(false);
+        if (event.key === 'ArrowLeft') api?.scrollPrev(); else api?.scrollNext();
+      }}>
+      <div className="reno-carousel-controls">
+        <span>Explore your next step</span>
+        <div>
+          <Button variant="outline" size="icon" className="reno-carousel-arrow" aria-label={playing ? 'Pause renovation options' : 'Renovation options paused'} disabled={!playing} onClick={() => setPlaying(false)}><Pause size={16} /></Button>
+          <CarouselPrevious className="reno-carousel-arrow" aria-label="Previous renovation option" onClick={() => { setPlaying(false); api?.scrollPrev(); }} />
+          <CarouselNext className="reno-carousel-arrow" aria-label="Next renovation option" onClick={() => { setPlaying(false); api?.scrollNext(); }} />
+        </div>
+      </div>
+      <CarouselContent className="reno-grid reno-track">
         {renovationPaths.map((path) => (
-          <li key={path.id}>
+          <CarouselItem key={path.id} className="reno-slide" aria-label={path.title}>
+          <article className="reno-card">
             <img src={path.image} alt={path.imageAlt} loading="lazy" width={1536} height={960} />
             <div>
               <h3>{path.title}</h3>
@@ -66,9 +109,11 @@ export function RenovationPaths() {
                 })}
               </ul>
             </div>
-          </li>
+          </article>
+          </CarouselItem>
         ))}
-      </ul>
+      </CarouselContent>
+      </Carousel>
     </section>
   );
 }
