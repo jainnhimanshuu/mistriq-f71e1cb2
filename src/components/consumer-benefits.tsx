@@ -2,6 +2,10 @@ import planningPhoto from '@/assets/approvals/architect-studio.jpg.asset.json';
 import inspectionPhoto from '@/assets/inspections/masonry.jpg.asset.json';
 import { images } from '@/lib/mistriq';
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from '@/components/ui/carousel';
+import type { CarouselApi } from '@/components/ui/carousel';
+import { Button } from '@/components/ui/button';
+import { useEffect, useState } from 'react';
+import { Pause, Play } from 'lucide-react';
 
 const benefitGroups = [
   {
@@ -43,6 +47,26 @@ const benefitGroups = [
 ];
 
 export function ConsumerBenefits() {
+  const [api, setApi] = useState<CarouselApi>();
+  const [playing, setPlaying] = useState(false);
+  useEffect(() => {
+    const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    setPlaying(!motion.matches);
+    const update = () => setPlaying(!motion.matches);
+    motion.addEventListener('change', update);
+    return () => motion.removeEventListener('change', update);
+  }, []);
+  useEffect(() => {
+    if (!api || !playing) return;
+    const timer = window.setInterval(() => api.scrollNext(), 6000);
+    return () => window.clearInterval(timer);
+  }, [api, playing]);
+  useEffect(() => {
+    if (!api) return;
+    const pause = () => setPlaying(false);
+    api.on('pointerDown', pause);
+    return () => { api.off('pointerDown', pause); };
+  }, [api]);
   return (
     <section className="wrap section consumer-benefits" aria-labelledby="consumer-benefits-title">
       <div className="benefits-heading">
@@ -51,8 +75,17 @@ export function ConsumerBenefits() {
           <p>Building new, renovating or repairing—MistriQ brings the planning, people and materials together. Here’s what that means for you.</p>
         </div>
       </div>
-      <Carousel className="benefits-carousel" opts={{ loop: true, align: 'start' }} aria-label="MistriQ benefits">
-        <div className="benefits-carousel-controls"><span>Explore what MistriQ brings to your home.</span><div><CarouselPrevious className="benefits-carousel-arrow" /><CarouselNext className="benefits-carousel-arrow" /></div></div>
+      <Carousel className="benefits-carousel" setApi={setApi} opts={{ loop: true, align: 'start' }} aria-label="MistriQ benefits" onKeyDownCapture={(event) => {
+        if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+        event.preventDefault();
+        setPlaying(false);
+        if (event.key === 'ArrowLeft') api?.scrollPrev(); else api?.scrollNext();
+      }}>
+        <div className="benefits-carousel-controls"><span>Explore what MistriQ brings to your home.</span><div>
+          <Button variant="outline" size="icon" className="benefits-carousel-arrow" aria-label={playing ? 'Pause benefits' : 'Play benefits'} onClick={() => setPlaying((current) => !current)}>{playing ? <Pause size={16} /> : <Play size={16} />}</Button>
+          <CarouselPrevious className="benefits-carousel-arrow" onClick={() => { setPlaying(false); api?.scrollPrev(); }} />
+          <CarouselNext className="benefits-carousel-arrow" onClick={() => { setPlaying(false); api?.scrollNext(); }} />
+        </div></div>
         <CarouselContent>
         {benefitGroups.map((group) => (
           <CarouselItem key={group.title} aria-label={group.title}>
