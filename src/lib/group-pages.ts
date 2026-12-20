@@ -14,7 +14,7 @@ import g12 from '@/assets/groups/grp-care-colour.jpg.asset.json';
 import g13 from '@/assets/groups/grp-care-drain.jpg.asset.json';
 import g14 from '@/assets/groups/grp-care-pest.jpg.asset.json';
 import g15 from '@/assets/groups/grp-care-sewage.jpg.asset.json';
-import g16 from '@/assets/groups/grp-care-tank.jpg.asset.json';
+import g16 from '@/assets/home-care/water-tank-cleaning.jpg.asset.json';
 import g17 from '@/assets/groups/grp-care-upkeep.jpg.asset.json';
 import g18 from '@/assets/groups/grp-plan-blueprint.jpg.asset.json';
 import g19 from '@/assets/groups/grp-plan-courtyard.jpg.asset.json';
@@ -69,7 +69,7 @@ export type GroupPage = {
   intro: string;
   primaryLabel: string;
   /** Second hero button: an anchor on the page, or one of the free tools. */
-  secondary: { label: string; anchor: string } | { label: string; tool: string };
+  secondary?: { label: string; anchor: string } | { label: string; tool: string };
   mosaic: { label: string; image: string }[];
   mosaicNote: string;
   sectionEyebrow: string;
@@ -309,7 +309,6 @@ export const groupPages: GroupPage[] = [
     intro:
       'From pest control and water tank cleaning to drain and sewage cleaning and post-construction maintenance — book verified specialists with transparent rates.',
     primaryLabel: 'Explore Home Care services',
-    secondary: { label: 'Try Colour Visualizer', tool: 'color-visualizer' },
     mosaic: [
       { label: '01 · Pest Control', image: 'care-pest' },
       { label: '02 · Water Tank Cleaning', image: 'care-tank' },

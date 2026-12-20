@@ -206,7 +206,7 @@ function GroupPageView() {
               <a className="button dark" href={category.slug === 'build-supervise' ? '#checks' : '#services'}>
                 {page.primaryLabel} <ArrowRight size={15} />
               </a>
-              {'tool' in page.secondary ? (
+              {page.secondary && ('tool' in page.secondary ? (
                 <Link className="button outline" to="/tools/$slug" params={{ slug: page.secondary.tool }}>
                   {page.secondary.label}
                 </Link>
@@ -214,7 +214,7 @@ function GroupPageView() {
                 <a className="button outline" href={`#${page.secondary.anchor}`}>
                   {page.secondary.label}
                 </a>
-              )}
+              ))}
             </div>
           </div>
           <figure className="gp-mosaic">
