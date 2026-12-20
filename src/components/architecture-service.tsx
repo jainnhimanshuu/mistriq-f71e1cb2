@@ -20,9 +20,7 @@ export function ArchitectureServicePage({ service }: { service: Service }) {
   const [notice, setNotice] = useState('');
   useEffect(() => setReady(true), []);
   const selected = choices[space] ?? [];
-  const bedroom = space === 'Bedroom' || space === 'Guest room';
-  const roomImage = content.roomImages[space as keyof typeof content.roomImages];
-  const references = bedroom ? content.bedrooms : roomImage ? [{ id: space, title: `${space} inspiration`, subtitle: 'Materials, proportions and natural light', image: roomImage }] : [];
+  const references = content.roomReferences[space];
   const total = Object.values(choices).reduce((count, values) => count + values.length, 0);
   const spaces = Object.values(choices).filter((values) => values.length > 0).length;
   const bookingUrl = `${MISTRIQ_SITE}/services/${service.category}/${service.slug}`;
@@ -46,7 +44,7 @@ export function ArchitectureServicePage({ service }: { service: Service }) {
       <div className="ad-workspace" id="room-references">
         <section className="ad-card ad-reference-panel" aria-labelledby="references-title">
           <h2 id="references-title">Show us what you like</h2>
-          <p>Pick up to three images per space. Add a note about what you like, or skip a space.</p>
+          <p>Pick up to three images per space. Add a note about what you like, or skip a space. These are AI-generated design references, not completed MistriQ projects.</p>
           <div className="ad-spaces" role="group" aria-label="Home spaces">{content.spaces.map((item) => <button key={item} type="button" aria-pressed={space === item} onClick={() => { setSpace(item); setNotice(''); }}>{item}</button>)}</div>
           <div className="ad-room-heading"><h3>{space}</h3><span aria-live="polite">{selected.length} of 3 selected</span></div>
           <div className="ad-references">{references.map((reference, index) => {
@@ -77,7 +75,7 @@ export function ArchitectureServicePage({ service }: { service: Service }) {
         <h2 id="brief-title">Turn preferences into a brief</h2>
         <div className="ad-brief-grid">
           <div className="ad-card"><div className="ad-card-heading"><h3>Nashik sample project</h3><span className="ad-sample">Draft</span></div><label className="ad-field">Editable design brief<textarea rows={8} value={brief} onChange={(event) => setBrief(event.target.value)} /></label>
-            <div className="ad-brief-notes"><strong>Your room preferences</strong>{Object.entries(choices).filter(([, values]) => values.length).map(([room, values]) => <p key={room}>{room}: {values.map((id) => content.bedrooms.find((reference) => reference.id === id)?.title ?? `${room} inspiration`).join(', ')}</p>)}{Object.entries(notes).filter(([, note]) => note.trim()).map(([room, note]) => <p key={room}><strong>{room} note:</strong> {note}</p>)}</div>
+            <div className="ad-brief-notes"><strong>Your room preferences</strong>{Object.entries(choices).filter(([, values]) => values.length).map(([room, values]) => <p key={room}>{room}: {values.map((id) => content.roomReferences[room as Space].find((reference) => reference.id === id)?.title ?? id).join(', ')}</p>)}{Object.entries(notes).filter(([, note]) => note.trim()).map(([room, note]) => <p key={room}><strong>{room} note:</strong> {note}</p>)}</div>
             <div className="ad-tags"><span>Sample home details</span><span>{total} room references</span><span>Dimensions & access to confirm</span></div>
           </div>
           <div className="ad-card ad-review"><h3>How review & release works</h3><p>A guide to the design process; no request has been submitted.</p><ol>{content.milestones.map((milestone, index) => <li key={milestone}><span>{index + 1}</span><strong>{milestone}</strong></li>)}</ol><p>For renovations or extensions, the architect and engineer also review the existing structure and the agreed room scope.</p></div>

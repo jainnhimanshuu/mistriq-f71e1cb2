@@ -2,6 +2,18 @@ import { describe, expect, it } from 'vitest';
 import { architecturePage, hasArchitectureDesign, toggleDesignDeliverable, toggleRoomReference } from '@/lib/service-pages';
 
 describe('architecture workspace', () => {
+  it('offers four to five distinct replacement images for every home space', () => {
+    expect(Object.keys(architecturePage.roomReferences).sort()).toEqual([...architecturePage.spaces].sort());
+    const images: string[] = [];
+    for (const space of architecturePage.spaces) {
+      const references = architecturePage.roomReferences[space];
+      expect(references.length).toBeGreaterThanOrEqual(4);
+      expect(references.length).toBeLessThanOrEqual(5);
+      expect(new Set(references.map((reference) => reference.id)).size).toBe(references.length);
+      images.push(...references.map((reference) => reference.image));
+    }
+    expect(new Set(images).size).toBe(images.length);
+  });
   it('allows all six design deliverables to be selected together', () => {
     const titles = architecturePage.deliverables.map((item) => item.title);
     expect(titles.reduce<string[]>((selected, title) => toggleDesignDeliverable(selected, title), [])).toEqual(titles);
