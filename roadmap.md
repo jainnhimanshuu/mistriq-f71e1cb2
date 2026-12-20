@@ -1,4 +1,5 @@
 # MistriQ
+- [x] Restore group-page service cards and information without individual-page links.
 - [x] Remove thirty individual service pages and their references; retain six groups and two Plan & Design pages.
 - [x] Add and verify a slanted green “270 Checks” stamp at the top-left of the Build & Supervise hero.
 - [x] Replace Build & Supervise masonry/plumbing photos with Indian men and verify Excavation opens on every visit.

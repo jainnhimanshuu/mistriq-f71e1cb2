@@ -206,6 +206,943 @@
         "Working drawings unless selected"
       ],
       "goodToKnow": "Engineering and safety come first. This guidance works alongside architectural, structural and local building requirements. It does not replace a licensed professional sign-off."
+    },
+    {
+      "category": "approvals-documentation",
+      "slug": "building-approvals",
+      "title": "Building Approvals",
+      "tagline": "Help preparing the file your local authority will review.",
+      "who": "Approval Specialist",
+      "how": "Consultation",
+      "youGet": "Readiness checklist",
+      "priceFrom": "₹4,999",
+      "image": "approvals-sanction",
+      "packages": [],
+      "deliverables": [
+        "Readiness checklist",
+        "Gap list",
+        "Filing support as scoped"
+      ],
+      "howNote": "Usually a 30–45 min call. Online or in person.",
+      "steps": [
+        "Share what you already know",
+        "Speak with an expert if you want",
+        "Choose a package",
+        "Track the work against your home project"
+      ],
+      "covers": "MistriQ helps organise drawings and documents. The authority still decides.",
+      "included": [
+        "Document review",
+        "Gap identification",
+        "Preparation support"
+      ],
+      "notIncluded": [
+        "Guaranteed sanction",
+        "Government fees",
+        "Authority decision"
+      ],
+      "goodToKnow": "MistriQ helps prepare and organise documents. Local authorities and banks decide independently. Government and third-party fees are not included."
+    },
+    {
+      "category": "approvals-documentation",
+      "slug": "plan-documentation",
+      "title": "Plan Documentation",
+      "tagline": "Get the drawings and documents later steps will ask for.",
+      "who": "Approval Specialist",
+      "how": "Consultation",
+      "youGet": "Document set list",
+      "priceFrom": "₹6,999",
+      "image": "approvals-plan-documentation",
+      "packages": [],
+      "deliverables": [
+        "Document set list",
+        "Missing-drawing list"
+      ],
+      "howNote": "Usually a 30–45 min call. Online or in person.",
+      "steps": [
+        "Share what you already know",
+        "Speak with an expert if you want",
+        "Choose a package",
+        "Track the work against your home project"
+      ],
+      "covers": "Banks, contractors and authorities all ask for a coherent set of plans.",
+      "included": [
+        "Inventory of drawings",
+        "What still needs to be produced"
+      ],
+      "notIncluded": [
+        "New architectural design unless selected"
+      ],
+      "goodToKnow": "MistriQ helps prepare and organise documents. Local authorities and banks decide independently. Government and third-party fees are not included."
+    },
+    {
+      "category": "approvals-documentation",
+      "slug": "bank-documentation",
+      "title": "Bank Documentation",
+      "tagline": "Organise the papers a housing-loan desk typically asks for.",
+      "who": "Approval Specialist",
+      "how": "Consultation",
+      "youGet": "Bank-file checklist",
+      "priceFrom": "₹5,499",
+      "image": "approvals-bank",
+      "packages": [],
+      "deliverables": [
+        "Bank-file checklist",
+        "Missing-item list"
+      ],
+      "howNote": "Usually a 30–45 min call. Online or in person.",
+      "steps": [
+        "Share what you already know",
+        "Speak with an expert if you want",
+        "Choose a package",
+        "Track the work against your home project"
+      ],
+      "covers": "Banks decide independently. MistriQ helps you present a complete file.",
+      "included": [
+        "Organisation support",
+        "Expert review of gaps"
+      ],
+      "notIncluded": [
+        "Loan sanction",
+        "Bank fees"
+      ],
+      "goodToKnow": "MistriQ helps prepare and organise documents. Local authorities and banks decide independently. Government and third-party fees are not included."
+    },
+    {
+      "category": "approvals-documentation",
+      "slug": "required-certificates-document-support",
+      "title": "Required Certificates / Document Support",
+      "tagline": "Track certificates your project still needs.",
+      "who": "Approval Specialist",
+      "how": "Consultation",
+      "youGet": "Certificate gap list",
+      "priceFrom": "₹4,499",
+      "image": "approvals-noc",
+      "packages": [],
+      "deliverables": [
+        "Certificate gap list"
+      ],
+      "howNote": "Usually a 30–45 min call. Online or in person.",
+      "steps": [
+        "Share what you already know",
+        "Speak with an expert if you want",
+        "Choose a package",
+        "Track the work against your home project"
+      ],
+      "covers": "Occupancy, completion and allied certificates have local rules. We help you see what is missing.",
+      "included": [
+        "Readiness review"
+      ],
+      "notIncluded": [
+        "Issuance by any authority"
+      ],
+      "goodToKnow": "MistriQ helps prepare and organise documents. Local authorities and banks decide independently. Government and third-party fees are not included."
+    },
+    {
+      "category": "site-groundwork",
+      "slug": "jcb-excavation",
+      "title": "JCB / Excavation",
+      "tagline": "Site excavation and clearing with the right equipment on the right day.",
+      "who": "Site / Excavation Professional",
+      "how": "Crew visit",
+      "youGet": "Site work confirmation",
+      "priceFrom": "₹4,500",
+      "image": "mistriq-services-crane",
+      "packages": [],
+      "deliverables": [
+        "Site work confirmation",
+        "Equipment plan for the visit"
+      ],
+      "howNote": "How long it takes depends on access, soil and quantity.",
+      "steps": [
+        "Tell us the site and the work",
+        "We check the PIN code",
+        "Choose a package",
+        "A crew is assigned"
+      ],
+      "covers": "Duration and rate depend on access, soil and how far debris must travel.",
+      "included": [
+        "Equipment as scoped",
+        "Agreed duration window"
+      ],
+      "notIncluded": [
+        "Rock breaking unless quoted",
+        "Retaining structures"
+      ],
+      "goodToKnow": "The appointed professional remains responsible for workmanship on site. This service does not replace contractor duties or statutory inspections."
+    },
+    {
+      "category": "site-groundwork",
+      "slug": "borewell",
+      "title": "Borewell",
+      "tagline": "A site visit to plan and request borewell work.",
+      "who": "Site / Equipment Professional",
+      "how": "Crew visit",
+      "youGet": "Site assessment note",
+      "priceFrom": "₹2,999",
+      "image": "mistriq-resources-site",
+      "packages": [],
+      "deliverables": [
+        "Site assessment note",
+        "Work request"
+      ],
+      "howNote": "How long it takes depends on access, soil and quantity.",
+      "steps": [
+        "Tell us the site and the work",
+        "We check the PIN code",
+        "Choose a package",
+        "A crew is assigned"
+      ],
+      "covers": "Yield depends on geology. Permissions and underground conditions can change the work.",
+      "included": [
+        "Site assessment",
+        "Crew scheduling as scoped"
+      ],
+      "notIncluded": [
+        "Guaranteed water yield",
+        "External permissions"
+      ],
+      "goodToKnow": "The appointed professional remains responsible for workmanship on site. This service does not replace contractor duties or statutory inspections."
+    },
+    {
+      "category": "site-groundwork",
+      "slug": "site-preparation",
+      "title": "Site Preparation",
+      "tagline": "Clear, level and make the plot workable.",
+      "who": "Site / Excavation Professional",
+      "how": "Crew visit",
+      "youGet": "Preparation plan",
+      "priceFrom": "₹3,999",
+      "image": "mistriq-services-crane",
+      "packages": [],
+      "deliverables": [
+        "Preparation plan",
+        "Visit confirmation"
+      ],
+      "howNote": "How long it takes depends on access, soil and quantity.",
+      "steps": [
+        "Tell us the site and the work",
+        "We check the PIN code",
+        "Choose a package",
+        "A crew is assigned"
+      ],
+      "covers": "Scope is confirmed on site once vegetation, debris and access are seen.",
+      "included": [
+        "Clearing as scoped"
+      ],
+      "notIncluded": [
+        "Landscape design"
+      ],
+      "goodToKnow": "The appointed professional remains responsible for workmanship on site. This service does not replace contractor duties or statutory inspections."
+    },
+    {
+      "category": "build-supervise",
+      "slug": "site-inspection",
+      "title": "Site Inspection",
+      "tagline": "A professional visit at the stage you choose.",
+      "who": "Civil Engineer / Site Inspector",
+      "how": "Inspection",
+      "youGet": "Inspection report",
+      "priceFrom": "₹3,499",
+      "image": "build-masonry",
+      "packages": [],
+      "deliverables": [
+        "Inspection report",
+        "Photo observations"
+      ],
+      "howNote": "One visit unless the package says otherwise.",
+      "steps": [
+        "Choose the stage or area",
+        "Share photos if you have them",
+        "Book the visit",
+        "Read the written observations"
+      ],
+      "covers": "Stage inspection records what is actually on site, not what the drawing hoped for.",
+      "included": [
+        "Site visit",
+        "Written observations"
+      ],
+      "notIncluded": [
+        "Contractor replacement",
+        "Material supply"
+      ],
+      "goodToKnow": "The appointed professional remains responsible for workmanship on site. This service does not replace contractor duties or statutory inspections."
+    },
+    {
+      "category": "build-supervise",
+      "slug": "structural-supervision",
+      "title": "Structural Supervision",
+      "tagline": "An engineer watching the structural work as it happens.",
+      "who": "Structural Engineer",
+      "how": "Inspection",
+      "youGet": "Visit notes",
+      "priceFrom": "₹7,999",
+      "image": "mistriq-svc-structure",
+      "packages": [],
+      "deliverables": [
+        "Visit notes",
+        "Open items"
+      ],
+      "howNote": "One visit unless the package says otherwise.",
+      "steps": [
+        "Choose the stage or area",
+        "Share photos if you have them",
+        "Book the visit",
+        "Read the written observations"
+      ],
+      "covers": "Supervision does not replace the contractor. It records whether the work matches the intent.",
+      "included": [
+        "Scheduled visits as scoped",
+        "Written observations"
+      ],
+      "notIncluded": [
+        "Day-to-day site management"
+      ],
+      "goodToKnow": "Engineering and safety come first. This guidance works alongside architectural, structural and local building requirements. It does not replace a licensed professional sign-off."
+    },
+    {
+      "category": "build-supervise",
+      "slug": "plumbing",
+      "title": "Plumbing visit",
+      "tagline": "New work, repair or inspection before walls close.",
+      "who": "Plumber",
+      "how": "Inspection",
+      "youGet": "Scope note",
+      "priceFrom": "₹1,499",
+      "image": "build-plumbing",
+      "packages": [],
+      "deliverables": [
+        "Scope note",
+        "Visit"
+      ],
+      "howNote": "One visit unless the package says otherwise.",
+      "steps": [
+        "Choose the stage or area",
+        "Share photos if you have them",
+        "Book the visit",
+        "Read the written observations"
+      ],
+      "covers": "Bathrooms, kitchens and tanks need a clear brief so the plumber does not discover the scope on site.",
+      "included": [
+        "Labour as scoped"
+      ],
+      "notIncluded": [
+        "Materials unless selected"
+      ],
+      "goodToKnow": "The appointed professional remains responsible for workmanship on site. This service does not replace contractor duties or statutory inspections."
+    },
+    {
+      "category": "build-supervise",
+      "slug": "electrical",
+      "title": "Electrical visit",
+      "tagline": "Points, lighting and boards planned before chasing.",
+      "who": "Electrician",
+      "how": "Inspection",
+      "youGet": "Scope note",
+      "priceFrom": "₹1,499",
+      "image": "mistriq-cat-electrical",
+      "packages": [],
+      "deliverables": [
+        "Scope note"
+      ],
+      "howNote": "One visit unless the package says otherwise.",
+      "steps": [
+        "Choose the stage or area",
+        "Share photos if you have them",
+        "Book the visit",
+        "Read the written observations"
+      ],
+      "covers": "Load and point counts change walls. Capture them now.",
+      "included": [
+        "Labour as scoped"
+      ],
+      "notIncluded": [
+        "Materials unless selected"
+      ],
+      "goodToKnow": "The appointed professional remains responsible for workmanship on site. This service does not replace contractor duties or statutory inspections."
+    },
+    {
+      "category": "build-supervise",
+      "slug": "flooring",
+      "title": "Flooring visit",
+      "tagline": "Rooms, area and surface, then a flooring professional.",
+      "who": "Flooring Professional",
+      "how": "Inspection",
+      "youGet": "Scope note",
+      "priceFrom": "₹1,499",
+      "image": "mistriq-cat-tiles",
+      "packages": [],
+      "deliverables": [
+        "Scope note"
+      ],
+      "howNote": "One visit unless the package says otherwise.",
+      "steps": [
+        "Choose the stage or area",
+        "Share photos if you have them",
+        "Book the visit",
+        "Read the written observations"
+      ],
+      "covers": "Surface preparation decides whether the floor lasts.",
+      "included": [
+        "Installation labour as scoped"
+      ],
+      "notIncluded": [
+        "Material supply unless selected"
+      ],
+      "goodToKnow": "The appointed professional remains responsible for workmanship on site. This service does not replace contractor duties or statutory inspections."
+    },
+    {
+      "category": "build-supervise",
+      "slug": "waterproofing",
+      "title": "Waterproofing inspection",
+      "tagline": "Choose the zones that leak or must never leak.",
+      "who": "Waterproofing Specialist",
+      "how": "Inspection",
+      "youGet": "Inspection note",
+      "priceFrom": "₹1,999",
+      "image": "build-waterproofing",
+      "packages": [],
+      "deliverables": [
+        "Inspection note",
+        "Zone list"
+      ],
+      "howNote": "One visit unless the package says otherwise.",
+      "steps": [
+        "Choose the stage or area",
+        "Share photos if you have them",
+        "Book the visit",
+        "Read the written observations"
+      ],
+      "covers": "Terrace, bathroom and tank work are different problems. Product choice waits for the inspection.",
+      "included": [
+        "Inspection",
+        "Method discussion"
+      ],
+      "notIncluded": [
+        "A product recommendation without inspection"
+      ],
+      "goodToKnow": "The appointed professional remains responsible for workmanship on site. This service does not replace contractor duties or statutory inspections."
+    },
+    {
+      "category": "build-supervise",
+      "slug": "painting",
+      "title": "Painting visit",
+      "tagline": "Interior, exterior, new work or repaint.",
+      "who": "Painter",
+      "how": "Inspection",
+      "youGet": "Scope note",
+      "priceFrom": "₹1,499",
+      "image": "mistriq-cat-paint",
+      "packages": [],
+      "deliverables": [
+        "Scope note"
+      ],
+      "howNote": "One visit unless the package says otherwise.",
+      "steps": [
+        "Choose the stage or area",
+        "Share photos if you have them",
+        "Book the visit",
+        "Read the written observations"
+      ],
+      "covers": "Surface preparation is most of the job.",
+      "included": [
+        "Labour as scoped"
+      ],
+      "notIncluded": [
+        "Paint supply unless selected"
+      ],
+      "goodToKnow": "The appointed professional remains responsible for workmanship on site. This service does not replace contractor duties or statutory inspections."
+    },
+    {
+      "category": "build-supervise",
+      "slug": "final-quality-inspection",
+      "title": "Final Quality Inspection",
+      "tagline": "A snag list before you take keys.",
+      "who": "Civil Engineer / Site Inspector",
+      "how": "Inspection",
+      "youGet": "Snag report",
+      "priceFrom": "₹4,999",
+      "image": "mistriq-svc-inspect",
+      "packages": [],
+      "deliverables": [
+        "Snag report"
+      ],
+      "howNote": "One visit unless the package says otherwise.",
+      "steps": [
+        "Choose the stage or area",
+        "Share photos if you have them",
+        "Book the visit",
+        "Read the written observations"
+      ],
+      "covers": "Electrical, wet areas, doors, finishes and papers — recorded, not remembered.",
+      "included": [
+        "Visit",
+        "Written snags"
+      ],
+      "notIncluded": [
+        "Rectification labour"
+      ],
+      "goodToKnow": "The appointed professional remains responsible for workmanship on site. This service does not replace contractor duties or statutory inspections."
+    },
+    {
+      "category": "workforce-contractors",
+      "slug": "mason",
+      "title": "Mason",
+      "tagline": "Find a mason or post the work you need.",
+      "who": "Mason",
+      "how": "Private quotes",
+      "youGet": "Work request",
+      "priceFrom": null,
+      "image": "workforce-mason",
+      "packages": [],
+      "deliverables": [
+        "Work request",
+        "Matching opportunities"
+      ],
+      "howNote": "Offers stay private. Compare scope, not just price.",
+      "steps": [
+        "Describe the work",
+        "Browse professionals or post the request",
+        "Review offers",
+        "Choose who does the job"
+      ],
+      "covers": "Describe the mason work once. Browse verified professionals or let matching bring offers privately.",
+      "included": [
+        "Request distribution to eligible professionals"
+      ],
+      "notIncluded": [
+        "Guaranteed price rank"
+      ],
+      "goodToKnow": "The appointed professional remains responsible for workmanship on site. This service does not replace contractor duties or statutory inspections."
+    },
+    {
+      "category": "workforce-contractors",
+      "slug": "electrician",
+      "title": "Electrician",
+      "tagline": "Find a electrician or post the work you need.",
+      "who": "Electrician",
+      "how": "Private quotes",
+      "youGet": "Work request",
+      "priceFrom": null,
+      "image": "workforce-electrician",
+      "packages": [],
+      "deliverables": [
+        "Work request",
+        "Matching opportunities"
+      ],
+      "howNote": "Offers stay private. Compare scope, not just price.",
+      "steps": [
+        "Describe the work",
+        "Browse professionals or post the request",
+        "Review offers",
+        "Choose who does the job"
+      ],
+      "covers": "Describe the electrician work once. Browse verified professionals or let matching bring offers privately.",
+      "included": [
+        "Request distribution to eligible professionals"
+      ],
+      "notIncluded": [
+        "Guaranteed price rank"
+      ],
+      "goodToKnow": "The appointed professional remains responsible for workmanship on site. This service does not replace contractor duties or statutory inspections."
+    },
+    {
+      "category": "workforce-contractors",
+      "slug": "plumber",
+      "title": "Plumber",
+      "tagline": "Find a plumber or post the work you need.",
+      "who": "Plumber",
+      "how": "Private quotes",
+      "youGet": "Work request",
+      "priceFrom": null,
+      "image": "workforce-plumber",
+      "packages": [],
+      "deliverables": [
+        "Work request",
+        "Matching opportunities"
+      ],
+      "howNote": "Offers stay private. Compare scope, not just price.",
+      "steps": [
+        "Describe the work",
+        "Browse professionals or post the request",
+        "Review offers",
+        "Choose who does the job"
+      ],
+      "covers": "Describe the plumber work once. Browse verified professionals or let matching bring offers privately.",
+      "included": [
+        "Request distribution to eligible professionals"
+      ],
+      "notIncluded": [
+        "Guaranteed price rank"
+      ],
+      "goodToKnow": "The appointed professional remains responsible for workmanship on site. This service does not replace contractor duties or statutory inspections."
+    },
+    {
+      "category": "workforce-contractors",
+      "slug": "carpenter",
+      "title": "Carpenter",
+      "tagline": "Find a carpenter or post the work you need.",
+      "who": "Carpenter",
+      "how": "Private quotes",
+      "youGet": "Work request",
+      "priceFrom": null,
+      "image": "workforce-carpenter",
+      "packages": [],
+      "deliverables": [
+        "Work request",
+        "Matching opportunities"
+      ],
+      "howNote": "Offers stay private. Compare scope, not just price.",
+      "steps": [
+        "Describe the work",
+        "Browse professionals or post the request",
+        "Review offers",
+        "Choose who does the job"
+      ],
+      "covers": "Describe the carpenter work once. Browse verified professionals or let matching bring offers privately.",
+      "included": [
+        "Request distribution to eligible professionals"
+      ],
+      "notIncluded": [
+        "Guaranteed price rank"
+      ],
+      "goodToKnow": "The appointed professional remains responsible for workmanship on site. This service does not replace contractor duties or statutory inspections."
+    },
+    {
+      "category": "workforce-contractors",
+      "slug": "painter",
+      "title": "Painter",
+      "tagline": "Find a painter or post the work you need.",
+      "who": "Painter",
+      "how": "Private quotes",
+      "youGet": "Work request",
+      "priceFrom": null,
+      "image": "workforce-painter",
+      "packages": [],
+      "deliverables": [
+        "Work request",
+        "Matching opportunities"
+      ],
+      "howNote": "Offers stay private. Compare scope, not just price.",
+      "steps": [
+        "Describe the work",
+        "Browse professionals or post the request",
+        "Review offers",
+        "Choose who does the job"
+      ],
+      "covers": "Describe the painter work once. Browse verified professionals or let matching bring offers privately.",
+      "included": [
+        "Request distribution to eligible professionals"
+      ],
+      "notIncluded": [
+        "Guaranteed price rank"
+      ],
+      "goodToKnow": "The appointed professional remains responsible for workmanship on site. This service does not replace contractor duties or statutory inspections."
+    },
+    {
+      "category": "workforce-contractors",
+      "slug": "flooring-mason",
+      "title": "Flooring Mason",
+      "tagline": "Find a flooring mason or post the work you need.",
+      "who": "Flooring Mason",
+      "how": "Private quotes",
+      "youGet": "Work request",
+      "priceFrom": null,
+      "image": "workforce-flooring-mason",
+      "packages": [],
+      "deliverables": [
+        "Work request",
+        "Matching opportunities"
+      ],
+      "howNote": "Offers stay private. Compare scope, not just price.",
+      "steps": [
+        "Describe the work",
+        "Browse professionals or post the request",
+        "Review offers",
+        "Choose who does the job"
+      ],
+      "covers": "Describe the flooring mason work once. Browse verified professionals or let matching bring offers privately.",
+      "included": [
+        "Request distribution to eligible professionals"
+      ],
+      "notIncluded": [
+        "Guaranteed price rank"
+      ],
+      "goodToKnow": "The appointed professional remains responsible for workmanship on site. This service does not replace contractor duties or statutory inspections."
+    },
+    {
+      "category": "workforce-contractors",
+      "slug": "upvc-aluminium",
+      "title": "UPVC / Aluminium",
+      "tagline": "Find a upvc / aluminium or post the work you need.",
+      "who": "UPVC / Aluminium",
+      "how": "Private quotes",
+      "youGet": "Work request",
+      "priceFrom": null,
+      "image": "workforce-upvc-aluminium",
+      "packages": [],
+      "deliverables": [
+        "Work request",
+        "Matching opportunities"
+      ],
+      "howNote": "Offers stay private. Compare scope, not just price.",
+      "steps": [
+        "Describe the work",
+        "Browse professionals or post the request",
+        "Review offers",
+        "Choose who does the job"
+      ],
+      "covers": "Describe the upvc / aluminium work once. Browse verified professionals or let matching bring offers privately.",
+      "included": [
+        "Request distribution to eligible professionals"
+      ],
+      "notIncluded": [
+        "Guaranteed price rank"
+      ],
+      "goodToKnow": "The appointed professional remains responsible for workmanship on site. This service does not replace contractor duties or statutory inspections."
+    },
+    {
+      "category": "workforce-contractors",
+      "slug": "railing",
+      "title": "Railing",
+      "tagline": "Find a railing or post the work you need.",
+      "who": "Railing",
+      "how": "Private quotes",
+      "youGet": "Work request",
+      "priceFrom": null,
+      "image": "workforce-railing",
+      "packages": [],
+      "deliverables": [
+        "Work request",
+        "Matching opportunities"
+      ],
+      "howNote": "Offers stay private. Compare scope, not just price.",
+      "steps": [
+        "Describe the work",
+        "Browse professionals or post the request",
+        "Review offers",
+        "Choose who does the job"
+      ],
+      "covers": "Describe the railing work once. Browse verified professionals or let matching bring offers privately.",
+      "included": [
+        "Request distribution to eligible professionals"
+      ],
+      "notIncluded": [
+        "Guaranteed price rank"
+      ],
+      "goodToKnow": "The appointed professional remains responsible for workmanship on site. This service does not replace contractor duties or statutory inspections."
+    },
+    {
+      "category": "workforce-contractors",
+      "slug": "woodwork",
+      "title": "Woodwork",
+      "tagline": "Find a woodwork or post the work you need.",
+      "who": "Woodwork",
+      "how": "Private quotes",
+      "youGet": "Work request",
+      "priceFrom": null,
+      "image": "workforce-woodwork",
+      "packages": [],
+      "deliverables": [
+        "Work request",
+        "Matching opportunities"
+      ],
+      "howNote": "Offers stay private. Compare scope, not just price.",
+      "steps": [
+        "Describe the work",
+        "Browse professionals or post the request",
+        "Review offers",
+        "Choose who does the job"
+      ],
+      "covers": "Describe the woodwork work once. Browse verified professionals or let matching bring offers privately.",
+      "included": [
+        "Request distribution to eligible professionals"
+      ],
+      "notIncluded": [
+        "Guaranteed price rank"
+      ],
+      "goodToKnow": "The appointed professional remains responsible for workmanship on site. This service does not replace contractor duties or statutory inspections."
+    },
+    {
+      "category": "workforce-contractors",
+      "slug": "other-specialist-contractors",
+      "title": "Other Specialist Contractors",
+      "tagline": "Find a other specialist contractors or post the work you need.",
+      "who": "Other Specialist Contractors",
+      "how": "Private quotes",
+      "youGet": "Work request",
+      "priceFrom": null,
+      "image": "workforce-other-specialist-contractors",
+      "packages": [],
+      "deliverables": [
+        "Work request",
+        "Matching opportunities"
+      ],
+      "howNote": "Offers stay private. Compare scope, not just price.",
+      "steps": [
+        "Describe the work",
+        "Browse professionals or post the request",
+        "Review offers",
+        "Choose who does the job"
+      ],
+      "covers": "Describe the other specialist contractors work once. Browse verified professionals or let matching bring offers privately.",
+      "included": [
+        "Request distribution to eligible professionals"
+      ],
+      "notIncluded": [
+        "Guaranteed price rank"
+      ],
+      "goodToKnow": "The appointed professional remains responsible for workmanship on site. This service does not replace contractor duties or statutory inspections."
+    },
+    {
+      "category": "home-care",
+      "slug": "pest-control",
+      "title": "Pest Control",
+      "tagline": "Treat the home for pests with a scheduled visit.",
+      "who": "Home Service Professional",
+      "how": "Home care",
+      "youGet": "Booking confirmation",
+      "priceFrom": "₹2,499",
+      "image": "lp-pro-care",
+      "packages": [],
+      "deliverables": [
+        "Booking confirmation"
+      ],
+      "howNote": "A scheduled visit for a home you live in.",
+      "steps": [
+        "Share property type and PIN",
+        "Pick a preferred date",
+        "Book the visit",
+        "The crew confirms access"
+      ],
+      "covers": "Treat the home for pests with a scheduled visit. Book a visit or speak to the team first.",
+      "included": [
+        "Visit as scoped"
+      ],
+      "notIncluded": [
+        "Hidden damage repair"
+      ],
+      "goodToKnow": "The appointed professional remains responsible for workmanship on site. This service does not replace contractor duties or statutory inspections."
+    },
+    {
+      "category": "home-care",
+      "slug": "sewage-cleaning",
+      "title": "Sewage Cleaning",
+      "tagline": "Clear sewage lines with a trained crew.",
+      "who": "Home Service Professional",
+      "how": "Home care",
+      "youGet": "Booking confirmation",
+      "priceFrom": "₹2,999",
+      "image": "lp-pro-care",
+      "packages": [],
+      "deliverables": [
+        "Booking confirmation"
+      ],
+      "howNote": "A scheduled visit for a home you live in.",
+      "steps": [
+        "Share property type and PIN",
+        "Pick a preferred date",
+        "Book the visit",
+        "The crew confirms access"
+      ],
+      "covers": "Clear sewage lines with a trained crew. Book a visit or speak to the team first.",
+      "included": [
+        "Visit as scoped"
+      ],
+      "notIncluded": [
+        "Hidden damage repair"
+      ],
+      "goodToKnow": "The appointed professional remains responsible for workmanship on site. This service does not replace contractor duties or statutory inspections."
+    },
+    {
+      "category": "home-care",
+      "slug": "drain-cleaning",
+      "title": "Drain Cleaning",
+      "tagline": "Unblock drains before they damage finishes.",
+      "who": "Home Service Professional",
+      "how": "Home care",
+      "youGet": "Booking confirmation",
+      "priceFrom": "₹1,499",
+      "image": "lp-pro-care",
+      "packages": [],
+      "deliverables": [
+        "Booking confirmation"
+      ],
+      "howNote": "A scheduled visit for a home you live in.",
+      "steps": [
+        "Share property type and PIN",
+        "Pick a preferred date",
+        "Book the visit",
+        "The crew confirms access"
+      ],
+      "covers": "Unblock drains before they damage finishes. Book a visit or speak to the team first.",
+      "included": [
+        "Visit as scoped"
+      ],
+      "notIncluded": [
+        "Hidden damage repair"
+      ],
+      "goodToKnow": "The appointed professional remains responsible for workmanship on site. This service does not replace contractor duties or statutory inspections."
+    },
+    {
+      "category": "home-care",
+      "slug": "water-tank-cleaning",
+      "title": "Water Tank Cleaning",
+      "tagline": "Clean overhead or underground tanks.",
+      "who": "Home Service Professional",
+      "how": "Home care",
+      "youGet": "Booking confirmation",
+      "priceFrom": "₹1,999",
+      "image": "care-tank-cleaning",
+      "packages": [],
+      "deliverables": [
+        "Booking confirmation"
+      ],
+      "howNote": "A scheduled visit for a home you live in.",
+      "steps": [
+        "Share property type and PIN",
+        "Pick a preferred date",
+        "Book the visit",
+        "The crew confirms access"
+      ],
+      "covers": "Clean overhead or underground tanks. Book a visit or speak to the team first.",
+      "included": [
+        "Visit as scoped"
+      ],
+      "notIncluded": [
+        "Hidden damage repair"
+      ],
+      "goodToKnow": "The appointed professional remains responsible for workmanship on site. This service does not replace contractor duties or statutory inspections."
+    },
+    {
+      "category": "home-care",
+      "slug": "post-construction-maintenance",
+      "title": "Post-Construction Maintenance",
+      "tagline": "A check-in after you move in.",
+      "who": "Home Service Professional",
+      "how": "Home care",
+      "youGet": "Booking confirmation",
+      "priceFrom": "₹3,999",
+      "image": "lp-pro-care",
+      "packages": [],
+      "deliverables": [
+        "Booking confirmation"
+      ],
+      "howNote": "A scheduled visit for a home you live in.",
+      "steps": [
+        "Share property type and PIN",
+        "Pick a preferred date",
+        "Book the visit",
+        "The crew confirms access"
+      ],
+      "covers": "A check-in after you move in. Book a visit or speak to the team first.",
+      "included": [
+        "Visit as scoped"
+      ],
+      "notIncluded": [
+        "Hidden damage repair"
+      ],
+      "goodToKnow": "The appointed professional remains responsible for workmanship on site. This service does not replace contractor duties or statutory inspections."
     }
   ]
 }

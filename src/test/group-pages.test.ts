@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { serviceCategories, servicesInCategory } from '@/lib/catalogue';
+import { serviceCategories, groupServicesInCategory } from '@/lib/catalogue';
 import { getGroupPage, groupPages, groupPhoto, inspectionPhotos, inspectionStages } from '@/lib/group-pages';
 
 describe('service group pages', () => {
@@ -11,12 +11,12 @@ describe('service group pages', () => {
     for (const page of groupPages) {
       expect(page.mosaic).toHaveLength(4);
       for (const m of page.mosaic) expect(groupPhoto(m.image), `${page.slug} ${m.image}`).not.toBe('');
-      const slugs = servicesInCategory(page.slug).map((s) => s.slug);
+      const slugs = groupServicesInCategory(page.slug).map((s) => s.slug);
       for (const [slug, image] of Object.entries(page.serviceImages)) {
         expect(slugs, `${page.slug} lists ${slug}`).toContain(slug);
         expect(groupPhoto(image)).not.toBe('');
       }
-      for (const s of servicesInCategory(page.slug)) {
+      for (const s of groupServicesInCategory(page.slug)) {
         expect(groupPhoto(page.serviceImages[s.slug] ?? s.image), `${page.slug} ${s.slug}`).not.toBe('');
       }
     }
@@ -43,5 +43,11 @@ describe('service group pages', () => {
   it('keeps Stitch sample panels only where the design has one', () => {
     expect(getGroupPage('approvals-documentation')?.sample?.fileId).toBe('MIQ-APR-104');
     expect(getGroupPage('workforce-contractors')?.sample).toBeUndefined();
+  });
+});
+
+describe('informational service cards', () => {
+  it('retains all thirty service cards across the five non-design groups', () => {
+    expect(serviceCategories.filter((c) => c.slug !== 'plan-design').map((c) => groupServicesInCategory(c.slug).length)).toEqual([4, 3, 8, 10, 5]);
   });
 });

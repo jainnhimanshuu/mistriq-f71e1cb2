@@ -116,7 +116,12 @@ export type ServiceCategory = {
 const catalogue: { categories: ServiceCategory[]; services: Service[] } = data;
 
 export const serviceCategories = catalogue.categories;
-export const services = catalogue.services;
+export const services = catalogue.services.filter((service) => service.category === 'plan-design');
+
+/** Informational cards remain on group pages even without individual detail pages. */
+export function groupServicesInCategory(category: string): Service[] {
+  return catalogue.services.filter((service) => service.category === category);
+}
 
 export function catalogueImage(key: string): string | undefined {
   return catalogueImages[key];

@@ -2,7 +2,7 @@ import { createFileRoute, Link, notFound, type ErrorComponentProps } from '@tans
 import { useState } from 'react';
 import { ArrowRight, Check, CircleCheck, Clock, TriangleAlert, CircleX } from 'lucide-react';
 import { AssuranceStrip, CrumbSep, Crumbs, PageMissing } from '@/components/catalogue-ui';
-import { getCategory, serviceAssurances, servicesInCategory, type Service , priceBand } from '@/lib/catalogue';
+import { getCategory, getService, groupServicesInCategory, serviceAssurances, type Service , priceBand } from '@/lib/catalogue';
 import {
   getGroupPage,
   groupPhoto,
@@ -18,7 +18,7 @@ export const Route = createFileRoute('/services/$category/')({
     const category = getCategory(params.category);
     const page = getGroupPage(params.category);
     if (!category || !page) throw notFound();
-    return { category, page, services: servicesInCategory(category.slug) };
+    return { category, page, services: groupServicesInCategory(category.slug) };
   },
   head: ({ loaderData }) =>
     loaderData
@@ -54,14 +54,8 @@ function serviceChecks(service: Service): string[] {
 function ServiceCard({ service, index, page }: { service: Service; index: number; page: GroupPage }) {
   const image = groupPhoto(page.serviceImages[service.slug] ?? service.image);
   const number = String(index + 1).padStart(2, '0');
-  return (
-    <li>
-      <Link
-        className="gp-card"
-        id={`service-${service.slug}`}
-        to="/services/$category/$service"
-        params={{ category: service.category, service: service.slug }}
-      >
+  const hasDetail = Boolean(getService(service.category, service.slug));
+  const content = <>
         <img src={image} alt="" loading="lazy" width={1200} height={896} />
         <div className="gp-card-body">
           <span className="gp-pill">
@@ -80,13 +74,16 @@ function ServiceCard({ service, index, page }: { service: Service; index: number
           <div className="gp-card-foot">
             <strong>{priceBand(service.priceFrom) ?? 'Quote after site visit'}</strong>
             <span>
-              {service.priceFrom ? 'Fixed scope' : 'Hire for the job'} <ArrowRight size={14} aria-hidden="true" />
+              {service.priceFrom ? 'Fixed scope' : 'Hire for the job'} {hasDetail && <ArrowRight size={14} aria-hidden="true" />}
             </span>
           </div>
         </div>
-      </Link>
-    </li>
-  );
+  </>;
+  return <li>{hasDetail ? (
+    <Link className="gp-card" id={`service-${service.slug}`} to="/services/$category/$service" params={{ category: service.category, service: service.slug }}>{content}</Link>
+  ) : (
+    <div className="gp-card" id={`service-${service.slug}`}>{content}</div>
+  )}</li>;
 }
 
 function InspectionChecks() {
