@@ -16,21 +16,11 @@
     {
      "label": "Vastu consultants",
      "service": "vastu"
-    },
-    {
-     "label": "Surveyors",
-     "service": "site-survey"
-    },
-    {
-     "label": "Soil testing professionals",
-     "service": "soil-testing"
     }
    ],
    "order": [
     "vastu",
-    "architecture-structural-engineering",
-    "site-survey",
-    "soil-testing"
+    "architecture-structural-engineering"
    ]
   },
   {
@@ -378,110 +368,6 @@
    "notIncluded": [
     "Municipal sanction",
     "Working drawings unless selected"
-   ],
-   "goodToKnow": "Engineering and safety come first. This guidance works alongside architectural, structural and local building requirements. It does not replace a licensed professional sign-off."
-  },
-  {
-   "category": "plan-design",
-   "slug": "site-survey",
-   "title": "Site Survey",
-   "tagline": "Accurate measurements of your plot before design or approvals.",
-   "who": "Surveyor",
-   "how": "Site visit",
-   "youGet": "Survey report",
-   "priceFrom": "₹3,499",
-   "image": "mistriq-resources-site",
-   "packages": [
-    {
-     "name": "Basic site measurement",
-     "bestFor": "Best for Small plots",
-     "price": "₹3,499",
-     "included": [
-      "Boundary and dimensions"
-     ],
-     "excluded": [
-      "Contour levels"
-     ]
-    },
-    {
-     "name": "Detailed survey",
-     "bestFor": "Best for Independent homes",
-     "price": "₹5,999",
-     "included": [
-      "Boundaries",
-      "Access notes"
-     ],
-     "excluded": [
-      "Legal survey"
-     ]
-    },
-    {
-     "name": "Survey with levels",
-     "bestFor": "Best for Sloped or large plots",
-     "price": "₹8,999",
-     "included": [
-      "Levels",
-      "Detailed sketch"
-     ],
-     "excluded": [
-      "Construction setting-out"
-     ]
-    }
-   ],
-   "deliverables": [
-    "Survey report",
-    "Measured sketch",
-    "Level notes where selected"
-   ],
-   "howNote": "A scheduled visit, then a written record.",
-   "steps": [
-    "Mark what should be measured or tested",
-    "Confirm the location",
-    "Choose the visit type",
-    "Receive the report in your project"
-   ],
-   "covers": "A survey records boundaries, levels and access so later drawings are not guesswork.",
-   "included": [
-    "On-site measurement",
-    "Recorded dimensions",
-    "Written report"
-   ],
-   "notIncluded": [
-    "Legal title verification",
-    "Setting-out for construction"
-   ],
-   "goodToKnow": "Engineering and safety come first. This guidance works alongside architectural, structural and local building requirements. It does not replace a licensed professional sign-off."
-  },
-  {
-   "category": "plan-design",
-   "slug": "soil-testing",
-   "title": "Soil Testing",
-   "tagline": "Understand the ground before the foundation is designed.",
-   "who": "Soil testing engineer",
-   "how": "Site visit",
-   "youGet": "Soil investigation report",
-   "priceFrom": "₹6,499",
-   "image": "mistriq-resources-site",
-   "packages": [],
-   "deliverables": [
-    "Soil investigation report",
-    "Safe bearing notes for the engineer"
-   ],
-   "howNote": "A scheduled visit, then a written record.",
-   "steps": [
-    "Mark what should be measured or tested",
-    "Confirm the location",
-    "Choose the visit type",
-    "Receive the report in your project"
-   ],
-   "covers": "Soil testing tells structural engineers what the ground can safely carry.",
-   "included": [
-    "Site investigation",
-    "Laboratory interpretation",
-    "Written report"
-   ],
-   "notIncluded": [
-    "Foundation design"
    ],
    "goodToKnow": "Engineering and safety come first. This guidance works alongside architectural, structural and local building requirements. It does not replace a licensed professional sign-off."
   },

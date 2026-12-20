@@ -23,7 +23,6 @@ function PlanHome() {
       <section className="pmh-card" aria-labelledby="pmh-title">
         <div className="pmh-top">
           <div className="pmh-copy">
-            <div className="eyebrow">PLAN MY HOME</div>
             <h1 id="pmh-title">Let’s understand your home</h1>
             <p>Tell us what you’re planning and what you already have, and we’ll organize the information for you.</p>
             <div className="pmh-note">

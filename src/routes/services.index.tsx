@@ -25,7 +25,7 @@ export const Route = createFileRoute("/services/")({
   head: () =>
     pageHead(
       "Home-building services and prices — MistriQ",
-      "Book the expert your house needs next: surveys, soil tests, approvals, inspections, trades and home care, with prices shown before you pay.",
+      "Book the expert your house needs next: drawings, approvals, inspections, trades and home care, with prices shown before you pay.",
     ),
   component: ServicesPage,
 });
@@ -111,7 +111,7 @@ function ServicesPage() {
                 type="search"
                 value={text}
                 onChange={(e) => updateQuery(e.target.value)}
-                placeholder="Soil test, Vastu, plumber, approvals"
+                placeholder="Drawings, Vastu, plumber, approvals"
                 maxLength={80}
               />
             </span>

@@ -480,7 +480,6 @@ export function SiteFooter() {
             <br />
             Everything your home needs, in one place.
           </p>
-          <span className="eyebrow">MADE FOR INDIAN HOMES</span>
         </div>
         <div>
           <h4>MistriQ</h4>

@@ -1,6 +1,6 @@
 import { Link } from '@tanstack/react-router';
-import { useState, type CSSProperties } from 'react';
-import { ArrowLeft, ArrowRight, ArrowUpRight } from 'lucide-react';
+import { useEffect, useState, type CSSProperties } from 'react';
+import { ArrowLeft, ArrowRight, ArrowUpRight, Pause, Play } from 'lucide-react';
 import { getService } from '@/lib/catalogue';
 import plot from '@/assets/catalogue/lp-journey-plot.asset.json';
 import plan from '@/assets/catalogue/lp-journey-plan.asset.json';
@@ -15,7 +15,7 @@ type Stage = { name: string; detail: string; services: [category: string, slug: 
 
 export const buildStages: Stage[] = [
   { name: 'Imagine', detail: 'Turn your ideas into a clear brief. Tell Mistri what you have in mind.', services: [['plan-design', 'vastu']] },
-  { name: 'Plan', detail: 'Get your site surveyed, soil tested and home designed before construction.', services: [['plan-design', 'site-survey'], ['plan-design', 'soil-testing'], ['plan-design', 'architecture-structural-engineering']] },
+  { name: 'Plan', detail: 'Get architectural drawings and structural guidance for your new home or renovation.', services: [['plan-design', 'architecture-structural-engineering']] },
   { name: 'Prepare', detail: 'Get approvals and documentation in place before work begins.', services: [['approvals-documentation', 'building-approvals'], ['approvals-documentation', 'plan-documentation'], ['approvals-documentation', 'bank-documentation']] },
   { name: 'Execute', detail: 'Prepare your site and find the right workforce for the work ahead.', services: [['site-groundwork', 'site-preparation'], ['site-groundwork', 'jcb-excavation'], ['workforce-contractors', 'mason']] },
   { name: 'Structure', detail: 'Book independent structural checks at the important milestones.', services: [['build-supervise', 'structural-supervision'], ['build-supervise', 'waterproofing']] },
@@ -38,6 +38,23 @@ const stagePhotos = [
 
 export function BuildJourney() {
   const [stage, setStage] = useState(0);
+  const [playing, setPlaying] = useState(false);
+  useEffect(() => {
+    const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    setPlaying(!motion.matches);
+    const update = () => setPlaying(!motion.matches);
+    motion.addEventListener('change', update);
+    return () => motion.removeEventListener('change', update);
+  }, []);
+  useEffect(() => {
+    if (!playing) return;
+    const timer = window.setInterval(() => setStage((current) => (current + 1) % buildStages.length), 6000);
+    return () => window.clearInterval(timer);
+  }, [playing]);
+  function chooseStage(next: number) {
+    setPlaying(false);
+    setStage(next);
+  }
   const last = buildStages.length - 1;
   const current = buildStages[stage] ?? buildStages[0]!;
   const photo = stagePhotos[stage] ?? stagePhotos[0]!;
@@ -50,7 +67,6 @@ export function BuildJourney() {
     <section className="wrap bj" aria-labelledby="bj-title">
       <div className="bj-head">
         <div>
-          <div className="eyebrow">YOUR HOME, STEP BY STEP.</div>
           <h2 id="bj-title">With you, from plan to handover.</h2>
         </div>
         <p>From the first plan to the final key. Building new, or renovating a home you have, start at the stage you are in.</p>
@@ -58,7 +74,7 @@ export function BuildJourney() {
       <ol className="bj-steps" style={progress}>
         {buildStages.map((s, i) => (
           <li key={s.name}>
-            <button type="button" className={i === stage ? 'now' : i < stage ? 'done' : ''} aria-pressed={i === stage} aria-label={`Stage ${i + 1}: ${s.name}`} onClick={() => setStage(i)}>
+            <button type="button" className={i === stage ? 'now' : i < stage ? 'done' : ''} aria-pressed={i === stage} aria-label={`Stage ${i + 1}: ${s.name}`} onClick={() => chooseStage(i)}>
               <span className="bj-dot">{i + 1}</span>
               <span className="bj-label">{s.name}</span>
             </button>
@@ -75,11 +91,10 @@ export function BuildJourney() {
           </div>
         </div>
         <div className="bj-detail">
-          <div className="bj-copy" key={stage} role="status">
+          <div className="bj-copy" key={stage} aria-live={playing ? 'off' : 'polite'}>
             <div className="bj-num">{two(stage + 1)}</div>
             <h3>{current.name}</h3>
             <p>{current.detail}</p>
-            <div className="bj-list-title">HELP FOR THIS STAGE</div>
             <ul className="bj-list">
               {rows.map((s) => (
                 <li key={s.slug}>
@@ -95,8 +110,9 @@ export function BuildJourney() {
           <div className="bj-foot">
             {stage === 0 ? <Link className="button dark small" to="/mistri">Tell Mistri your idea <ArrowRight size={14} /></Link> : <Link className="button dark small" to="/plan-my-home">Plan my home <ArrowRight size={14} /></Link>}
             <div className="bj-nav">
-              <button type="button" className="icon-button" aria-label="Previous stage" disabled={stage === 0} onClick={() => setStage(stage - 1)}><ArrowLeft size={16} /></button>
-              <button type="button" className="icon-button" aria-label="Next stage" disabled={stage === last} onClick={() => setStage(stage + 1)}><ArrowRight size={16} /></button>
+              <button type="button" className="bj-play" onClick={() => setPlaying((current) => !current)}>{playing ? <Pause size={14} /> : <Play size={14} />}{playing ? 'Pause stages' : 'Play stages'}</button>
+              <button type="button" className="icon-button" aria-label="Previous stage" disabled={stage === 0} onClick={() => chooseStage(stage - 1)}><ArrowLeft size={16} /></button>
+              <button type="button" className="icon-button" aria-label="Next stage" disabled={stage === last} onClick={() => chooseStage(stage + 1)}><ArrowRight size={16} /></button>
             </div>
           </div>
         </div>

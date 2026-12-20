@@ -15,18 +15,28 @@ import {
 import { routeTree } from '@/routeTree.gen';
 
 describe('service catalogue', () => {
-  it('lists the 34 services in six groups, each service in exactly one build stage', () => {
-    expect(services).toHaveLength(34);
+  it('lists the 32 services in six groups, each service in exactly one build stage', () => {
+    expect(services).toHaveLength(32);
     expect(serviceCategories).toHaveLength(6);
     const staged = journeyStages.flatMap((s) => [...s.fixed, ...s.hire]);
-    expect(new Set(staged).size).toBe(34);
+    expect(new Set(staged).size).toBe(32);
     expect(staged.every((slug) => serviceBySlug(slug))).toBe(true);
+  });
+
+  it('removes Site Survey and Soil Testing from all catalogue paths', () => {
+    for (const slug of ['site-survey', 'soil-testing']) {
+      expect(serviceBySlug(slug)).toBeUndefined();
+      expect(getService('plan-design', slug)).toBeUndefined();
+      expect(serviceCategories.flatMap((c) => [...c.order, ...c.professionals.map((p) => p.service)])).not.toContain(slug);
+    }
+    expect(servicesInCategory('plan-design')).toHaveLength(2);
+    expect(filterServices({ query: 'Site Survey' })).toEqual([]);
+    expect(filterServices({ query: 'Soil Testing' })).toEqual([]);
   });
 
   it('keeps the published prices', () => {
     expect(getService('plan-design', 'vastu')?.priceFrom).toBe('₹1,499');
     expect(getService('plan-design', 'vastu')?.packages.map((p) => p.price)).toEqual(['₹1,499', '₹2,999', '₹4,999']);
-    expect(getService('plan-design', 'soil-testing')?.priceFrom).toBe('₹6,499');
     expect(getService('workforce-contractors', 'mason')?.priceFrom).toBeNull();
   });
 
@@ -35,7 +45,7 @@ describe('service catalogue', () => {
       servicesInCategory('plan-design').map((s) => s.slug).sort(),
     );
     expect(filterServices({ category: 'site-groundwork' })).toHaveLength(3);
-    expect(filterServices({ query: 'soil' }).map((s) => s.slug)).toEqual(['soil-testing']);
+    expect(filterServices({ query: 'architecture' }).map((s) => s.slug)).toEqual(['architecture-structural-engineering']);
     expect(filterServices({ category: 'home-care', query: 'vastu' })).toHaveLength(0);
   });
 

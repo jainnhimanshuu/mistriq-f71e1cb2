@@ -11,7 +11,6 @@ function StartPage() {
   return (
     <main className="wrap inner-page start-page">
       <header>
-        <div className="eyebrow">BEFORE WE ANSWER</div>
         <h1>A little about the home</h1>
         <p>MistriQ answers inside a home plan. Three questions are enough to start. The full plan is better when you already have papers.</p>
       </header>

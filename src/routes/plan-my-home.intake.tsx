@@ -33,11 +33,11 @@ const steps = ['Intent', 'Location', 'Home', 'Floors', 'Building', 'Finish'];
 const floorChoices = ['Ground only', 'G+1', 'G+2', 'G+3', 'Not sure'];
 const floorUseChoices = ['Residential', 'Rental unit', 'Shop or office', 'Parking'];
 const workChoices = ['Kitchen', 'Bathroom', 'Flooring', 'Painting', 'Electrical', 'Plumbing', 'Waterproofing', 'Woodwork', 'Whole home'];
-const paperChoices = ['Plot survey', 'Site plan', 'Soil report', 'Floor plans', 'BOQ'];
+const paperChoices = ['Site plan', 'Floor plans', 'BOQ'];
 const notes = [
   'Every great home begins with a conversation. The next question comes from your answers, not from a script.',
   'The city sets local practice and rates. A PIN code helps check which professionals cover your area.',
-  'A rough size is enough for now. A site survey gives the measured figure later.',
+  'A rough size is enough for now. Confirm exact dimensions before finalizing your drawings.',
   'Floors decide the structure and, in most towns, which approvals apply.',
   'How each floor is used changes the layout, parking and plumbing.',
   'Check your answers, then ask Mistri for the first three steps.',

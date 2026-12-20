@@ -179,7 +179,7 @@ export function PlywoodCalculator() {
       </section>
 
       <section className="tw-panel tw-out" aria-labelledby="pc-result" aria-live="polite" aria-busy={isPending}>
-        <div className="eyebrow" id="pc-result">
+        <div className="small-label" id="pc-result">
           YOU NEED {isPending ? <LoaderCircle className="spin" size={12} aria-label="Updating" /> : null}
         </div>
         {result ? (

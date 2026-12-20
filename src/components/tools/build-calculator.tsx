@@ -148,7 +148,7 @@ export function BuildCalculator() {
       </section>
 
       <section className="tw-panel tw-out" aria-labelledby="bc-result" aria-live="polite" aria-busy={isPending}>
-        <div className="eyebrow" id="bc-result">
+        <div className="small-label" id="bc-result">
           WORKING BUDGET {isPending ? <LoaderCircle className="spin" size={12} aria-label="Updating" /> : null}
         </div>
         {result ? (

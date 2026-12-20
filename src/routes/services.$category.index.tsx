@@ -98,7 +98,6 @@ function InspectionChecks() {
     <section className="gp-band" id="checks" aria-labelledby="checks-title">
       <div className="wrap gp-wrap">
         <div className="gp-center">
-          <div className="eyebrow">QUALITY ASSURANCE · {total} CHECKS</div>
           <h2 id="checks-title">Explore inspection checks</h2>
           <p>From excavation to handover, each result is recorded with a timestamp, site engineer, and photo evidence.</p>
         </div>
@@ -132,7 +131,7 @@ function InspectionChecks() {
             <div className="gp-check-cols">
               {stage.columns.map((col) => (
                 <div key={col.title}>
-                  <div className="eyebrow">{col.title}</div>
+                  <div className="small-label">{col.title}</div>
                   <ul>
                     {col.items.map((item) => (
                       <li key={item}>
@@ -201,7 +200,6 @@ function GroupPageView() {
 
         <header className="gp-hero">
           <div className="gp-hero-copy">
-            <div className="eyebrow">{page.eyebrow}</div>
             <h1>{page.headline}</h1>
             <p>{page.intro}</p>
             <div className="inline-actions">
@@ -257,7 +255,6 @@ function GroupPageView() {
       {category.slug === 'build-supervise' ? <InspectionChecks /> : null}
 
       <section className="wrap gp-wrap gp-section" id="services" aria-labelledby="services-title">
-        <div className="eyebrow">{page.sectionEyebrow}</div>
         <h2 id="services-title">{page.sectionTitle}</h2>
         <p className="gp-lede">{page.sectionIntro}</p>
         <ul className="gp-cards">
@@ -271,14 +268,13 @@ function GroupPageView() {
         <section className="gp-band" id="sample" aria-labelledby="sample-title">
           <div className="wrap gp-wrap gp-split">
             <div>
-              <div className="eyebrow">SAMPLE OUTPUT</div>
               <h2 id="sample-title">{page.sample.title}</h2>
               <p>{page.sample.text}</p>
             </div>
             <div className="gp-sample">
               <div className="gp-sample-head">
                 <div>
-                  <div className="eyebrow">ILLUSTRATIVE EXAMPLE</div>
+                  <div className="small-label">ILLUSTRATIVE EXAMPLE</div>
                   <h3>{page.sample.cardTitle}</h3>
                   <p>
                     {page.sample.cardNote} · File ID: {page.sample.fileId}
@@ -316,7 +312,6 @@ function GroupPageView() {
         <section className="gp-band" id="sample" aria-labelledby="steps-title">
           <div className="wrap gp-wrap gp-split">
             <div>
-              <div className="eyebrow">HOW IT WORKS</div>
               <h2 id="steps-title">{page.steps.title}</h2>
               <p>{page.steps.text}</p>
             </div>
@@ -341,7 +336,6 @@ function GroupPageView() {
       <div className="wrap gp-wrap">
         <section className="gp-cta" id="cta" aria-labelledby="cta-title">
           <div>
-            <div className="eyebrow">{page.cta.eyebrow}</div>
             <h2 id="cta-title">{page.cta.title}</h2>
             <p>{page.cta.text}</p>
           </div>

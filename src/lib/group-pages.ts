@@ -94,15 +94,15 @@ export const groupPages: GroupPage[] = [
   {
     slug: 'plan-design',
     eyebrow: 'PLAN & DESIGN',
-    headline: 'Shape your home with the right plans and site information.',
+    headline: 'Shape your home with the right plans and design guidance.',
     intro:
-      'Get the information and professional support needed before construction begins — Vastu guidance, drawings, a measured plot and a soil report.',
+      'Plan your new home or renovation with Vastu guidance, architectural drawings and structural engineering.',
     primaryLabel: 'Explore Plan & Design services',
     secondary: { label: 'Try the floor plan generator', tool: 'floor-plan-generator' },
     mosaic: [
       { label: '01 · Vastu', image: 'plan-vastu' },
       { label: '02 · Drawings', image: 'plan-blueprint' },
-      { label: '03 · Site survey', image: 'approvals-survey' },
+      { label: '03 · Interiors', image: 'plan-living' },
       { label: '04 · Your home', image: 'plan-courtyard' },
     ],
     mosaicNote: 'Illustrative planning and design stages',
@@ -112,7 +112,6 @@ export const groupPages: GroupPage[] = [
     serviceImages: {
       vastu: 'plan-vastu',
       'architecture-structural-engineering': 'plan-blueprint',
-      'site-survey': 'approvals-survey',
     },
     steps: {
       title: 'Turn preferences into a brief',
@@ -137,11 +136,11 @@ export const groupPages: GroupPage[] = [
     eyebrow: 'APPROVALS & DOCUMENTATION',
     headline: 'Understand the paperwork your home build needs.',
     intro:
-      'Browse step-by-step across your construction stages — from plot survey and municipal sanction to bank loan files and NOCs — or connect directly with a verified specialist.',
+      'Browse step-by-step across your construction stages — from plan documentation and municipal sanction to bank loan files and NOCs — or connect directly with a verified specialist.',
     primaryLabel: 'Explore approval services',
     secondary: { label: 'View sample readiness check', anchor: 'sample' },
     mosaic: [
-      { label: '01 · Plot & Survey', image: 'approvals-survey' },
+      { label: '01 · Plan Documentation', image: 'approvals-survey' },
       { label: '02 · Municipal Sanction', image: 'approvals-sanction' },
       { label: '03 · Bank Loan Docs', image: 'approvals-bank' },
       { label: '04 · Statutory NOCs', image: 'approvals-noc' },
@@ -168,7 +167,7 @@ export const groupPages: GroupPage[] = [
       ],
       rows: [
         {
-          title: 'Plot Boundary & Survey Match',
+          title: 'Plot Details & Site Map Match',
           note: 'Measured dimensions align with the uploaded site map and recorded road access width.',
           status: 'Verified',
           tone: 'ok',

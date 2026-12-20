@@ -42,7 +42,6 @@ function MaterialsPage() {
     <main className="wrap inner-page shop-page">
       <header className="shop-hero">
         <div>
-          <div className="eyebrow">MATERIALS</div>
           <h1>Rates before the truck leaves.</h1>
           <p>For a new build or a single room you are redoing. Browse by material or by space — GST is included on the shelf price.</p>
         </div>

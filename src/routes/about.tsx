@@ -23,7 +23,6 @@ const questions = [
 function AboutPage() {
   return (
     <main className="wrap inner-page about-page">
-      <div className="eyebrow">ABOUT US</div>
       <h1>Building a Home Shouldn't Mean Figuring Everything Out Yourself.</h1>
       <div className="about-body">
         <p>

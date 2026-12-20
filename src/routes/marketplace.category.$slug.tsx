@@ -65,7 +65,6 @@ function MaterialCategoryPage() {
 
       <header className={`group-hero ${photo ? 'has-photo' : ''}`}>
         <div>
-          <div className="eyebrow">{group.name.toUpperCase()}</div>
           <h1>{category.name}</h1>
           <p>
             Compare brands and add what your site needs. Shelf rates include GST where printed, and delivery access and

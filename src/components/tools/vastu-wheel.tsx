@@ -45,7 +45,7 @@ export function VastuWheel() {
       <section className="tw-panel tw-out" aria-live="polite">
         {current ? (
           <>
-            <div className="eyebrow">{(directionNames[current.direction] ?? current.direction).toUpperCase()}</div>
+            <div className="small-label">{(directionNames[current.direction] ?? current.direction).toUpperCase()}</div>
             <p className="vw-guidance">{current.guidance}</p>
             <ul className="vw-shades">
               {current.shades.map((s) => (

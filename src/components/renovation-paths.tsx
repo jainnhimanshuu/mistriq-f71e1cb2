@@ -32,7 +32,6 @@ export function RenovationPaths() {
     <section className="wrap section reno" aria-labelledby="reno-title">
       <div className="reno-head">
         <div>
-          <div className="eyebrow">ALREADY HAVE A HOME?</div>
           <h2 id="reno-title">Renovating, extending or repairing? Start here.</h2>
           <p>You don’t need a bare plot to use MistriQ. Book a single check, a trade or a clean-up for the home you live in.</p>
         </div>

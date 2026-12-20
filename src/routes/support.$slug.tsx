@@ -35,7 +35,6 @@ function SupportPage() {
   return (
     <main className="wrap inner-page doc-page">
       <header className="doc-hero">
-        <div className="eyebrow">SUPPORT</div>
         <h1>{doc.title}</h1>
         {doc.intro.map((p) => (
           <p key={p}>{p}</p>

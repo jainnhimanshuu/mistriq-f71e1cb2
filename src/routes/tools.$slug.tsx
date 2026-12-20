@@ -49,7 +49,6 @@ function ToolPage() {
         <span aria-current="page">{tool.name}</span>
       </Crumbs>
       <header className="tw-hero">
-        <div className="eyebrow">{page?.eyebrow ?? group.name.toUpperCase()}</div>
         <h1>{page?.headline ?? tool.name}</h1>
         <p>{page?.intro ?? tool.description}</p>
       </header>

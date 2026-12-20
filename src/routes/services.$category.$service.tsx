@@ -63,7 +63,6 @@ function ServicePage() {
 
       <header className="sd-hero">
         <div>
-          <div className="eyebrow">{category.name.toUpperCase()}</div>
           <h1>{service.title}</h1>
           <p className="sd-tagline">{service.tagline}</p>
           <dl className="sd-facts">

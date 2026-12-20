@@ -109,10 +109,10 @@ export const journeyStages = [
   {
     id: 'planning',
     name: 'Planning',
-    intro: 'Measure the plot and test the soil before anyone draws the house.',
+    intro: 'Shape your new home or renovation with thoughtful drawings and design guidance.',
     image: 'lp-journey-plan',
-    startHere: 'site-survey',
-    fixed: ['site-survey', 'soil-testing', 'architecture-structural-engineering', 'vastu'],
+    startHere: 'architecture-structural-engineering',
+    fixed: ['architecture-structural-engineering', 'vastu'],
     hire: [] as string[],
   },
   {

@@ -44,7 +44,7 @@ function QuickPlan() {
             </li>
           ))}
         </ol>
-        <div className="eyebrow">QUESTION {step + 1} OF 3</div>
+        <div className="small-label">QUESTION {step + 1} OF 3</div>
         <h1>{questions[step]}</h1>
         {step === 0 ? (
           <>

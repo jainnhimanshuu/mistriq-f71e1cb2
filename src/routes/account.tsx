@@ -45,7 +45,6 @@ function AccountPage() {
   const user = data.user;
   return (
     <main className="wrap inner-page account-page">
-      <div className="eyebrow">YOUR ACCOUNT</div>
       <h1>{user?.name ? `Hello, ${user.name.split(' ')[0]}.` : 'Hello.'}</h1>
       <p>{user?.email ? `Signed in as ${user.email}.` : 'You are signed in.'}</p>
       <ul className="card-links card-links-tall">

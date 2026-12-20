@@ -889,3 +889,8 @@ main.inner-page:not(.wrap){padding-top:0}
 .quick-foot>div{width:100%}
 .quick-foot>div .button{flex:1}
 }
+
+/* Functional labels remain; decorative section overlines have been removed. */
+.small-label{font-size:12px;font-weight:600;color:var(--muted-foreground);margin-bottom:12px}
+.bj-nav{align-items:center}.bj-play{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:38px;padding:6px 10px;border:1px solid var(--border);border-radius:20px;background:var(--card);font-size:11px;white-space:nowrap}.bj-play:hover{border-color:var(--brand);color:var(--brand)}
+@media(max-width:600px){.bj-foot{flex-wrap:wrap}.bj-nav{margin-left:auto}}

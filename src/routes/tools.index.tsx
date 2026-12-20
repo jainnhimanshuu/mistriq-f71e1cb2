@@ -17,7 +17,6 @@ function ToolsPage() {
   return (
     <main className="wrap inner-page">
       <header className="group-hero">
-        <div className="eyebrow">FREE TOOLS</div>
         <h1>Work it out before you spend.</h1>
         <p>Free calculators for an Indian home. No account needed — sign in only to save a result to your home.</p>
       </header>
@@ -25,7 +24,6 @@ function ToolsPage() {
       {toolGroups.map((group) => (
         <section className="group-section" key={group.name} aria-label={group.name}>
           <div className="group-section-head">
-            <div className="eyebrow">{group.name.toUpperCase()}</div>
           </div>
           <ul className="card-links card-links-tall">
             {group.tools.map((t) => (

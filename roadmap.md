@@ -15,3 +15,6 @@
 - [ ] Mobile-number sign-in, floor plan, layout planner, tile calculator and the two visualizers still open on the original site.
 - [ ] Shop by space, brands and shop by design tiles open the original shop; live products are not shown here.
 - [ ] External: restore MistriQ floor-plan image renderer (currently unreachable; requires service owner).
+
+- [x] Remove Site Survey and Soil Testing, and decorative section labels, across the site.
+- [x] Verify automatic plan-to-handover rotation, pause/play, and reduced-motion behavior.
