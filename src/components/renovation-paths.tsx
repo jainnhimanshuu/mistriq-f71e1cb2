@@ -1,6 +1,9 @@
 import { Link } from '@tanstack/react-router';
 import { ArrowRight } from 'lucide-react';
-import { catalogueImage, getCategory } from '@/lib/catalogue';
+import { getCategory } from '@/lib/catalogue';
+import roomRenovation from '@/assets/renovation/room-renovation.jpg.asset.json';
+import terraceExtension from '@/assets/renovation/indian-terrace-extension.jpg.asset.json';
+import repairTeam from '@/assets/renovation/mistriq-repair-team.jpg.asset.json';
 
 /** Ways into MistriQ for a home that already stands; every link is a real catalogue service. */
 export const renovationPaths = [
@@ -8,21 +11,24 @@ export const renovationPaths = [
     id: 'renovate',
     title: 'Renovate a room',
     text: 'Kitchen, bathroom, floors or paint. Get the scope checked before the crew arrives.',
-    image: 'mistriq-svc-kitchen',
+    image: roomRenovation.url,
+    imageAlt: 'Indian tradesmen renovating cabinets and wall tiles in an existing home kitchen.',
     services: ['build-supervise', 'workforce-contractors'],
   },
   {
     id: 'add-floor',
     title: 'Add a floor',
     text: 'Have the existing structure checked before you add load, and file the right papers.',
-    image: 'mistriq-svc-structure',
+    image: terraceExtension.url,
+    imageAlt: 'An Indian house with exposed terrace reinforcement rods and a concrete slab structure for an additional floor.',
     services: ['plan-design', 'build-supervise', 'approvals-documentation'],
   },
   {
     id: 'repair',
     title: 'Repair and upkeep',
     text: 'Leaks, wiring, pests and tanks. Book one visit for the problem in front of you.',
-    image: 'lp-pro-care',
+    image: repairTeam.url,
+    imageAlt: 'Four Indian repair professionals holding trade tools and wearing MistriQ-branded uniforms.',
     services: ['build-supervise', 'home-care'],
   },
 ] as const;
@@ -42,7 +48,7 @@ export function RenovationPaths() {
       <ul className="reno-grid">
         {renovationPaths.map((path) => (
           <li key={path.id}>
-            <img src={catalogueImage(path.image)} alt="" loading="lazy" width={800} height={500} />
+            <img src={path.image} alt={path.imageAlt} loading="lazy" width={1536} height={960} />
             <div>
               <h3>{path.title}</h3>
               <p>{path.text}</p>

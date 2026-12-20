@@ -1,4 +1,5 @@
 # MistriQ
+- [x] Replace homepage renovation photos with an Indian room renovation, terrace extension, and MistriQ-uniformed repair team.
 - [x] Remove the repeated service-card section after “Every construction stage covered” on Build & Supervise, keeping the inspection tabs and stage images.
 - [x] Restore group-page service cards and information without individual-page links.
 - [x] Remove thirty individual service pages and their references; retain six groups and two Plan & Design pages.
