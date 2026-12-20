@@ -255,7 +255,7 @@ export const groupPages: GroupPage[] = [
     ],
     mosaicNote: 'Illustrative site photos',
     sectionEyebrow: 'BUILD & SUPERVISE SERVICES',
-    sectionTitle: 'Checks and trades at the stages that decide quality.',
+    sectionTitle: '',
     sectionIntro: 'Book a single visit or ongoing supervision. Every service shows its scope and price first.',
     serviceImages: {
       'site-inspection': 'build-masonry',

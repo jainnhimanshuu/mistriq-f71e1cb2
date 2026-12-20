@@ -254,8 +254,8 @@ function GroupPageView() {
 
       {category.slug === 'build-supervise' ? <InspectionChecks /> : null}
 
-      <section className="wrap gp-wrap gp-section" id="services" aria-labelledby="services-title">
-        <h2 id="services-title">{page.sectionTitle}</h2>
+      <section className="wrap gp-wrap gp-section" id="services" aria-labelledby={page.sectionTitle ? 'services-title' : undefined} aria-label={page.sectionTitle ? undefined : `${category.name} services`}>
+        {page.sectionTitle ? <h2 id="services-title">{page.sectionTitle}</h2> : null}
         <p className="gp-lede">{page.sectionIntro}</p>
         <ul className="gp-cards">
           {services.map((s, i) => (
