@@ -1,6 +1,6 @@
 import { ArrowUpRight, ShieldCheck, PackageCheck, ReceiptText } from 'lucide-react';
 import ultratech from '@/assets/products/ultratech.png.asset.json';
-import prince from '@/assets/products/prince-tee.jpg.asset.json';
+import plywood from '@/assets/shop/mat-plywood-laminates.asset.json';
 import paint from '@/assets/products/paint-category.png.asset.json';
 import wires from '@/assets/products/wires-category.png.asset.json';
 import bathware from '@/assets/shop/mat-bath.asset.json';
@@ -9,7 +9,7 @@ const shopUrl = 'https://mistriq-app.up.railway.app';
 const materials = [
   { name: 'Cement', brand: 'UltraTech', detail: 'PPC · 50 kg bag', image: ultratech.url, category: 'cement-concrete' },
   { name: 'Paint', brand: 'Birla Opus', detail: 'Color Fresh interior emulsion', image: paint.url, category: 'paint' },
-  { name: 'Prince Pipes', brand: 'Prince', detail: 'CPVC pipes & fittings', image: prince.url, category: 'plumbing' },
+  { name: 'Plywoods', brand: 'Plywood & laminates', detail: 'Boards for furniture & interiors', image: plywood.url, category: 'plywood-laminates' },
   { name: 'Electric wires', brand: 'Polycab', detail: 'Optima+ LF FR house wire', image: wires.url, category: 'electrical' },
   { name: 'Bathware', brand: 'Bathroom essentials', detail: 'Sanitaryware & bathroom fittings', image: bathware.url, category: 'bathroom-sanitaryware' },
 ];
