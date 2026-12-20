@@ -2,6 +2,14 @@ import { Link } from '@tanstack/react-router';
 import { useState, type CSSProperties } from 'react';
 import { ArrowLeft, ArrowRight, ArrowUpRight } from 'lucide-react';
 import { getService } from '@/lib/catalogue';
+import plot from '@/assets/catalogue/lp-journey-plot.asset.json';
+import plan from '@/assets/catalogue/lp-journey-plan.asset.json';
+import approvals from '@/assets/catalogue/mistriq-svc-approvals.asset.json';
+import build from '@/assets/catalogue/lp-journey-build.asset.json';
+import structure from '@/assets/catalogue/mistriq-resources-site.asset.json';
+import supervise from '@/assets/stage-supervise.asset.json';
+import finish from '@/assets/catalogue/mistriq-svc-kitchen.asset.json';
+import handover from '@/assets/catalogue/lp-journey-handover.asset.json';
 
 type Stage = { name: string; detail: string; services: [category: string, slug: string][] };
 
@@ -17,74 +25,22 @@ export const buildStages: Stage[] = [
 ];
 
 const two = (n: number) => String(n).padStart(2, '0');
-const P = { pathLength: 1 };
-const footings = [150, 210, 290, 370];
-const checks = [120, 200, 280];
-const glass: [number, number, number, number][] = [[226, 222, 48, 38], [306, 222, 48, 38], [226, 142, 48, 38], [306, 140, 48, 60], [172, 108, 16, 72]];
-
-function Drawing({ stage, name }: { stage: number; name: string }) {
-  const layer = (i: number) => `bl ${stage >= i ? 'on' : ''} ${stage === i ? 'now' : ''}`;
-  return (
-    <svg className="bj-svg" data-stage={stage} viewBox="0 0 520 380" role="img" aria-label={`Drawing of a home at the ${name} stage`}>
-      <g className={layer(0)}>
-        <line {...P} x1="30" y1="280" x2="505" y2="280" />
-        <path {...P} d="M70 280V260h11l-3 4 3 4H70" />
-        <path {...P} d="M488 280V260h11l-3 4 3 4h-11" />
-        <path className={`fade ${stage >= 4 ? 'gone' : ''}`} d="M150 280V90H210V120H370V280" strokeDasharray="5 6" />
-        <text className="fade" x="30" y="298">YOUR PLOT</text>
-      </g>
-      <g className={layer(1)}>
-        <path {...P} d="M150 324H370M150 318v12M370 318v12" />
-        <text className="fade" x="260" y="342" textAnchor="middle">30 FT</text>
-        <path {...P} d="M430 120V280M424 120h12M424 280h12" />
-        <text className="fade" x="440" y="204">G+1</text>
-        <path className="fade" d="M110 280V328" strokeDasharray="3 4" />
-        <circle {...P} cx="110" cy="334" r="5" />
-        <text className="fade" x="110" y="354" textAnchor="middle">SOIL</text>
-      </g>
-      <g className={layer(2)} transform="rotate(-12 86 96)">
-        <circle {...P} cx="86" cy="96" r="30" />
-        <circle {...P} cx="86" cy="96" r="24" />
-        <path {...P} d="M74 97l8 8 16-18" />
-        <text className="fade" x="86" y="144" textAnchor="middle">APPROVED</text>
-      </g>
-      <g className={layer(3)}>
-        {footings.map((x) => <path key={x} {...P} d={`M${x - 16} 302H${x + 16}V293H${x + 5}V280H${x - 5}V293H${x - 16}Z`} />)}
-        <line {...P} x1="150" y1="280" x2="370" y2="280" strokeWidth="3.5" />
-      </g>
-      <g className={layer(4)}>
-        <path {...P} d="M150 280V90" />
-        <path {...P} d="M210 280V90" />
-        <path {...P} d="M290 280V120" />
-        <path {...P} d="M370 280V120" />
-        <path {...P} d="M150 200H400" strokeWidth="3.5" />
-        <path {...P} d="M210 120H370" strokeWidth="3.5" />
-        <path {...P} d="M150 90H210" strokeWidth="3.5" />
-      </g>
-      <g className={`${layer(5)} check`}>
-        {checks.map((y) => <g key={y}><circle {...P} className="badge" cx="290" cy={y} r="9" /><path {...P} d={`M286 ${y}l3 3 5-6`} /></g>)}
-      </g>
-      <g className={layer(6)}>
-        <rect {...P} x="166" y="230" width="30" height="50" />
-        {glass.map(([x, y, w, h]) => <rect key={`${x}-${y}`} {...P} x={x} y={y} width={w} height={h} />)}
-        <path {...P} d="M250 222v38M330 222v38M250 142v38M330 140v60" />
-        <path {...P} d="M210 120V110H370V120" />
-        <path {...P} d="M370 184H400V200M385 184V200" />
-      </g>
-      <g className={layer(7)}>
-        {glass.map(([x, y, w, h]) => <rect key={`${x}-${y}`} className="fade glow" x={x} y={y} width={w} height={h} />)}
-        <path {...P} d="M458 280V248" />
-        <circle {...P} cx="458" cy="233" r="15" />
-        <circle className="fade dot" cx="190" cy="257" r="2" />
-      </g>
-    </svg>
-  );
-}
+const stagePhotos = [
+  { src: plot.url, alt: 'Open land ready for a new home', caption: 'It starts with a place to call yours.' },
+  { src: plan.url, alt: 'An architect working on a home floor plan', caption: 'Put every idea on paper.' },
+  { src: approvals.url, alt: 'Building plans and approval documents on a desk', caption: 'The paperwork before the groundwork.' },
+  { src: build.url, alt: 'Concrete columns and slabs of a home under construction', caption: 'From bare land to a building site.' },
+  { src: structure.url, alt: 'A brick home under construction with scaffolding', caption: 'A strong home starts underneath.' },
+  { src: supervise.url, alt: 'A construction professional holding plans and wearing a hard hat', caption: 'Another pair of eyes on your build.' },
+  { src: finish.url, alt: 'A finished kitchen with timber cabinets and stone countertops', caption: 'The details that make it your home.' },
+  { src: handover.url, alt: 'A completed two-storey home with warm illuminated windows', caption: 'Ready for the life you imagined.' },
+];
 
 export function BuildJourney() {
   const [stage, setStage] = useState(0);
   const last = buildStages.length - 1;
   const current = buildStages[stage] ?? buildStages[0]!;
+  const photo = stagePhotos[stage] ?? stagePhotos[0]!;
   const rows = current.services.flatMap(([category, slug]) => {
     const s = getService(category, slug);
     return s ? [s] : [];
@@ -94,10 +50,10 @@ export function BuildJourney() {
     <section className="wrap bj" aria-labelledby="bj-title">
       <div className="bj-head">
         <div>
-          <div className="eyebrow">ONE HOME. EIGHT STAGES.</div>
+          <div className="eyebrow">YOUR HOME, STEP BY STEP.</div>
           <h2 id="bj-title">With you, from plan to handover.</h2>
         </div>
-        <p>Pick the stage you’re at and watch the house take shape. Each one shows what happens there and the help you can book for it.</p>
+        <p>From the first plan to the final key. Explore each stage and find the right help for where you are today.</p>
       </div>
       <ol className="bj-steps" style={progress}>
         {buildStages.map((s, i) => (
@@ -110,9 +66,13 @@ export function BuildJourney() {
         ))}
       </ol>
       <div className="bj-body">
-        <div className="bj-draw">
-          <Drawing stage={stage} name={current.name} />
-          <div className="bj-caption"><span>STAGE {two(stage + 1)} / {two(buildStages.length)}</span><span>{current.name.toUpperCase()}</span></div>
+        <div className={`bj-photo ${stage === 5 ? 'bj-photo-portrait' : ''}`}>
+          <img key={photo.src} src={photo.src} alt={photo.alt} width={1200} height={900} loading="lazy" />
+          <div className="bj-photo-shade" />
+          <div className="bj-photo-copy">
+            <span>STAGE {two(stage + 1)} / {two(buildStages.length)}</span>
+            <p>{photo.caption}</p>
+          </div>
         </div>
         <div className="bj-detail">
           <div className="bj-copy" key={stage} role="status">
