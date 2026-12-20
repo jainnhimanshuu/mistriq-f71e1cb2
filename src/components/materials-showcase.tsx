@@ -3,15 +3,15 @@ import ultratech from '@/assets/products/ultratech.png.asset.json';
 import prince from '@/assets/products/prince-tee.jpg.asset.json';
 import paint from '@/assets/products/paint-category.png.asset.json';
 import wires from '@/assets/products/wires-category.png.asset.json';
-import hardware from '@/assets/products/hardware-category.png.asset.json';
+import bathware from '@/assets/shop/mat-bath.asset.json';
 
 const shopUrl = 'https://mistriq-app.up.railway.app';
 const materials = [
   { name: 'Cement', brand: 'UltraTech', detail: 'PPC · 50 kg bag', image: ultratech.url, category: 'cement-concrete' },
   { name: 'Paint', brand: 'Birla Opus', detail: 'Color Fresh interior emulsion', image: paint.url, category: 'paint' },
-  { name: 'Plumbing', brand: 'Prince', detail: 'CPVC pipes & fittings', image: prince.url, category: 'plumbing' },
+  { name: 'Prince Pipes', brand: 'Prince', detail: 'CPVC pipes & fittings', image: prince.url, category: 'plumbing' },
   { name: 'Electric wires', brand: 'Polycab', detail: 'Optima+ LF FR house wire', image: wires.url, category: 'electrical' },
-  { name: 'Hardware', brand: 'Ebco', detail: 'Cabinet fittings & accessories', image: hardware.url, category: 'hardware' },
+  { name: 'Bathware', brand: 'Bathroom essentials', detail: 'Sanitaryware & bathroom fittings', image: bathware.url, category: 'bathroom-sanitaryware' },
 ];
 
 export function MaterialsShowcase() {
