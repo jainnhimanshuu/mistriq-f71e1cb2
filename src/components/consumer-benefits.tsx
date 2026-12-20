@@ -1,6 +1,7 @@
 import planningPhoto from '@/assets/approvals/architect-studio.jpg.asset.json';
 import inspectionPhoto from '@/assets/inspections/masonry.jpg.asset.json';
 import { images } from '@/lib/mistriq';
+import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from '@/components/ui/carousel';
 
 const benefitGroups = [
   {
@@ -50,8 +51,11 @@ export function ConsumerBenefits() {
           <p>Building new, renovating or repairing—MistriQ brings the planning, people and materials together. Here’s what that means for you.</p>
         </div>
       </div>
-      <div className="benefits-groups">
+      <Carousel className="benefits-carousel" opts={{ loop: true, align: 'start' }} aria-label="MistriQ benefits">
+        <div className="benefits-carousel-controls"><span>Explore what MistriQ brings to your home.</span><div><CarouselPrevious className="benefits-carousel-arrow" /><CarouselNext className="benefits-carousel-arrow" /></div></div>
+        <CarouselContent>
         {benefitGroups.map((group) => (
+          <CarouselItem key={group.title} aria-label={group.title}>
           <div className="benefits-group" key={group.title}>
             <div className="benefits-photo"><img src={group.photo} alt={group.photoAlt} width={1536} height={1024} loading="lazy" /></div>
             <div className="benefits-group-copy">
@@ -68,8 +72,10 @@ export function ConsumerBenefits() {
             </ul>
             </div>
           </div>
+          </CarouselItem>
         ))}
-      </div>
+        </CarouselContent>
+      </Carousel>
       <div className="benefits-closing"><span aria-hidden="true" /><p>From the first idea to everyday upkeep, <strong>keep your home journey in your hands.</strong></p></div>
     </section>
   );

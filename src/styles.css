@@ -1018,10 +1018,9 @@ main.inner-page:not(.wrap){padding-top:0}
 .consumer-benefits{padding-top:64px;padding-bottom:64px}
 .benefits-heading{margin-bottom:38px;max-width:760px}
 .benefits-intro h2{font-size:39px;line-height:1.18}.benefits-intro h2 span{color:var(--brand-dark)}.benefits-intro>p{font-size:14px;line-height:1.8;margin-top:18px;max-width:630px}
-.benefits-groups{display:grid;gap:48px}
+.benefits-carousel{min-width:0}.benefits-carousel-controls{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:18px}.benefits-carousel-controls>span{font-size:12px;color:var(--muted-foreground)}.benefits-carousel-controls>div{display:flex;gap:10px;flex-shrink:0}.benefits-carousel .benefits-carousel-arrow{position:static;transform:none;width:40px;height:40px;border-color:var(--border);background:var(--card);color:var(--foreground)}.benefits-carousel .benefits-carousel-arrow:hover{background:var(--brand-soft);color:var(--brand-dark)}
 .benefits-group{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:46px;align-items:center;padding-top:34px;border-top:1px solid var(--border);min-width:0}
 .benefits-photo{aspect-ratio:5/4;border-radius:6px 48px 6px 6px;overflow:hidden;background:var(--secondary)}.benefits-photo img{display:block;width:100%;height:100%;object-fit:cover}
-.benefits-group:nth-child(2) .benefits-photo{order:2;border-radius:48px 6px 6px 6px}.benefits-group:nth-child(2){grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}
 .benefits-group-heading h3{font-size:33px;line-height:1.2}.benefits-group-heading>p{font-size:13px;line-height:1.6;margin-top:10px;color:var(--brand-dark)}
 .benefits-list{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 24px}.benefits-list li{padding-top:15px;border-top:1px solid var(--border);min-width:0}.benefits-list h4{font-size:14px;font-weight:600;line-height:1.4}.benefits-list p{font-size:12px;line-height:1.7;margin-top:7px}
 .benefits-closing{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:36px;padding-top:24px;border-top:1px solid var(--border)}.benefits-closing>span{width:6px;height:6px;border-radius:50%;background:var(--brand);flex-shrink:0}.benefits-closing p{font-size:12px}.benefits-closing strong{font-weight:500;color:var(--foreground)}
