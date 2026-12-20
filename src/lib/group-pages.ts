@@ -1,7 +1,7 @@
 import g0 from '@/assets/groups/grp-approvals-bank.jpg.asset.json';
 import g1 from '@/assets/groups/grp-approvals-noc.jpg.asset.json';
 import g2 from '@/assets/groups/grp-approvals-sanction.jpg.asset.json';
-import g3 from '@/assets/groups/grp-approvals-survey.jpg.asset.json';
+import planDocumentation from '@/assets/approvals/plan-documentation.jpg.asset.json';
 import g4 from '@/assets/groups/grp-build-electrical.jpg.asset.json';
 import g5 from '@/assets/groups/grp-build-excavation.jpg.asset.json';
 import g6 from '@/assets/groups/grp-build-finishing.jpg.asset.json';
@@ -31,7 +31,7 @@ const photo: Record<string, string> = {
   'approvals-bank': g0.url,
   'approvals-noc': g1.url,
   'approvals-sanction': g2.url,
-  'approvals-survey': g3.url,
+  'approvals-plan-documentation': planDocumentation.url,
   'build-electrical': g4.url,
   'build-excavation': g5.url,
   'build-finishing': g6.url,
@@ -140,7 +140,7 @@ export const groupPages: GroupPage[] = [
     primaryLabel: 'Explore approval services',
     secondary: { label: 'View sample readiness check', anchor: 'sample' },
     mosaic: [
-      { label: '01 · Plan Documentation', image: 'approvals-survey' },
+      { label: '01 · Plan Documentation', image: 'approvals-plan-documentation' },
       { label: '02 · Municipal Sanction', image: 'approvals-sanction' },
       { label: '03 · Bank Loan Docs', image: 'approvals-bank' },
       { label: '04 · Statutory NOCs', image: 'approvals-noc' },
@@ -151,7 +151,7 @@ export const groupPages: GroupPage[] = [
     sectionIntro: 'Browse the papers your project will be asked for, or connect directly with a specialist.',
     serviceImages: {
       'building-approvals': 'approvals-sanction',
-      'plan-documentation': 'approvals-noc',
+      'plan-documentation': 'approvals-plan-documentation',
       'bank-documentation': 'approvals-bank',
     },
     sample: {

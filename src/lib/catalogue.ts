@@ -1,4 +1,5 @@
 import tankCleaning from '@/assets/home-care/water-tank-cleaning.jpg.asset.json';
+import planDocumentation from '@/assets/approvals/plan-documentation.jpg.asset.json';
 import workforce0 from '@/assets/workforce/carpenter.jpg.asset.json';
 import workforce1 from '@/assets/workforce/electrician.jpg.asset.json';
 import workforce2 from '@/assets/workforce/flooring-mason.jpg.asset.json';
@@ -30,6 +31,7 @@ import img17 from '@/assets/catalogue/mistriq-svc-kitchen.asset.json';
 import img18 from '@/assets/catalogue/mistriq-svc-structure.asset.json';
 import img19 from '@/assets/catalogue/mistriq-svc-vastu.asset.json';
 const catalogueImages: Record<string, string> = {
+  'approvals-plan-documentation': planDocumentation.url,
   'care-tank-cleaning': tankCleaning.url,
   'workforce-carpenter': workforce0.url,
   'workforce-electrician': workforce1.url,
