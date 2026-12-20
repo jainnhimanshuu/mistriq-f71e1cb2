@@ -33,3 +33,5 @@ use the editor.
 - Use TanStack Start routes and shared site navigation; this keeps the supplied website experience consistent across pages.
 - Connect guest guidance to the existing MistriQ API through a validated server function; keep saved-project sign-in on the original service until a full account integration is requested.
 - Use Lovable asset pointers for supplied media, never embed reference page screenshots.
+- Keep the mirrored service, material and tool catalogue in src/lib/catalogue.ts and its JSON data; menus, group pages and detail pages all read from it so names, prices and links stay in step.
+- Booking, the materials shop, the calculators, sign-in and support pages link out to the original MistriQ site; they need its accounts and live data.

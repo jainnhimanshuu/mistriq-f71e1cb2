@@ -10,12 +10,24 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AboutRouteImport } from './routes/about'
 import { Route as MistriRouteImport } from './routes/mistri'
 import { Route as PlanMyHomeRouteImport } from './routes/plan-my-home'
+import { Route as MarketplaceIndexRouteImport } from './routes/marketplace.index'
+import { Route as ServicesIndexRouteImport } from './routes/services.index'
+import { Route as ToolsIndexRouteImport } from './routes/tools.index'
+import { Route as ToolsSlugRouteImport } from './routes/tools.$slug'
+import { Route as MarketplaceCategorySlugRouteImport } from './routes/marketplace.category.$slug'
+import { Route as ServicesCategoryServiceRouteImport } from './routes/services.$category.$service'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
   getParentRoute: () => rootRouteImport,
 } as any)
 const MistriRoute = MistriRouteImport.update({
@@ -28,35 +40,124 @@ const PlanMyHomeRoute = PlanMyHomeRouteImport.update({
   path: '/plan-my-home',
   getParentRoute: () => rootRouteImport,
 } as any)
+const MarketplaceIndexRoute = MarketplaceIndexRouteImport.update({
+  id: '/marketplace/',
+  path: '/marketplace/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesIndexRoute = ServicesIndexRouteImport.update({
+  id: '/services/',
+  path: '/services/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ToolsIndexRoute = ToolsIndexRouteImport.update({
+  id: '/tools/',
+  path: '/tools/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ToolsSlugRoute = ToolsSlugRouteImport.update({
+  id: '/tools/$slug',
+  path: '/tools/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MarketplaceCategorySlugRoute = MarketplaceCategorySlugRouteImport.update({
+  id: '/marketplace/category/$slug',
+  path: '/marketplace/category/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesCategoryServiceRoute = ServicesCategoryServiceRouteImport.update({
+  id: '/services/$category/$service',
+  path: '/services/$category/$service',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
   '/mistri': typeof MistriRoute
   '/plan-my-home': typeof PlanMyHomeRoute
+  '/tools/$slug': typeof ToolsSlugRoute
+  '/marketplace/': typeof MarketplaceIndexRoute
+  '/services/': typeof ServicesIndexRoute
+  '/tools/': typeof ToolsIndexRoute
+  '/marketplace/category/$slug': typeof MarketplaceCategorySlugRoute
+  '/services/$category/$service': typeof ServicesCategoryServiceRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
   '/mistri': typeof MistriRoute
   '/plan-my-home': typeof PlanMyHomeRoute
+  '/tools/$slug': typeof ToolsSlugRoute
+  '/marketplace': typeof MarketplaceIndexRoute
+  '/services': typeof ServicesIndexRoute
+  '/tools': typeof ToolsIndexRoute
+  '/marketplace/category/$slug': typeof MarketplaceCategorySlugRoute
+  '/services/$category/$service': typeof ServicesCategoryServiceRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
   '/mistri': typeof MistriRoute
   '/plan-my-home': typeof PlanMyHomeRoute
+  '/tools/$slug': typeof ToolsSlugRoute
+  '/marketplace/': typeof MarketplaceIndexRoute
+  '/services/': typeof ServicesIndexRoute
+  '/tools/': typeof ToolsIndexRoute
+  '/marketplace/category/$slug': typeof MarketplaceCategorySlugRoute
+  '/services/$category/$service': typeof ServicesCategoryServiceRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/mistri' | '/plan-my-home'
+  fullPaths:
+    | '/'
+    | '/about'
+    | '/mistri'
+    | '/plan-my-home'
+    | '/tools/$slug'
+    | '/marketplace/'
+    | '/services/'
+    | '/tools/'
+    | '/marketplace/category/$slug'
+    | '/services/$category/$service'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/mistri' | '/plan-my-home'
-  id: '__root__' | '/' | '/mistri' | '/plan-my-home'
+  to:
+    | '/'
+    | '/about'
+    | '/mistri'
+    | '/plan-my-home'
+    | '/tools/$slug'
+    | '/marketplace'
+    | '/services'
+    | '/tools'
+    | '/marketplace/category/$slug'
+    | '/services/$category/$service'
+  id:
+    | '__root__'
+    | '/'
+    | '/about'
+    | '/mistri'
+    | '/plan-my-home'
+    | '/tools/$slug'
+    | '/marketplace/'
+    | '/services/'
+    | '/tools/'
+    | '/marketplace/category/$slug'
+    | '/services/$category/$service'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AboutRoute: typeof AboutRoute
   MistriRoute: typeof MistriRoute
   PlanMyHomeRoute: typeof PlanMyHomeRoute
+  ToolsSlugRoute: typeof ToolsSlugRoute
+  MarketplaceIndexRoute: typeof MarketplaceIndexRoute
+  ServicesIndexRoute: typeof ServicesIndexRoute
+  ToolsIndexRoute: typeof ToolsIndexRoute
+  MarketplaceCategorySlugRoute: typeof MarketplaceCategorySlugRoute
+  ServicesCategoryServiceRoute: typeof ServicesCategoryServiceRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -66,6 +167,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/mistri': {
@@ -82,13 +190,62 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PlanMyHomeRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/marketplace/': {
+      id: '/marketplace/'
+      path: '/marketplace'
+      fullPath: '/marketplace/'
+      preLoaderRoute: typeof MarketplaceIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/': {
+      id: '/services/'
+      path: '/services'
+      fullPath: '/services/'
+      preLoaderRoute: typeof ServicesIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tools/': {
+      id: '/tools/'
+      path: '/tools'
+      fullPath: '/tools/'
+      preLoaderRoute: typeof ToolsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tools/$slug': {
+      id: '/tools/$slug'
+      path: '/tools/$slug'
+      fullPath: '/tools/$slug'
+      preLoaderRoute: typeof ToolsSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/marketplace/category/$slug': {
+      id: '/marketplace/category/$slug'
+      path: '/marketplace/category/$slug'
+      fullPath: '/marketplace/category/$slug'
+      preLoaderRoute: typeof MarketplaceCategorySlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/$category/$service': {
+      id: '/services/$category/$service'
+      path: '/services/$category/$service'
+      fullPath: '/services/$category/$service'
+      preLoaderRoute: typeof ServicesCategoryServiceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AboutRoute: AboutRoute,
   MistriRoute: MistriRoute,
   PlanMyHomeRoute: PlanMyHomeRoute,
+  ToolsSlugRoute: ToolsSlugRoute,
+  MarketplaceIndexRoute: MarketplaceIndexRoute,
+  ServicesIndexRoute: ServicesIndexRoute,
+  ToolsIndexRoute: ToolsIndexRoute,
+  MarketplaceCategorySlugRoute: MarketplaceCategorySlugRoute,
+  ServicesCategoryServiceRoute: ServicesCategoryServiceRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
