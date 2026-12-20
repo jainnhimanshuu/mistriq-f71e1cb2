@@ -38,5 +38,5 @@ use the editor.
 - Booking, shop products and checkout, saved plans, and the canvas tools (floor plan, layout planner, tile calculator, visualizers) link out to the original MistriQ site; they need its live data.
 - Keep mirrored page content in data modules (src/lib/shop.ts, support.ts, tool-pages.ts) rather than in route files, so a refresh from the original site touches one place.
 - Keep the design content for service group pages (hero copy, photo keys, sample panels, inspection checklists) in src/lib/group-pages.ts; the page takes its service list and prices from the catalogue so the two never disagree.
-- Keep the design content for a service page with its own Stitch screen (currently Vastu) in src/lib/service-pages.ts; the route picks the design by service, so other services keep the standard page.
+- Keep design content for services with their own Stitch screen in src/lib/service-pages.ts; select the design by category and service so other services retain their standard page.
 - Show service and package prices only through priceBand/packageBand in src/lib/catalogue.ts; the catalogue keeps the real amounts so the range markers stay derived, not hand-typed.

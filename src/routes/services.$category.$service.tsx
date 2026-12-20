@@ -4,8 +4,9 @@ import { useState } from 'react';
 import { Band, Crumbs, CrumbSep, PageMissing, PriceKey, ServiceRow } from '@/components/catalogue-ui';
 import { catalogueImage, getCategory, getService, packageBand, priceBand, servicesInCategory } from '@/lib/catalogue';
 import { VastuServicePage } from '@/components/vastu-service';
+import { ArchitectureServicePage } from '@/components/architecture-service';
 import { MISTRIQ_SITE, pageHead } from '@/lib/mistriq';
-import { hasVastuDesign, vastuPage } from '@/lib/service-pages';
+import { architecturePage, hasArchitectureDesign, hasVastuDesign, vastuPage } from '@/lib/service-pages';
 
 export const Route = createFileRoute('/services/$category/$service')({
   loader: ({ params }) => {
@@ -17,6 +18,8 @@ export const Route = createFileRoute('/services/$category/$service')({
   head: ({ loaderData }) =>
     loaderData && hasVastuDesign(loaderData.category.slug, loaderData.service.slug)
       ? pageHead(`${vastuPage.title} — ${loaderData.category.name} | MistriQ`, vastuPage.metaDescription)
+      : loaderData && hasArchitectureDesign(loaderData.category.slug, loaderData.service.slug)
+      ? pageHead('Plan & Design — Architecture & Structural Engineering | MistriQ', architecturePage.description)
       : loaderData
       ? pageHead(
           `${loaderData.service.title} — ${loaderData.category.name} | MistriQ`,
@@ -46,6 +49,8 @@ function ServicePage() {
   const { category, service } = Route.useLoaderData();
   if (hasVastuDesign(category.slug, service.slug))
     return <VastuServicePage categoryName={category.name} goodToKnow={service.goodToKnow} />;
+  if (hasArchitectureDesign(category.slug, service.slug))
+    return <ArchitectureServicePage service={service} />;
   return <StandardServicePage />;
 }
 
