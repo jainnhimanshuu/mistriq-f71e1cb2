@@ -5,7 +5,7 @@ import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious
 import type { CarouselApi } from '@/components/ui/carousel';
 import { Button } from '@/components/ui/button';
 import { useEffect, useState } from 'react';
-import { Pause, Play } from 'lucide-react';
+import { Pause } from 'lucide-react';
 
 const benefitGroups = [
   {
@@ -71,7 +71,7 @@ export function ConsumerBenefits() {
     <section className="wrap section consumer-benefits" aria-labelledby="consumer-benefits-title">
       <div className="benefits-heading">
         <div className="benefits-intro">
-          <h2 id="consumer-benefits-title">Your home. Your decisions.<br /><span>More confidence at every step.</span></h2>
+          <h2 id="consumer-benefits-title">Your home. Your decisions<br /><span>only at MistriQ</span></h2>
           <p>Building new, renovating or repairing—MistriQ brings the planning, people and materials together. Here’s what that means for you.</p>
         </div>
       </div>
@@ -82,7 +82,7 @@ export function ConsumerBenefits() {
         if (event.key === 'ArrowLeft') api?.scrollPrev(); else api?.scrollNext();
       }}>
         <div className="benefits-carousel-controls"><span>Explore what MistriQ brings to your home.</span><div>
-          <Button variant="outline" size="icon" className="benefits-carousel-arrow" aria-label={playing ? 'Pause benefits' : 'Play benefits'} onClick={() => setPlaying((current) => !current)}>{playing ? <Pause size={16} /> : <Play size={16} />}</Button>
+          <Button variant="outline" size="icon" className="benefits-carousel-arrow" aria-label={playing ? 'Pause benefits' : 'Benefits paused'} disabled={!playing} onClick={() => setPlaying(false)}><Pause size={16} /></Button>
           <CarouselPrevious className="benefits-carousel-arrow" onClick={() => { setPlaying(false); api?.scrollPrev(); }} />
           <CarouselNext className="benefits-carousel-arrow" onClick={() => { setPlaying(false); api?.scrollNext(); }} />
         </div></div>
