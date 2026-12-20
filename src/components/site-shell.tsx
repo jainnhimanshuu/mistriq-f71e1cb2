@@ -459,7 +459,6 @@ export function SiteHeader() {
   );
 }
 
-const footerMaterials = allMaterialCategories.slice(0, 8);
 const footerTools = toolGroups.flatMap((g) => g.tools).slice(0, 6);
 const supportLinks = [
   ['Help centre', 'help-center'],
@@ -492,9 +491,9 @@ export function SiteFooter() {
           <Link to="/about">About us</Link>
         </div>
         <div>
-          <h4>Materials</h4>
-          {footerMaterials.map((c) => (
-            <Link key={c.slug} to="/marketplace/category/$slug" params={{ slug: c.slug }}>
+          <h4>Services</h4>
+          {serviceCategories.map((c) => (
+            <Link key={c.slug} to="/services/$category" params={{ category: c.slug }}>
               {c.name}
             </Link>
           ))}
