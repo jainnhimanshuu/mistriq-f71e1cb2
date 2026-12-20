@@ -4,7 +4,7 @@ import { ArrowRight, ArrowUpRight, Building2, Check, ChevronDown, Cuboid, Layout
 import { Band, Crumbs, CrumbSep, PriceKey } from '@/components/catalogue-ui';
 import { packageBand, type Service } from '@/lib/catalogue';
 import { MISTRIQ_SITE } from '@/lib/mistriq';
-import { architecturePage as content, toggleRoomReference } from '@/lib/service-pages';
+import { architecturePage as content, toggleDesignDeliverable, toggleRoomReference } from '@/lib/service-pages';
 
 const icons = { layout: LayoutTemplate, electrical: Zap, plumbing: Waves, '3d': Cuboid, interior: Sofa, elevation: Building2 };
 type Space = (typeof content.spaces)[number];
@@ -15,7 +15,7 @@ export function ArchitectureServicePage({ service }: { service: Service }) {
   const [choices, setChoices] = useState<Record<string, string[]>>({ Bedroom: ['oak', 'airy'] });
   const [notes, setNotes] = useState<Record<string, string>>({ Bedroom: 'The oak headboard and the light, neutral colours.' });
   const [brief, setBrief] = useState<string>(content.sampleBrief);
-  const [deliverable, setDeliverable] = useState('');
+  const [deliverables, setDeliverables] = useState<string[]>([]);
   const [notice, setNotice] = useState('');
   useEffect(() => setReady(true), []);
   const selected = choices[space] ?? [];
@@ -83,10 +83,10 @@ export function ArchitectureServicePage({ service }: { service: Service }) {
         </div>
       </section>
 
-      <section className="ad-section" id="design-deliverables" aria-labelledby="deliverables-title"><h2 id="deliverables-title">Choose the design deliverable</h2><p>Explore individual drawings or a coordinated design request. Availability and exact scope are confirmed on MistriQ.</p>
-        <div className="ad-deliverables">{content.deliverables.map((item) => { const Icon = icons[item.icon]; return <button className={`ad-card ${deliverable === item.title ? 'is-selected' : ''}`} key={item.title} type="button" aria-pressed={deliverable === item.title} onClick={() => setDeliverable(deliverable === item.title ? '' : item.title)}><Icon size={24} /><h3>{item.title}</h3><p>{item.text}</p><span className="ad-gate">{item.gate}</span><span className="ad-delivery-action">{deliverable === item.title ? 'Selected' : 'Select deliverable'} {deliverable === item.title ? <Check size={15} /> : <Plus size={15} />}</span></button>; })}</div>
+      <section className="ad-section" id="design-deliverables" aria-labelledby="deliverables-title"><h2 id="deliverables-title">Choose the design deliverable</h2><p>Select one or more design deliverables. Click a selected card again to remove it. Availability and exact scope are confirmed on MistriQ.</p>
+        <div className="ad-deliverables">{content.deliverables.map((item) => { const Icon = icons[item.icon]; const on = deliverables.includes(item.title); return <button className={`ad-card ${on ? 'is-selected' : ''}`} key={item.title} type="button" aria-pressed={on} onClick={() => setDeliverables((previous) => toggleDesignDeliverable(previous, item.title))}><Icon size={24} /><h3>{item.title}</h3><p>{item.text}</p><span className="ad-gate">{item.gate}</span><span className="ad-delivery-action">{on ? 'Selected' : 'Select deliverable'} {on ? <Check size={15} /> : <Plus size={15} />}</span></button>; })}</div>
         <div className="ad-bundle"><div><h3>Complete package</h3><p>Discuss all six design deliverables under one request with coordinated reviews and a shared 2D base.</p></div><a className="button dark" href={bookingUrl}>Start complete package <ArrowUpRight size={15} /></a></div>
-        {deliverable && <div className="ad-delivery-confirm" role="status"><span>Interested in <strong>{deliverable}</strong>? Confirm this scope with MistriQ. Your page edits are not transferred.</span><a className="text-link" href={bookingUrl}>Discuss on MistriQ <ArrowUpRight size={15} /></a></div>}
+        {deliverables.length > 0 && <div className="ad-delivery-confirm" role="status"><span><strong>{deliverables.length} {deliverables.length === 1 ? 'deliverable' : 'deliverables'} selected:</strong> {deliverables.join(', ')}. Confirm this scope with MistriQ. Your page edits are not transferred.</span><a className="text-link" href={bookingUrl}>Discuss on MistriQ <ArrowUpRight size={15} /></a></div>}
       </section>
       <section className="ad-section" aria-labelledby="architecture-packages"><h2 id="architecture-packages">Architecture & engineering packages</h2><p>The current MistriQ packages. A chosen design deliverable is not automatically included in every package.</p><PriceKey /><div className="ad-packages">{service.packages.map((item, index) => <div className="ad-card" key={item.name}><h3>{item.name}</h3><Band band={packageBand(index, service.packages.length)} /><p>{item.bestFor}</p><ul>{item.included.map((line) => <li key={line}><Check size={14} />{line}</li>)}</ul><p>Not included: {item.excluded.join(', ')}</p><a className="text-link" href={bookingUrl}>View package on MistriQ <ArrowUpRight size={14} /></a></div>)}</div><p className="ad-safety">{service.goodToKnow}</p></section>
     </main>

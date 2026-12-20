@@ -119,3 +119,7 @@ export function toggleRoomReference(selected: readonly string[], id: string): st
   if (selected.includes(id)) return selected.filter((value) => value !== id);
   return selected.length < 3 ? [...selected, id] : [...selected];
 }
+
+export function toggleDesignDeliverable(selected: readonly string[], title: string): string[] {
+  return selected.includes(title) ? selected.filter((value) => value !== title) : [...selected, title];
+}
