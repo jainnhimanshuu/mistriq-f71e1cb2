@@ -34,7 +34,7 @@ export function MaterialsShowcase() {
           <ul className="material-category-grid">
             {materials.map((material) => (
               <li key={material.category}>
-                <a href={`${shopUrl}/browse?category=${material.category}&name=${encodeURIComponent(material.name)}`}>
+                <a href={shopUrl}>
                   <div className="material-category-photo"><img src={material.image} alt={`${material.brand} ${material.name} product photograph`} width={600} height={600} loading="lazy" /></div>
                   <div className="material-category-copy"><span>{material.brand}</span><h3>{material.name}</h3><p>{material.detail}</p><ArrowUpRight size={16} aria-hidden="true" /></div>
                 </a>

@@ -16,5 +16,8 @@ describe('marketplace destination', () => {
       expect(new URL(link.getAttribute('href') ?? '').origin).toBe('https://mvp.mistriq.com');
     }
     expect(screen.getByRole('link', { name: 'Browse materials' })).toHaveAttribute('href', 'https://mvp.mistriq.com');
+    for (const material of ['Cement', 'Paint', 'Plywoods', 'Electric wires', 'Bathware']) {
+      expect(screen.getByRole('link', { name: new RegExp(material, 'i') })).toHaveAttribute('href', 'https://mvp.mistriq.com');
+    }
   });
 });
