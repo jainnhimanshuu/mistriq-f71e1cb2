@@ -62,8 +62,8 @@ function Assurances({ items }: { items: readonly (readonly [string, string])[] }
 }
 
 function ServicesPanel() {
-  const [active, setActive] = useState(0);
-  const category = serviceCategories[active] ?? serviceCategories[0];
+  const [designOpen, setDesignOpen] = useState(true);
+  const category = serviceCategories.find((c) => c.slug === 'plan-design');
   if (!category) return null;
   const list = servicesInCategory(category.slug);
   return (
@@ -76,28 +76,26 @@ function ServicesPanel() {
               const Icon = categoryIcons[i] ?? HardHat;
               return (
                 <li key={c.slug}>
-                  <Link
-                    to="/services/$category"
-                    params={{ category: c.slug }}
-                    className={i === active ? 'is-active' : ''}
-                    onMouseEnter={() => setActive(i)}
-                    onFocus={() => setActive(i)}
-                  >
-                    <span className="mm-icon">
-                      <Icon size={17} />
-                    </span>
-                    <span className="mm-text">
-                      <strong>{c.name}</strong>
-                      <span>{c.menuDescription}</span>
-                    </span>
-                    <ChevronRight size={15} />
-                  </Link>
+                  {c.slug === 'plan-design' ? (
+                    <button type="button" className={designOpen ? 'is-active' : ''}
+                      aria-expanded={designOpen} aria-controls="desktop-design-services"
+                      onClick={() => setDesignOpen(!designOpen)}>
+                      <span className="mm-icon"><Icon size={17} /></span>
+                      <span className="mm-text"><strong>{c.name}</strong><span>{c.menuDescription}</span></span>
+                      <ChevronDown size={15} />
+                    </button>
+                  ) : (
+                    <Link to="/services/$category" params={{ category: c.slug }}>
+                      <span className="mm-icon"><Icon size={17} /></span>
+                      <span className="mm-text"><strong>{c.name}</strong><span>{c.menuDescription}</span></span>
+                    </Link>
+                  )}
                 </li>
               );
             })}
           </ul>
         </div>
-        <div className="mm-col mm-divided">
+        <div className="mm-col mm-divided" id="desktop-design-services" hidden={!designOpen}>
           <p className="mm-label">{list.length ? 'By service' : category.name}</p>
           {list.length === 0 && <p>{category.menuDescription}</p>}
           <ul className="mm-list">
@@ -111,7 +109,7 @@ function ServicesPanel() {
             ))}
           </ul>
         </div>
-        <div className="mm-col mm-divided">
+        <div className="mm-col mm-divided" hidden={!designOpen}>
           {category.professionals.length > 0 && <p className="mm-label">By professional</p>}
           {category.professionals.length === 0 && <Link className="text-link" to="/services/$category" params={{ category: category.slug }}>Explore {category.name} <ArrowRight size={14} /></Link>}
           <ul className="mm-list mm-professionals">
@@ -182,6 +180,7 @@ export function SiteHeader() {
   const [menu, setMenu] = useState<MenuId | null>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mobileSection, setMobileSection] = useState<MenuId | null>(null);
+  const [mobileDesignOpen, setMobileDesignOpen] = useState(false);
   const shellRef = useRef<HTMLElement>(null);
   const isOpen = menu !== null || mobileOpen;
 
@@ -308,7 +307,20 @@ export function SiteHeader() {
                     <div className="mnav-links" id={`mnav-${m.id}`}>
                       {m.id === 'services' && (
                         <>
-                          {serviceCategories.map((c) => (
+                          {serviceCategories.map((c) => c.slug === 'plan-design' ? (
+                            <div className="mnav-section" key={c.slug}>
+                              <button type="button" aria-expanded={mobileDesignOpen} aria-controls="mobile-design-services"
+                                onClick={() => setMobileDesignOpen(!mobileDesignOpen)}>
+                                {c.name}<ChevronDown size={18} className={mobileDesignOpen ? 'is-turned' : ''} />
+                              </button>
+                              {mobileDesignOpen && <div className="mnav-links" id="mobile-design-services">
+                                {servicesInCategory(c.slug).map((service) => (
+                                  <Link key={service.slug} to="/services/$category/$service"
+                                    params={{ category: c.slug, service: service.slug }}>{service.title}</Link>
+                                ))}
+                              </div>}
+                            </div>
+                          ) : (
                             <Link key={c.slug} to="/services/$category" params={{ category: c.slug }}>
                               <strong>{c.name}</strong>
                               <span>{c.menuDescription}</span>
