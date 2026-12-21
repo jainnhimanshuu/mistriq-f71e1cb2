@@ -2,12 +2,8 @@ import { Link } from '@tanstack/react-router';
 import {
   ArrowRight,
   ArrowUpRight,
-  Bath,
-  Boxes,
   ChevronDown,
   ChevronRight,
-  DoorOpen,
-  Droplets,
   FileText,
   HardHat,
   House,
@@ -27,18 +23,13 @@ import {
   type LucideIcon,
 } from 'lucide-react';
 import { useEffect, useRef, useState, type MouseEvent } from 'react';
-import { MISTRIQ_SITE } from '@/lib/mistriq';
+import { MISTRIQ_SHOP } from '@/lib/mistriq';
 import { useQuery } from '@tanstack/react-query';
 import { accountQuery } from '@/lib/account';
 const logoAsset = { url: '/images/mistriq-logo.svg' };
 const menuHome = { url: '/images/catalogue/lp-journey-handover.jpg' };
 const logoOnDarkAsset = { url: '/images/mistriq-logo-on-dark.svg' };
 import {
-  allMaterialCategories,
-  getMaterialCategory,
-  materialAssurances,
-  materialGroups,
-  popularMaterialSlugs,
   serviceAssurances,
   serviceCategories,
   servicesInCategory,
@@ -46,8 +37,8 @@ import {
   toolGroups,
 } from '@/lib/catalogue';
 
-type MenuId = 'services' | 'materials' | 'tools';
-const menuLabels: { id: MenuId; label: string }[] = [
+type MenuId = 'services' | 'tools';
+const menuLabels: { id: MenuId | 'materials'; label: string }[] = [
   { id: 'services', label: 'Services' },
   { id: 'materials', label: 'Materials' },
   { id: 'tools', label: 'Free tools' },
@@ -55,7 +46,6 @@ const menuLabels: { id: MenuId; label: string }[] = [
 const categoryIcons: LucideIcon[] = [PencilRuler, FileText, Shovel, HardHat, Users, House];
 const assuranceIcons: LucideIcon[] = [ShieldCheck, Tag, MapPin, ClipboardList];
 const professionalIcons: LucideIcon[] = [Ruler, Building2, Compass, MapPin, FlaskConical];
-const groupIcons: LucideIcon[] = [Boxes, Droplets, Bath, DoorOpen];
 
 function Assurances({ items }: { items: readonly (readonly [string, string])[] }) {
   return (
@@ -152,93 +142,6 @@ function ServicesPanel() {
   );
 }
 
-function MaterialsPanel() {
-  const [active, setActive] = useState(0);
-  const group = materialGroups[active] ?? materialGroups[0];
-  if (!group) return null;
-  return (
-    <>
-      <div className="mm-grid">
-        <div className="mm-col">
-          <p className="mm-label">Shop by category</p>
-          <ul className="mm-primary">
-            {materialGroups.map((g, i) => {
-              const Icon = groupIcons[i] ?? Boxes;
-              return (
-                <li key={g.id}>
-                  <Link
-                    to="/marketplace"
-                    hash={g.id}
-                    className={i === active ? 'is-active' : ''}
-                    onMouseEnter={() => setActive(i)}
-                    onFocus={() => setActive(i)}
-                  >
-                    <span className="mm-icon">
-                      <Icon size={17} />
-                    </span>
-                    <span className="mm-text">
-                      <strong>{g.name}</strong>
-                      <span>{g.description}</span>
-                    </span>
-                    <ChevronRight size={15} />
-                  </Link>
-                </li>
-              );
-            })}
-          </ul>
-        </div>
-        <div className="mm-col mm-divided">
-          <p className="mm-label">{group.name}</p>
-          <ul className="mm-list">
-            {group.categories.map((c) => (
-              <li key={c.slug}>
-                <Link to="/marketplace/category/$slug" params={{ slug: c.slug }}>
-                  <span>{c.name}</span>
-                  <ChevronRight size={14} />
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </div>
-        <div className="mm-col mm-divided">
-          <p className="mm-label">Popular right now</p>
-          <ul className="mm-list">
-            {popularMaterialSlugs.map((slug) => {
-              const found = getMaterialCategory(slug);
-              return found ? (
-                <li key={slug}>
-                  <Link to="/marketplace/category/$slug" params={{ slug }}>
-                    <span>{found.category.name}</span>
-                  </Link>
-                </li>
-              ) : null;
-            })}
-          </ul>
-          <p className="mm-label mm-label-spaced">All categories</p>
-          <ul className="mm-all">
-            {allMaterialCategories.map((c) => (
-              <li key={c.slug}>
-                <Link to="/marketplace/category/$slug" params={{ slug: c.slug }}>
-                  {c.name}
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </div>
-        <aside className="mm-aside">
-          <p className="mm-label">Buying for a site</p>
-          <p className="mm-aside-title">Rates before the truck leaves.</p>
-          <p>Browse by category, compare brands, and add what you need — GST included on the shelf price.</p>
-          <Link className="button dark small" to="/marketplace">
-            Open materials <ArrowRight size={14} />
-          </Link>
-        </aside>
-      </div>
-      <Assurances items={materialAssurances} />
-    </>
-  );
-}
-
 function ToolsPanel() {
   return (
     <>
@@ -327,14 +230,18 @@ export function SiteHeader() {
             <img src={logoAsset.url} alt="" width={3252} height={876} />
           </Link>
           <nav className="desktop-links" aria-label="Primary navigation">
-            {menuLabels.map((m) => (
+            {menuLabels.map((m) => m.id === 'materials' ? (
+              <a key={m.id} className="nav-link" href={`${MISTRIQ_SHOP}/`}>
+                {m.label}
+              </a>
+            ) : (
               <button
                 key={m.id}
                 type="button"
                 className={`nav-link ${menu === m.id ? 'is-open' : ''}`}
                 aria-expanded={menu === m.id}
                 aria-controls={`mega-${m.id}`}
-                onClick={() => setMenu(menu === m.id ? null : m.id)}
+                onClick={() => { if (m.id !== 'materials') setMenu(menu === m.id ? null : m.id); }}
               >
                 {m.label} <ChevronDown size={13} />
               </button>
@@ -374,7 +281,6 @@ export function SiteHeader() {
           >
             <div className="wrap">
               {menu === 'services' && <ServicesPanel />}
-              {menu === 'materials' && <MaterialsPanel />}
               {menu === 'tools' && <ToolsPanel />}
             </div>
           </div>
@@ -382,6 +288,11 @@ export function SiteHeader() {
         {mobileOpen && (
           <nav className="mnav" id="mobile-navigation" aria-label="Mobile navigation">
             {menuLabels.map((m) => {
+              if (m.id === 'materials') return (
+                <a key={m.id} className="mnav-direct" href={`${MISTRIQ_SHOP}/`}>
+                  {m.label}
+                </a>
+              );
               const open = mobileSection === m.id;
               return (
                 <div className="mnav-section" key={m.id}>
@@ -389,7 +300,7 @@ export function SiteHeader() {
                     type="button"
                     aria-expanded={open}
                     aria-controls={`mnav-${m.id}`}
-                    onClick={() => setMobileSection(open ? null : m.id)}
+                    onClick={() => { if (m.id !== 'materials') setMobileSection(open ? null : m.id); }}
                   >
                     {m.label} <ChevronDown size={18} className={open ? 'is-turned' : ''} />
                   </button>
@@ -405,23 +316,6 @@ export function SiteHeader() {
                           ))}
                           <Link className="mnav-all" to="/services">
                             All services <ArrowRight size={15} />
-                          </Link>
-                        </>
-                      )}
-                      {m.id === 'materials' && (
-                        <>
-                          {materialGroups.map((g) => (
-                            <div className="mnav-group" key={g.id}>
-                              <p>{g.name}</p>
-                              {g.categories.map((c) => (
-                                <Link key={c.slug} to="/marketplace/category/$slug" params={{ slug: c.slug }}>
-                                  {c.name}
-                                </Link>
-                              ))}
-                            </div>
-                          ))}
-                          <Link className="mnav-all" to="/marketplace">
-                            All materials <ArrowRight size={15} />
                           </Link>
                         </>
                       )}
@@ -486,7 +380,7 @@ export function SiteFooter() {
           <h4>MistriQ</h4>
           <Link to="/services">Services</Link>
           <Link to="/plan-my-home">Plan my home</Link>
-          <Link to="/marketplace">Materials</Link>
+          <a href={`${MISTRIQ_SHOP}/`}>Materials</a>
           <Link to="/join-as-professional">For professionals</Link>
           <Link to="/about">About us</Link>
         </div>
